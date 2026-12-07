@@ -18,7 +18,16 @@ for e in d["efficacy"]:
 
 FLAGS = {"crisis", "psychosis", "substance", "trauma"}  # intake flags path.html sets
 errs += [f"condition {c['id']} missing plain" for c in d["conditions"] if not c.get("plain")]
-errs += [f"mechanism {m['id']} missing try" for m in d["mechanisms"] if not m.get("try", {}).get("steps")]
+pids = [p["id"] for p in d["practices"]]
+errs += [f"duplicate practice id {i}" for i in {i for i in pids if pids.count(i) > 1}]
+for p in d["practices"]:
+    g = p.get("guide", {})
+    if p["mechanism"] not in ids["mechanisms"] or p["from"] not in ids["modalities"] or not p.get("steps") or not p.get("why") \
+            or g.get("type") not in ("steps", "breath", "timer") or (g["type"] != "steps" and not g.get("minutes")):
+        errs.append(f"bad practice {p['id']}")
+STIRRING = {"reconsolidation", "exposure", "emotional-processing", "narrative"}
+errs += [f"practice {p['id']} stirs feelings but has no stop_if" for p in d["practices"] if p["mechanism"] in STIRRING and not p.get("stop_if")]
+errs += [f"mechanism {m} has fewer than 2 practices" for m in ids["mechanisms"] if sum(p["mechanism"] == m for p in d["practices"]) < 2]
 for m in d["modalities"]:
     for c in m.get("cautions", []):
         if c["level"] not in ("avoid", "care") or c.get("if", "crisis") not in FLAGS:

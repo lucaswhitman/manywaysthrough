@@ -47,3 +47,19 @@ button.link:hover, button.link:focus-visible { border-color: var(--sun); }
 .edge.preliminary { stroke-width: 1.2; opacity: .44; }
 .edge.untested { stroke-width: 1; opacity: .3; stroke-dasharray: 2 4; }
 .edge.contradicted { stroke: var(--against); stroke-width: 1.6; opacity: .9; stroke-dasharray: 6 4; }
+
+/* Flowing light: pulses travel along a line from source to target. Stronger evidence = brighter, faster. */
+.flow { fill: none; stroke: var(--ink); stroke-linecap: round; stroke-dasharray: 1.5 26; pointer-events: none; opacity: 0; transition: opacity .4s; }
+.flow.f-supported { stroke-width: 3.2; opacity: .9; }
+.flow.f-mixed { stroke-width: 2.4; opacity: .4; }
+.flow.f-preliminary, .flow.f-target { stroke-width: 2; }
+@keyframes flow { to { stroke-dashoffset: -27.5; } }
+@media (prefers-reduced-motion: no-preference) {
+  .flow { animation: flow 1.3s linear infinite; animation-delay: var(--o, 0s); }
+  .flow.f-mixed { animation-duration: 1.9s; }
+  .flow.f-preliminary { animation-duration: 2.7s; }
+  .flow.f-target { animation-duration: 2.3s; }
+}
+@media (prefers-reduced-motion: reduce) { .flow { display: none; } }
+
+#sky { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }

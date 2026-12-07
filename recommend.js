@@ -36,6 +36,32 @@ export function recommend(data, a, limit = 6) {
   return { recs: recs.slice(0, limit), avoided, flags };
 }
 
+// Practices that stir memories or strong feeling aren't featured for someone flagged for trauma or crisis.
+// They still appear in the full list, each with its stop_if guidance.
+const STIRRING = new Set(['reconsolidation', 'exposure', 'emotional-processing', 'narrative']);
+const GROUNDING = ['interoception', 'self-compassion', 'emotion-regulation'];
+
+// Self-guided practices for the top levers. Prefers practices from recommended paths, respects a secular preference.
+export function pickPractices(data, a, lv, recs) {
+  const flags = intakeFlags(a);
+  const gentle = flags.has('trauma') || flags.has('crisis');
+  const spiritual = id => data.modalities.find(m => m.id === id)?.fit?.spiritual;
+  const recIds = new Set(recs.map(r => r.m.id));
+  const score = p => (recIds.has(p.from) ? 2 : 0) + (spiritual(p.from) && a.sp === 'yes' ? 1 : 0) - p.minutes / 100;
+  const group = l => ({
+    ...l,
+    practices: data.practices.filter(p => p.mechanism === l.mech.id && !(a.sp === 'no' && spiritual(p.from)))
+      .sort((x, y) => score(y) - score(x)),
+  });
+  const groups = lv.slice(0, 5).map(group).filter(g => g.practices.length);
+  // Featured: best two levers that are safe for this person, falling back to grounding when few are.
+  const grounding = GROUNDING.map(id => ({ mech: data.mechanisms.find(m => m.id === id), shared: 0 }));
+  const featured = [...lv, ...grounding].map(group)
+    .filter((g, i, all) => g.practices.length && !(gentle && STIRRING.has(g.mech.id)) && all.findIndex(x => x.mech.id === g.mech.id) === i)
+    .slice(0, 2).reduce((picked, g) => [...picked, g.practices.find(p => !picked.some(q => q.from === p.from)) || g.practices[0]], []);
+  return { featured, groups };
+}
+
 // Mechanisms behind the chosen conditions, strongest shared lever first.
 export function levers(data, a, recs) {
   const count = {};

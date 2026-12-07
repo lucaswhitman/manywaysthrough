@@ -123,9 +123,47 @@ def run(mod, cond):
     return review_count, rct_count
 
 
+MECHANISM = {
+    "secure-base": '"attachment security"[tiab] OR "attachment anxiety"[tiab] OR "attachment avoidance"[tiab] OR "secure base"[tiab] OR "felt security"[tiab] OR "therapeutic alliance"[tiab] OR "working alliance"[tiab]',
+    "reconsolidation": 'reconsolidation[tiab] OR "memory updating"[tiab] OR "prediction error"[tiab]',
+    "mentalizing": 'mentaliz*[tiab] OR mentalis*[tiab] OR "reflective functioning"[tiab] OR "reflective function"[tiab]',
+    "emotion-regulation": '"emotion regulation"[tiab] OR "emotional regulation"[tiab] OR "emotion dysregulation"[tiab] OR "skills use"[tiab] OR "distress tolerance"[tiab]',
+    "self-compassion": '"self-compassion"[tiab] OR "self-criticism"[tiab] OR "self-kindness"[tiab]',
+    "decentering": 'decentering[tiab] OR defusion[tiab] OR "psychological flexibility"[tiab] OR "metacognitive awareness"[tiab]',
+    "exposure": 'habituation[tiab] OR "inhibitory learning"[tiab] OR "fear extinction"[tiab] OR "expectancy violation"[tiab] OR exposure[tiab]',
+    "belief-restructuring": '"cognitive change"[tiab] OR "dysfunctional attitudes"[tiab] OR "negative cognitions"[tiab] OR "maladaptive beliefs"[tiab] OR "cognitive restructuring"[tiab] OR "posttraumatic cognitions"[tiab] OR schema*[tiab]',
+    "interoception": 'interocept*[tiab] OR "heart rate variability"[tiab] OR vagal[tiab] OR autonomic[tiab] OR "body awareness"[tiab]',
+    "non-clinging": 'nonattachment[tiab] OR "non-attachment"[tiab] OR craving[tiab] OR acceptance[tiab]',
+    "transcendent-frame": '"mystical experience"[tiab] OR spiritual*[tiab] OR "self-transcendence"[tiab] OR "meaning in life"[tiab]',
+    "behavioral-activation": 'activation[tiab] OR "environmental reward"[tiab] OR reward[tiab] OR "pleasant activities"[tiab]',
+    "values-action": 'values[tiab] OR "valued living"[tiab] OR "committed action"[tiab]',
+    "motivation": '"change talk"[tiab] OR ambivalence[tiab] OR "readiness to change"[tiab] OR "motivation to change"[tiab]',
+    "narrative": 'narrative*[tiab] OR "meaning-making"[tiab] OR "meaning making"[tiab] OR linguistic[tiab] OR "cognitive processing words"[tiab]',
+    "social-connection": '"social support"[tiab] OR "social network"[tiab] OR "social connectedness"[tiab] OR belonging[tiab] OR loneliness[tiab]',
+    "emotional-processing": '"emotional processing"[tiab] OR "emotional arousal"[tiab] OR "emotional expression"[tiab] OR "affect experiencing"[tiab] OR experiencing[tiab]',
+}
+PROCESS = '(mediat*[tiab] OR mechanism*[tiab] OR "process of change"[tiab] OR "change process*"[tiab] OR "mechanisms of change"[tiab])'
+CLAIMS_OUT = ROOT / "evidence" / "claim-candidates"
+
+
+def run_claim(mod, mech):
+    """Process evidence: does this practice work *through* this mechanism? Looks for mediation / mechanism studies."""
+    base = f"({MODALITY[mod]}) AND ({MECHANISM[mech]}) AND {PROCESS}"
+    count, ids = search(base, 6)
+    rec = {"modality": mod, "mechanism": mech, "query": base, "count": count, "studies": fetch(ids)}
+    (CLAIMS_OUT / f"{mod}__{mech}.json").write_text(json.dumps(rec, indent=1, ensure_ascii=False))
+    return count
+
+
 if __name__ == "__main__":
-    OUT.mkdir(parents=True, exist_ok=True)
     data = json.loads((ROOT / "data" / "map.json").read_text())
+    if sys.argv[1:2] == ["claims"]:  # python3 pipeline/fetch_pubmed.py claims
+        CLAIMS_OUT.mkdir(parents=True, exist_ok=True)
+        for c in data["claims"]:
+            if not (CLAIMS_OUT / f"{c['modality']}__{c['mechanism']}.json").exists():
+                print(f"{c['modality']:20} {c['mechanism']:22} studies={run_claim(c['modality'], c['mechanism'])}", flush=True)
+        sys.exit()
+    OUT.mkdir(parents=True, exist_ok=True)
     rows = [(sys.argv[1], sys.argv[2])] if len(sys.argv) == 3 else [(e["modality"], e["condition"]) for e in data["efficacy"]]
     for mod, cond in rows:
         if len(sys.argv) != 3 and (OUT / f"{mod}__{cond}.json").exists():

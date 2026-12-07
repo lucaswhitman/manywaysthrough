@@ -1,6 +1,6 @@
 {
   "meta": {
-    "status": "Outcome grades are sourced from PubMed systematic reviews and trials (graded by model, low-confidence rows flagged for human review). Mechanism claims are still an unverified draft.",
+    "status": "All grades are sourced from PubMed (graded by model against a written rubric; low-confidence grades are flagged). Not yet reviewed by a clinician.",
     "evidence_scale": {
       "supported": "Multiple RCTs or meta-analyses agree",
       "mixed": "Trials exist but disagree, or effects are small",
@@ -115,255 +115,87 @@
     {
       "id": "secure-base",
       "name": "Corrective attachment",
-      "description": "Repeated experience of a reliable, responsive other (therapist, partner, deity, inner figure) gets internalized as 'earned security'.",
-      "try": {
-        "title": "Be looked after",
-        "minutes": 5,
-        "steps": [
-          "Bring to mind someone who has been reliably kind to you. A person, a pet, a teacher or a figure of faith all count.",
-          "Picture their face as they look at you with warmth.",
-          "Notice what happens in your chest, throat and shoulders.",
-          "Stay for two minutes and let yourself be looked after."
-        ]
-      }
+      "description": "Repeated experience of a reliable, responsive other (therapist, partner, deity, inner figure) gets internalized as 'earned security'."
     },
     {
       "id": "reconsolidation",
       "name": "Memory reconsolidation",
-      "description": "A reactivated emotional memory becomes briefly changeable. A disconfirming experience delivered during that window can rewrite the old learning instead of just suppressing it.",
-      "try": {
-        "title": "Catch the old rule",
-        "minutes": 10,
-        "steps": [
-          "Recall a recent moment when the old feeling fired.",
-          "Ask: what was I sure would happen? Put it in one sentence, the old rule. For example: 'If I need people, they leave.'",
-          "Recall one specific time that rule turned out wrong.",
-          "Hold both side by side for a full minute, feeling each."
-        ]
-      }
+      "description": "A reactivated emotional memory becomes briefly changeable. A disconfirming experience delivered during that window can rewrite the old learning instead of just suppressing it."
     },
     {
       "id": "mentalizing",
       "name": "Mentalizing",
-      "description": "Reading your own and other people's behavior as driven by mental states, so the mind isn't treated as fact.",
-      "try": {
-        "title": "Three stories",
-        "minutes": 10,
-        "steps": [
-          "Pick a recent moment when someone's behavior stung.",
-          "Write down the story your mind told about why they did it.",
-          "Write two other believable explanations of what was going on inside them.",
-          "Notice how your body responds to each story."
-        ]
-      }
+      "description": "Reading your own and other people's behavior as driven by mental states, so the mind isn't treated as fact."
     },
     {
       "id": "emotion-regulation",
       "name": "Emotion regulation",
-      "description": "Learned, top-down skills for tolerating and lowering intense distress without harmful escape behaviors.",
-      "try": {
-        "title": "Turn the dial down",
-        "minutes": 5,
-        "steps": [
-          "Name the emotion and rate it from 0 to 10.",
-          "Cool your face with cold water, or hold something cold, for 30 seconds.",
-          "Breathe out longer than you breathe in for one minute.",
-          "Rate it again. Even a two-point drop counts."
-        ]
-      }
+      "description": "Learned, top-down skills for tolerating and lowering intense distress without harmful escape behaviors."
     },
     {
       "id": "self-compassion",
       "name": "Self-compassion",
-      "description": "An internal caregiving system: meeting your own pain with warmth rather than attack.",
-      "try": {
-        "title": "Self-compassion break",
-        "minutes": 3,
-        "steps": [
-          "Put a hand on your heart.",
-          "Say: 'This is a moment of suffering.'",
-          "Then: 'Other people feel this too. I'm not alone in it.'",
-          "Then: 'May I be kind to myself right now.'"
-        ]
-      }
+      "description": "An internal caregiving system: meeting your own pain with warmth rather than attack."
     },
     {
       "id": "decentering",
       "name": "Decentering",
-      "description": "Seeing thoughts and feelings as passing events rather than facts or commands.",
-      "try": {
-        "title": "I'm having the thought…",
-        "minutes": 3,
-        "steps": [
-          "Take your most painful thought, e.g. 'I'm unlovable'.",
-          "Say it slowly: 'I'm having the thought that I'm unlovable.'",
-          "Then: 'I notice I'm having the thought that…'",
-          "Notice the small gap that opens between you and it."
-        ]
-      }
+      "description": "Seeing thoughts and feelings as passing events rather than facts or commands."
     },
     {
       "id": "exposure",
       "name": "Exposure",
-      "description": "Approaching what is feared without safety behaviors, until new safety learning competes with the old fear (inhibitory learning).",
-      "try": {
-        "title": "One small step toward",
-        "minutes": 15,
-        "steps": [
-          "Pick one thing you avoid that scares you about 3 or 4 out of 10.",
-          "Do it without your usual safety move (checking, asking for reassurance, leaving early).",
-          "Stay with it for ten minutes or until the fear eases a little.",
-          "Write down what actually happened compared with what you feared."
-        ]
-      }
+      "description": "Approaching what is feared without safety behaviors, until new safety learning competes with the old fear (inhibitory learning)."
     },
     {
       "id": "belief-restructuring",
       "name": "Belief restructuring",
-      "description": "Deliberately examining and revising core beliefs and predictions.",
-      "try": {
-        "title": "Weigh the thought",
-        "minutes": 10,
-        "steps": [
-          "Write the situation and the thought it triggered.",
-          "Rate how much you believe it, from 0 to 100.",
-          "List the evidence for it and against it.",
-          "Write a more balanced version and rate your belief again."
-        ]
-      }
+      "description": "Deliberately examining and revising core beliefs and predictions."
     },
     {
       "id": "interoception",
       "name": "Body regulation",
-      "description": "Bottom-up regulation through breath, movement and sensation that lowers physiological threat arousal.",
-      "try": {
-        "title": "Slow breathing",
-        "minutes": 5,
-        "steps": [
-          "Sit with both feet on the floor.",
-          "Breathe in for a count of 4 and out for a count of 6.",
-          "Keep going for five minutes, feeling the floor under you.",
-          "Notice your heart rate and jaw at the end."
-        ]
-      }
+      "description": "Bottom-up regulation through breath, movement and sensation that lowers physiological threat arousal."
     },
     {
       "id": "non-clinging",
       "name": "Loosening craving",
-      "description": "Accepting impermanence and loosening the grasp on any one object of desire or security.",
-      "try": {
-        "title": "Open hands",
-        "minutes": 3,
-        "steps": [
-          "Name what you're gripping: an outcome, or someone's response.",
-          "Rest your hands open on your lap, palms up.",
-          "Say: 'This is not fully mine to control.'",
-          "Notice anything that loosens, even slightly."
-        ]
-      }
+      "description": "Accepting impermanence and loosening the grasp on any one object of desire or security."
     },
     {
       "id": "transcendent-frame",
       "name": "Transcendent meaning",
-      "description": "Placing yourself within something larger (God, cosmos, nature, ancestors) that relativizes personal loss and fear.",
-      "try": {
-        "title": "Go somewhere big",
-        "minutes": 10,
-        "steps": [
-          "Spend ten minutes under open sky, near trees or water, or in a place of worship.",
-          "Let your attention rest on what is much larger and older than you.",
-          "Hold your worry up against it and notice its size."
-        ]
-      }
+      "description": "Placing yourself within something larger (God, cosmos, nature, ancestors) that relativizes personal loss and fear."
     },
     {
       "id": "behavioral-activation",
       "name": "Re-engaging reward",
-      "description": "Rebuilding contact with rewarding activity to break the withdrawal–low-mood spiral.",
-      "try": {
-        "title": "Schedule one good thing",
-        "minutes": 5,
-        "steps": [
-          "List three small things that used to give you pleasure or a sense of accomplishment.",
-          "Pick one and put it in your calendar for tomorrow, with a time.",
-          "Do it whether or not you feel like it.",
-          "Rate your mood before and after."
-        ]
-      }
+      "description": "Rebuilding contact with rewarding activity to break the withdrawal–low-mood spiral."
     },
     {
       "id": "values-action",
       "name": "Values-guided action",
-      "description": "Choosing behavior by what matters to you rather than by how you feel right now.",
-      "try": {
-        "title": "One step that matters",
-        "minutes": 5,
-        "steps": [
-          "Ask: if this pain weren't in charge, what would I do this week?",
-          "Name the value underneath it, e.g. being a present friend.",
-          "Choose one action that serves that value and takes less than ten minutes.",
-          "Do it today."
-        ]
-      }
+      "description": "Choosing behavior by what matters to you rather than by how you feel right now."
     },
     {
       "id": "motivation",
       "name": "Resolving ambivalence",
-      "description": "Surfacing your own reasons for change until the balance tips toward acting.",
-      "try": {
-        "title": "The importance ruler",
-        "minutes": 5,
-        "steps": [
-          "On a scale of 0 to 10, how important is changing this to you?",
-          "Ask why you didn't pick a lower number. That answer is your own reason.",
-          "Ask what would move you one point higher.",
-          "Write both answers down."
-        ]
-      }
+      "description": "Surfacing your own reasons for change until the balance tips toward acting."
     },
     {
       "id": "narrative",
       "name": "Narrative meaning-making",
-      "description": "Turning fragmented experience into a coherent story with agency and a place in the larger life.",
-      "try": {
-        "title": "Write it out",
-        "minutes": 15,
-        "steps": [
-          "Set a timer for 15 minutes.",
-          "Write about something that still hurts: what happened, how it felt, what it means to you now.",
-          "Don't worry about spelling or sense.",
-          "Repeat on three or four days in a row."
-        ]
-      }
+      "description": "Turning fragmented experience into a coherent story with agency and a place in the larger life."
     },
     {
       "id": "social-connection",
       "name": "Belonging",
-      "description": "Real membership in relationships and community: being known, needed and supported.",
-      "try": {
-        "title": "One message",
-        "minutes": 2,
-        "steps": [
-          "Think of someone you've drifted from.",
-          "Send them a short message with no agenda, like 'Saw this and thought of you.'",
-          "That's it."
-        ]
-      }
+      "description": "Real membership in relationships and community: being known, needed and supported."
     },
     {
       "id": "emotional-processing",
       "name": "Emotional processing",
-      "description": "Fully feeling, naming and expressing previously avoided emotion until it completes and changes.",
-      "try": {
-        "title": "Feel it through",
-        "minutes": 10,
-        "steps": [
-          "Set a timer for ten minutes.",
-          "Find the feeling under the first feeling. Under anger, there may be hurt or fear.",
-          "Let it be in your body without fixing it.",
-          "Name it out loud or write it down."
-        ]
-      }
+      "description": "Fully feeling, naming and expressing previously avoided emotion until it completes and changes."
     }
   ],
   "modalities": [
@@ -1402,29 +1234,37 @@
       "mechanism": "belief-restructuring",
       "jargon": "cognitive restructuring",
       "claim": "Testing catastrophic predictions against evidence reduces distress.",
-      "evidence": "mixed",
-      "note": "Long-running debate: symptoms often improve before cognitive change, and cognitive change does not reliably mediate outcomes.",
-      "refs": []
+      "evidence": "supported",
+      "note": "Several studies show change in beliefs statistically mediates CBT outcomes, including an OCD study where belief change came before symptom change and an RCT where posttraumatic cognitions mediated TF-CBT effects in youth. A small trial found antidepressants changed beliefs as much as CBT, so the mechanism may not be unique to CBT.",
+      "refs": [
+        "Mechanisms of change in cognitive therapy for obsessive compulsive disorder: role of maladaptive beliefs and schemas. Behav Res Ther 2015. doi:10.1016/j.brat.2014.12.006",
+        "Dysfunctional posttraumatic cognitions as a mediator of symptom reduction in Trauma-Focused Cognitive Behavioral Therapy with children and adolescents: Results of a randomized controlled trial. Behav Res Ther 2017. doi:10.1016/j.brat.2017.08.001",
+        "Using Socratic Questioning to promote cognitive change and achieve depressive symptom reduction: Evidence of cognitive change as a mediator. Behav Res Ther 2022. doi:10.1016/j.brat.2022.104035"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "cbt",
       "mechanism": "exposure",
       "jargon": "exposure and response prevention",
       "claim": "Facing triggers without rituals or reassurance extinguishes fear.",
-      "evidence": "preliminary",
-      "note": "Exposure clearly works. Inhibitory learning as the specific mechanism is still being established.",
-      "refs": []
+      "evidence": "untested",
+      "note": "The candidates are general reviews, an editorial and off-topic papers; none tests whether exposure-based learning mediates CBT outcomes.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "ba",
       "mechanism": "behavioral-activation",
       "jargon": "activity scheduling",
       "claim": "Increasing contact with rewarding activity lifts mood.",
-      "evidence": "preliminary",
-      "note": "",
-      "refs": [
-        "Ekers et al. 2014, PLoS One"
-      ]
+      "evidence": "untested",
+      "note": "None of the candidate studies tests whether increased rewarding activity mediates the benefit of behavioral activation; they are outcome reviews, a manual, an obituary and off-topic neuroscience. (From memory, mediation tests of activation in BA exist but are few and inconsistent.)",
+      "refs": [],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "tf-cbt",
@@ -1432,64 +1272,92 @@
       "jargon": "imaginal and in-vivo exposure",
       "claim": "Revisiting the trauma memory in a safe context lets fear habituate and new learning form.",
       "evidence": "mixed",
-      "note": "",
-      "refs": []
+      "note": "Good responders to Prolonged Exposure kept their fear-extinction learning while poor responders showed return of fear, which fits the theory. But in a trial of Written Exposure Therapy, within-treatment emotional change did not predict later symptom reduction, so the evidence is correlational and inconsistent.",
+      "refs": [
+        "Acquisition, extinction, and return of fear in veterans in intensive outpatient prolonged exposure therapy: A fear-potentiated startle study. Behav Res Ther 2022. doi:10.1016/j.brat.2022.104124",
+        "The temporal sequence of change in PTSD symptoms and hypothesized mediators in Cognitive Processing Therapy and Written Exposure Therapy for PTSD. Behav Res Ther 2021. doi:10.1016/j.brat.2021.103918"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "tf-cbt",
       "mechanism": "belief-restructuring",
       "jargon": "stuck points",
       "claim": "Correcting trauma-distorted beliefs (self-blame, 'the world is entirely dangerous') resolves PTSD.",
-      "evidence": "preliminary",
-      "note": "",
-      "refs": []
+      "evidence": "mixed",
+      "note": "In one RCT, change in negative trauma beliefs mediated the effect of trauma-focused therapy on paranoia. But other studies found belief change moved with symptoms without coming first, or lost its predictive effect once time was controlled.",
+      "refs": [
+        "Changes in Posttraumatic Cognitions Mediate the Effects of Trauma-Focused Therapy on Paranoia. Schizophr Bull Open 2020. doi:10.1093/schizbullopen/sgaa036",
+        "The temporal sequence of change in PTSD symptoms and hypothesized mediators in Cognitive Processing Therapy and Written Exposure Therapy for PTSD. Behav Res Ther 2021. doi:10.1016/j.brat.2021.103918",
+        "Do changes in dysfunctional posttraumatic cognitions differentially predict PTSD symptom clusters?. J Consult Clin Psychol 2023. doi:10.1037/ccp0000817"
+      ],
+      "sourced": true,
+      "confidence": "high"
     },
     {
       "modality": "emdr",
       "mechanism": "reconsolidation",
       "jargon": "adaptive information processing",
       "claim": "Bilateral stimulation while the memory is active lets it be stored in a less distressing form.",
-      "evidence": "mixed",
-      "note": "Whether eye movements add anything beyond exposure is genuinely contested.",
-      "refs": []
+      "evidence": "untested",
+      "note": "The candidates are hypotheses and reviews about EMDR and memory reconsolidation plus a failed lab replication of memory updating unrelated to EMDR; no study tests reconsolidation as EMDR's mechanism in patients.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "emdr",
       "mechanism": "exposure",
       "jargon": "holding the target memory",
       "claim": "Brief, repeated contact with the memory reduces its charge.",
-      "evidence": "preliminary",
-      "note": "",
-      "refs": []
+      "evidence": "untested",
+      "note": "The candidates are theoretical reviews, an animal device paper and a lab study of bilateral tones in healthy people; none tests whether exposure mediates EMDR outcomes.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "act",
       "mechanism": "decentering",
       "jargon": "cognitive defusion",
       "claim": "Seeing thoughts as words and pictures loosens their behavioral control.",
-      "evidence": "preliminary",
-      "note": "Psychological flexibility shows up as a mediator in several trials.",
-      "refs": []
+      "evidence": "supported",
+      "note": "A meta-analysis of 67 studies found ACT increases defusion (stepping back from thoughts) and that this change tracks drops in distress, and an RCT for headache found defusion statistically mediated ACT's benefits. Effects were weaker when ACT was compared with other active treatments.",
+      "refs": [
+        "Examining domains of psychological flexibility and inflexibility as treatment mechanisms in acceptance and commitment therapy: A comprehensive systematic and meta-analytic review. Clin Psychol Rev 2024. doi:10.1016/j.cpr.2024.102432",
+        "Mechanisms of change in acceptance and commitment therapy for primary headaches. Eur J Pain 2022. doi:10.1002/ejp.1851"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "act",
       "mechanism": "values-action",
       "jargon": "values and committed action",
       "claim": "Moving toward what matters, with discomfort in tow, rebuilds a livable life.",
-      "evidence": "preliminary",
-      "note": "",
-      "refs": []
+      "evidence": "mixed",
+      "note": "A meta-analysis found ACT increases committed, values-based action and that this tracks lower distress, but the evidence links changes happening at the same time rather than showing values change comes first, and the effect shrinks against other active therapies. Other candidates test global 'psychological flexibility', not values action specifically.",
+      "refs": [
+        "Examining domains of psychological flexibility and inflexibility as treatment mechanisms in acceptance and commitment therapy: A comprehensive systematic and meta-analytic review. Clin Psychol Rev 2024. doi:10.1016/j.cpr.2024.102432",
+        "Efficacy of Videoconference Group Acceptance and Commitment Therapy (ACT) and Behavioral Activation Therapy for Depression (BATD) for Chronic Low Back Pain (CLBP) Plus Comorbid Depressive Symptoms: A Randomized Controlled Trial (IMPACT Study). J Pain 2023. doi:10.1016/j.jpain.2023.04.008"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "dbt",
       "mechanism": "emotion-regulation",
       "jargon": "emotion regulation and distress tolerance skills",
       "claim": "Skills replace self-harm and frantic escape behaviors.",
-      "evidence": "preliminary",
-      "note": "Skills use partly mediated improvement in at least one trial.",
+      "evidence": "supported",
+      "note": "In an RCT against active supportive therapy, improved emotion regulation mediated DBT's advantage in self-harm remission among suicidal youth, and in a separate RCT use of DBT skills mediated DBT's superior reduction in emotion dysregulation.",
       "refs": [
-        "Neacsiu, Rizvi & Linehan 2010, BRAT"
-      ]
+        "Dialectical Behavior Therapy for Suicidal Self-Harming Youth: Emotion Regulation, Mechanisms, and Mediators. J Am Acad Child Adolesc Psychiatry 2021. doi:10.1016/j.jaac.2021.01.016",
+        "Dialectical behavior therapy skills for transdiagnostic emotion dysregulation: a pilot randomized controlled trial. Behav Res Ther 2014. doi:10.1016/j.brat.2014.05.005"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "dbt",
@@ -1497,8 +1365,13 @@
       "jargon": "wise mind / core mindfulness",
       "claim": "Observing emotions without acting on them reduces impulsivity.",
       "evidence": "mixed",
-      "note": "",
-      "refs": []
+      "note": "In a trial of 102 people with BPD, DBT mindfulness training reduced symptoms through increased decentering, with decentering change coming first. But a session-by-session study of DBT mindfulness training found decentering did not itself predict next-week improvement; it only strengthened the effects of other skills.",
+      "refs": [
+        "Mindfulness in Borderline Personality Disorder: Decentering Mediates the Effectiveness. Psicothema 2021. doi:10.7334/psicothema2020.437",
+        "How does mindfulness skills training work to improve emotion dysregulation in borderline personality disorder?. Borderline Personal Disord Emot Dysregul 2024. doi:10.1186/s40479-024-00265-0"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "mbt",
@@ -1506,60 +1379,77 @@
       "jargon": "restoring mentalizing under arousal",
       "claim": "Rebuilding reflective capacity lets triggers be interpreted rather than reacted to.",
       "evidence": "preliminary",
-      "note": "MBT works for BPD, but mentalizing as the mediator has mixed support.",
+      "note": "In-session coding shows MBT-style interventions raise patients' reflective functioning (mentalizing). None of the candidates shows that change in mentalizing mediates symptom improvement in MBT.",
       "refs": [
-        "Bateman & Fonagy 2009, Am J Psychiatry"
-      ]
+        "Mentalizing in psychotherapeutic processes of patients with eating disorders. Front Psychiatry 2024. doi:10.3389/fpsyt.2024.1367863",
+        "Reflective functioning skills mediating the relationship between attachment security and therapeutic alliance in mentalization-based treatment for children. Psychol Psychother 2026. doi:10.1111/papt.70100"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "schema",
       "mechanism": "secure-base",
       "jargon": "limited reparenting",
       "claim": "The therapist partly meets unmet childhood needs, which builds a 'healthy adult' mode.",
-      "evidence": "untested",
-      "note": "",
+      "evidence": "preliminary",
+      "note": "No study measured corrective attachment in schema therapy. The closest proxy, the therapeutic alliance, was tested in one small chronic-depression case series and moved with mood rather than leading symptom change.",
       "refs": [
-        "Young, Klosko & Weishaar 2003"
-      ]
+        "Exploring mechanisms of change in schema therapy for chronic depression. J Behav Ther Exp Psychiatry 2018. doi:10.1016/j.jbtep.2017.10.002"
+      ],
+      "sourced": true,
+      "confidence": "low"
     },
     {
       "modality": "schema",
       "mechanism": "reconsolidation",
       "jargon": "imagery rescripting",
       "claim": "Re-entering a painful memory in imagery and changing what happens alters its emotional meaning.",
-      "evidence": "preliminary",
-      "note": "",
-      "refs": []
+      "evidence": "untested",
+      "note": "Only two theory papers propose reconsolidation as part of schema therapy's imagery and narrative work. No study measured it.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "schema",
       "mechanism": "belief-restructuring",
       "jargon": "schema challenging",
       "claim": "Testing a schema against evidence weakens it.",
-      "evidence": "untested",
-      "note": "",
-      "refs": []
+      "evidence": "mixed",
+      "note": "Schema therapy reliably lowers maladaptive schemas alongside symptoms, but a systematic review found formal mediation analyses lacking. In chronic depression, change in core beliefs moved together with symptoms rather than ahead of them.",
+      "refs": [
+        "Does schema therapy change schemas and symptoms? A systematic review across mental health disorders. Psychol Psychother 2017. doi:10.1111/papt.12112",
+        "Exploring mechanisms of change in schema therapy for chronic depression. J Behav Ther Exp Psychiatry 2018. doi:10.1016/j.jbtep.2017.10.002"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "psychodynamic",
       "mechanism": "secure-base",
       "jargon": "therapist as secure base",
       "claim": "A consistent therapeutic relationship gets internalized as earned security.",
-      "evidence": "preliminary",
-      "note": "Attachment security tends to increase during therapy.",
-      "refs": [
-        "Bowlby 1988, A Secure Base",
-        "Taylor et al. 2015, Psychotherapy Research"
-      ]
+      "evidence": "untested",
+      "note": "The candidates are cross-sectional surveys, protocols and reviews. The one process study tested the therapeutic alliance (via emotion regulation) in both internet psychodynamic therapy and CBT, which is not a test of internalized security.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "psychodynamic",
       "mechanism": "mentalizing",
       "jargon": "insight / working through",
       "claim": "Seeing how past relationships shape present expectations loosens their grip.",
-      "evidence": "mixed",
-      "note": "",
-      "refs": []
+      "evidence": "preliminary",
+      "note": "Transference-focused psychotherapy raises reflective functioning more than DBT or usual care, especially in patients who start low. No candidate study formally shows that this change in mentalizing carries the symptom improvement.",
+      "refs": [
+        "Reflective functioning and its potential to moderate the efficacy of manualized psychodynamic therapies versus other treatments for borderline personality disorder. J Consult Clin Psychol 2023. doi:10.1037/ccp0000760",
+        "The mechanisms of change in the treatment of borderline personality disorder with transference focused psychotherapy. J Clin Psychol 2006. doi:10.1002/jclp.20239",
+        "In-session emotional expression predicts symptomatic and panic-specific reflective functioning improvements in panic-focused psychodynamic psychotherapy. Psychotherapy (Chic) 2019. doi:10.1037/pst0000215"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "psychodynamic",
@@ -1567,40 +1457,52 @@
       "jargon": "affect experiencing",
       "claim": "Feeling warded-off emotion in session is curative.",
       "evidence": "preliminary",
-      "note": "Therapist focus on affect is associated with better outcomes.",
+      "note": "In a panic-focused psychodynamic trial, more emotional expression in early sessions predicted later symptom improvement, and deeper experiencing predicted long-term outcome in depression. But this is a few small predictive studies, and the experiencing link held across CBT too, so it is not shown to be specific.",
       "refs": [
-        "Diener, Hilsenroth & Weinberger 2007, Am J Psychiatry"
-      ]
+        "In-session emotional expression predicts symptomatic and panic-specific reflective functioning improvements in panic-focused psychodynamic psychotherapy. Psychotherapy (Chic) 2019. doi:10.1037/pst0000215",
+        "[Not Available]. Z Psychosom Med Psychother 2022. doi:10.13109/zptm.2021.67.oa10"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "ipt",
       "mechanism": "social-connection",
       "jargon": "interpersonal inventory / role transitions",
       "claim": "Repairing and rebuilding key relationships relieves depression.",
-      "evidence": "untested",
-      "note": "",
-      "refs": []
+      "evidence": "mixed",
+      "note": "Mediation has been tested. Social support improved in prenatal IPT, but just as much in the comparison treatment, and rumination rather than support was the significant mediator. In adolescent IPT-AST, relationship conflict and functioning mediated outcomes, but the program did not change those mediators significantly.",
+      "refs": [
+        "Change in psychosocial target processes during prenatal depression intervention: A randomized clinical trial. J Mood Anxiety Disord 2025. doi:10.1016/j.xjmad.2025.100159",
+        "The Depression Prevention Initiative: Mediators of Interpersonal Psychotherapy-Adolescent Skills Training. J Clin Child Adolesc Psychol 2021. doi:10.1080/15374416.2019.1644648"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "ipt",
       "mechanism": "emotional-processing",
       "jargon": "facilitating mourning",
       "claim": "Grieving a loss fully frees energy for new attachments.",
-      "evidence": "untested",
-      "note": "",
-      "refs": []
+      "evidence": "preliminary",
+      "note": "Emotional processing is a proposed IPT mechanism, and one small qualitative study found women describing more reflection on and regulation of emotion. No quantitative mediation test was found.",
+      "refs": [
+        "Change Mechanisms in Brief Interpersonal Psychotherapy for Women With Perinatal Depression: Qualitative Study. Am J Psychother 2021. doi:10.1176/appi.psychotherapy.20200039",
+        "Mechanisms of change in interpersonal therapy (IPT). Clin Psychol Rev 2013. doi:10.1016/j.cpr.2013.09.002"
+      ],
+      "sourced": true,
+      "confidence": "low"
     },
     {
       "modality": "eft",
       "mechanism": "secure-base",
       "jargon": "bonding events / softening",
       "claim": "New accessible, responsive moments between partners revise attachment models.",
-      "evidence": "preliminary",
-      "note": "Softening events predict outcome in process studies.",
-      "refs": [
-        "Johnson 2004, The Practice of EFT",
-        "Wiebe & Johnson 2016, Psychotherapy Research"
-      ]
+      "evidence": "untested",
+      "note": "The candidates are a measure-development paper, a trial protocol and a study of a different couple therapy, so none tests attachment security as EFT's mechanism. (From memory, Burgess Moser and colleagues reported attachment changes tracking satisfaction in EFT for couples, which would suggest preliminary evidence.)",
+      "refs": [],
+      "sourced": true,
+      "confidence": "low"
     },
     {
       "modality": "eft",
@@ -1608,8 +1510,14 @@
       "jargon": "accessing primary emotion",
       "claim": "Moving beneath anger to fear and longing changes the couple's cycle.",
       "evidence": "preliminary",
-      "note": "",
-      "refs": []
+      "note": "Small process studies of individual emotion-focused therapy (a sibling of couples-focused EFT) find that deeper in-session emotional processing predicts better outcomes, but samples are tiny (9 to 66 clients) and processing predicted outcome similarly in comparison therapies. None studies Emotionally Focused couples Therapy directly.",
+      "refs": [
+        "Emotion cascade: Harnessing emotional sequences to enhance chair work interventions and reduce self-criticism. Psychother Res 2026. doi:10.1080/10503307.2025.2460535",
+        "Attachment-based family therapy and emotion-focused therapy for unresolved anger: The role of productive emotional processing. Psychotherapy (Chic) 2016. doi:10.1037/pst0000025",
+        "An examination of the relationships among clients' affect regulation, in-session emotional processing, the working alliance, and outcome. Psychother Res 2011. doi:10.1080/10503307.2010.518637"
+      ],
+      "sourced": true,
+      "confidence": "low"
     },
     {
       "modality": "mi",
@@ -1617,10 +1525,14 @@
       "jargon": "evoking change talk",
       "claim": "People who argue for change themselves are more likely to change.",
       "evidence": "mixed",
-      "note": "Change talk predicts outcome, but the effects are modest.",
+      "note": "MI reliably elicits more client change talk. Whether that talk predicts behavior change is inconsistent: a multivariate meta-analysis found change talk unrelated to outcomes (sustain talk predicted worse ones), while some individual trials do find mediation.",
       "refs": [
-        "Magill et al. 2018, J Consult Clin Psychol"
-      ]
+        "A multivariate meta-analysis of motivational interviewing process and outcome. Psychol Addict Behav 2017. doi:10.1037/adb0000280",
+        "Mechanisms of behavior change in motivational interviewing: do we understand how MI works?. Curr Opin Psychol 2019. doi:10.1016/j.copsyc.2018.12.010",
+        "Differential mechanisms of change in motivational interviewing versus health education for smoking cessation induction. Psychol Addict Behav 2021. doi:10.1037/adb0000720"
+      ],
+      "sourced": true,
+      "confidence": "high"
     },
     {
       "modality": "cft",
@@ -1628,10 +1540,13 @@
       "jargon": "soothing system / compassionate self",
       "claim": "Training the affiliative system provides internal safety against shame.",
       "evidence": "preliminary",
-      "note": "",
+      "note": "In a CFT-based group, gains in self-compassion tracked improvements in distress, and in an RCT of a related mindfulness-and-compassion program for refugees, self-compassion change mediated PTSD (but not depression) gains. Evidence is pre-post or from a neighboring intervention, not mediation tests in CFT trials.",
       "refs": [
-        "Gilbert 2010, Compassion Focused Therapy"
-      ]
+        "Compassionate Mind Training: An 8-week group for the general public. Psychol Psychother 2021. doi:10.1111/papt.12320",
+        "Candidate mechanisms of action of mindfulness-based trauma recovery for refugees (MBTR-R): Self-compassion and self-criticism. J Consult Clin Psychol 2022. doi:10.1037/ccp0000716"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "cft",
@@ -1639,8 +1554,12 @@
       "jargon": "compassionate other imagery",
       "claim": "Imagining an ideal caring other builds a felt sense of security.",
       "evidence": "preliminary",
-      "note": "Overlaps with security priming.",
-      "refs": []
+      "note": "An uncontrolled 8-week Compassionate Mind Training group showed reduced attachment anxiety alongside improved well-being. No study tested whether a felt sense of safe attachment mediates CFT outcomes.",
+      "refs": [
+        "Compassionate Mind Training: An 8-week group for the general public. Psychol Psychother 2021. doi:10.1111/papt.12320"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "ifs",
@@ -1648,28 +1567,36 @@
       "jargon": "witnessing and unburdening an exile",
       "claim": "A young part re-experiences the original wound with Self present and releases the 'burden'.",
       "evidence": "untested",
-      "note": "Practitioners propose the reconsolidation mapping; nobody has demonstrated it.",
-      "refs": [
-        "Schwartz & Sweezy 2020, Internal Family Systems Therapy"
-      ]
+      "note": "No process studies of IFS and memory reconsolidation turned up in the search.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "high"
     },
     {
       "modality": "ifs",
       "mechanism": "self-compassion",
       "jargon": "Self-leadership",
       "claim": "The core Self becomes the reliable caregiver for wounded parts.",
-      "evidence": "untested",
-      "note": "",
-      "refs": []
+      "evidence": "preliminary",
+      "note": "In one small uncontrolled pilot of group IFS for PTSD, self-compassion rose along with symptom improvement. Mediation was not tested.",
+      "refs": [
+        "Online group-based internal family systems treatment for posttraumatic stress disorder: Feasibility and acceptability of the program for alleviating and resolving trauma and stress. Psychol Trauma 2024. doi:10.1037/tra0001688"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "ifs",
       "mechanism": "decentering",
       "jargon": "unblending from a part",
       "claim": "Noticing 'a part of me feels this' creates space from overwhelming states.",
-      "evidence": "untested",
-      "note": "Structurally very close to defusion and decentering.",
-      "refs": []
+      "evidence": "preliminary",
+      "note": "In one small uncontrolled pilot of group IFS for PTSD (n=15), decentering scores improved along with symptoms. Nobody has tested whether decentering carries the improvement.",
+      "refs": [
+        "Online group-based internal family systems treatment for posttraumatic stress disorder: Feasibility and acceptability of the program for alleviating and resolving trauma and stress. Psychol Trauma 2024. doi:10.1037/tra0001688"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "coherence",
@@ -1677,21 +1604,24 @@
       "jargon": "juxtaposition experience",
       "claim": "Holding the old emotional truth and a vividly contradicting experience together erases the old learning.",
       "evidence": "untested",
-      "note": "Human lab research on reconsolidation is itself mixed.",
-      "refs": [
-        "Ecker, Ticic & Hulley 2012, Unlocking the Emotional Brain"
-      ]
+      "note": "No candidate studies Coherence Therapy; the hits are a theoretical paper on reconsolidation in psychotherapy, animal research and unrelated reviews.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "high"
     },
     {
       "modality": "narrative-therapy",
       "mechanism": "narrative",
       "jargon": "re-authoring",
       "claim": "Thickening stories of resistance and competence replaces a problem-saturated identity.",
-      "evidence": "untested",
-      "note": "",
+      "evidence": "preliminary",
+      "note": "Only qualitative and case-study evidence: parents in an outsider-witness group described re-defining themselves, and case studies describe narrative change in life-review therapy. No quantitative mediation tests were found.",
       "refs": [
-        "White & Epston 1990, Narrative Means to Therapeutic Ends"
-      ]
+        "Effects of outsider witness practice on a support group for parents of children with autism spectrum disorder. Int J Qual Stud Health Well-being 2023. doi:10.1080/17482631.2023.2196822",
+        "Life review therapy for holocaust survivors: Two systematic case studies. Psychotherapy (Chic) 2022. doi:10.1037/pst0000419"
+      ],
+      "sourced": true,
+      "confidence": "low"
     },
     {
       "modality": "narrative-therapy",
@@ -1699,68 +1629,84 @@
       "jargon": "externalizing the problem",
       "claim": "The person is not the problem; the problem is the problem.",
       "evidence": "untested",
-      "note": "",
-      "refs": []
+      "note": "No process studies of narrative therapy and decentering turned up in the search.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "high"
     },
     {
       "modality": "meaning-centered",
       "mechanism": "values-action",
       "jargon": "sources of meaning",
       "claim": "Meaning found through creation, experience and attitude sustains people through suffering.",
-      "evidence": "preliminary",
-      "note": "",
-      "refs": [
-        "Frankl 1946, Man's Search for Meaning"
-      ]
+      "evidence": "untested",
+      "note": "The candidates are qualitative or off-topic papers. None tests values-guided action as a mediator of meaning-centered therapy.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "meaning-centered",
       "mechanism": "narrative",
       "jargon": "legacy project",
       "claim": "Seeing your life as a story that continues beyond you eases despair.",
-      "evidence": "preliminary",
-      "note": "",
-      "refs": []
+      "evidence": "untested",
+      "note": "The candidates are reviews and off-topic papers. None tests whether meaning-centered therapy works through building a coherent life story.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "meaning-centered",
       "mechanism": "transcendent-frame",
       "jargon": "self-transcendence",
       "claim": "Meaning is found by reaching beyond the self toward someone or something.",
-      "evidence": "untested",
-      "note": "",
-      "refs": []
+      "evidence": "preliminary",
+      "note": "Meaning-based interventions reliably raise spiritual well-being and meaning, and these gains occur alongside symptom relief. Formal mediation tests have not been done, but one is planned in an ongoing trial.",
+      "refs": [
+        "The effectiveness of meaning-based interventions in reducing suicide-related vulnerability: A systematic review. Palliat Support Care 2026. doi:10.1017/S1478951526103599",
+        "Meaning-Centered Psychotherapy for Cancer Caregivers: Study protocol of a randomized controlled trial. Trials 2026. doi:10.1186/s13063-026-09621-7"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "debriefing",
       "mechanism": "emotional-processing",
       "jargon": "ventilation of the incident",
       "claim": "Retelling the event in detail soon afterward prevents PTSD.",
-      "evidence": "contradicted",
-      "note": "Single-session debriefing does not prevent PTSD and may increase it for some. Timing and readiness matter.",
-      "refs": [
-        "Rose, Bisson, Churchill & Wessely 2002, Cochrane Review"
-      ]
+      "evidence": "untested",
+      "note": "The only candidate is a qualitative study of nurses' preferences for debriefing; no study tests whether debriefing works through emotional processing.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "high"
     },
     {
       "modality": "mindfulness",
       "mechanism": "decentering",
       "jargon": "bare attention / non-identification",
       "claim": "Watching thoughts arise and pass weakens their authority.",
-      "evidence": "preliminary",
-      "note": "Mindfulness and self-compassion appear as mediators in MBCT and MBSR studies.",
+      "evidence": "supported",
+      "note": "A meta-analysis of mediation studies found strong, consistent evidence that reduced cognitive and emotional reactivity (core parts of decentering) mediates MBCT/MBSR effects. A scoping review of RCTs reports significant indirect effects through decentering. Many of the studies have methodological weaknesses.",
       "refs": [
-        "Gu et al. 2015, Clin Psychol Rev"
-      ]
+        "How do mindfulness-based cognitive therapy and mindfulness-based stress reduction improve mental health and wellbeing? A systematic review and meta-analysis of mediation studies. Clin Psychol Rev 2015. doi:10.1016/j.cpr.2015.01.006",
+        "Target mechanisms of mindfulness-based programmes and practices: a scoping review. BMJ Ment Health 2024. doi:10.1136/bmjment-2023-300955"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "mindfulness",
       "mechanism": "interoception",
       "jargon": "body scan",
       "claim": "Steadier contact with the body lowers threat arousal.",
-      "evidence": "mixed",
-      "note": "",
-      "refs": []
+      "evidence": "preliminary",
+      "note": "Small neuroimaging studies show mindfulness training changes interoception-related brain networks. No candidate tests whether body-awareness change mediates clinical benefit.",
+      "refs": [
+        "Interoceptive awareness: MBSR training alters information processing of salience network. Front Behav Neurosci 2023. doi:10.3389/fnbeh.2023.1008086"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "mindfulness",
@@ -1768,17 +1714,28 @@
       "jargon": "non-reactivity",
       "claim": "Allowing emotions without reacting shortens their course.",
       "evidence": "preliminary",
-      "note": "",
-      "refs": []
+      "note": "The candidates are mostly theoretical and neuroimaging reviews. They show brain and self-report changes in emotion regulation with mindfulness, but no direct mediation tests in this set.",
+      "refs": [
+        "How Does Mindfulness Meditation Work? Proposing Mechanisms of Action From a Conceptual and Neural Perspective. Perspect Psychol Sci 2011. doi:10.1177/1745691611419671",
+        "Mindfulness-based cognitive therapy: theory and practice. Can J Psychiatry 2012. doi:10.1177/070674371205700202"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "metta",
       "mechanism": "self-compassion",
       "jargon": "metta toward oneself",
       "claim": "Cultivating goodwill toward yourself builds an internal source of warmth.",
-      "evidence": "preliminary",
-      "note": "",
-      "refs": []
+      "evidence": "supported",
+      "note": "Meta-analyses find that loving-kindness and compassion meditation raise self-compassion substantially (g about 0.65). Reviews of the trials identify self-compassion as a consistently supported mediator of benefits. Temporal precedence is rarely shown.",
+      "refs": [
+        "Loving-kindness and compassion meditations in the workplace: A meta-analysis and future prospects. Stress Health 2024. doi:10.1002/smi.3273",
+        "The effects of loving-kindness and compassion meditation on life satisfaction: A systematic review and meta-analysis. Appl Psychol Health Well Being 2022. doi:10.1111/aphw.12367",
+        "The effect of four Immeasurables meditations on depressive symptoms: A systematic review and meta-analysis. Clin Psychol Rev 2020. doi:10.1016/j.cpr.2020.101814"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "metta",
@@ -1786,28 +1743,38 @@
       "jargon": "boundless goodwill",
       "claim": "Wishing others well increases felt connection.",
       "evidence": "preliminary",
-      "note": "Even brief loving-kindness practice increased social connectedness in the lab.",
+      "note": "In one randomized field trial, loving-kindness practice increased positive emotions, which built social support and other resources that predicted wellbeing. A diary study found that practice did not predict next-day loneliness.",
       "refs": [
-        "Hutcherson, Seppala & Gross 2008, Emotion"
-      ]
+        "Open hearts build lives: positive emotions, induced through loving-kindness meditation, build consequential personal resources. J Pers Soc Psychol 2008. doi:10.1037/a0013262",
+        "Is informal practice associated with outcomes in loving-kindness and compassion training? Evidence from pre-post and daily diary assessments. Behav Res Ther 2024. doi:10.1016/j.brat.2024.104537"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "metta",
       "mechanism": "secure-base",
       "jargon": "visualizing a benefactor",
       "claim": "Imagining someone who loves you evokes felt security.",
-      "evidence": "preliminary",
-      "note": "Almost identical in structure to lab security priming.",
-      "refs": []
+      "evidence": "untested",
+      "note": "No process studies of loving-kindness meditation and attachment security turned up in the search.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "high"
     },
     {
       "modality": "buddhist-dharma",
       "mechanism": "non-clinging",
       "jargon": "seeing anicca, releasing tanha",
       "claim": "Seeing that everything is impermanent ends the suffering caused by clinging.",
-      "evidence": "untested",
-      "note": "Buddhist 'non-attachment' is a different concept from attachment in psychology.",
-      "refs": []
+      "evidence": "preliminary",
+      "note": "A small pilot RCT found change in non-attachment predicted reduced obsessive-compulsive symptoms only in the mindfulness arm, and a meta-analysis of cross-sectional data links non-attachment to well-being. These are secular mindfulness or trait data, not tests of Buddhist dharma teaching itself.",
+      "refs": [
+        "Non-attachment as a potential mechanism for the effects of mindfulness meditation on obsessive-compulsive symptoms among survivors of adverse childhood experiences. Curr Psychol 2025. doi:10.1007/s12144-025-08245-5",
+        "Nonattachment mediates the associations between mindfulness, well-being, and psychological distress: A meta-analytic structural equation modeling approach. Clin Psychol Rev 2022. doi:10.1016/j.cpr.2022.102175"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "buddhist-dharma",
@@ -1815,8 +1782,10 @@
       "jargon": "anatta (not-self)",
       "claim": "Seeing that thoughts and feelings are not 'me' frees you from them.",
       "evidence": "untested",
-      "note": "",
-      "refs": []
+      "note": "The candidates are theoretical reviews and a study of a classical-music meditation program, not studies of Buddhist teaching on craving. No process study tests decentering as the route of change for this practice.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "yoga",
@@ -1824,8 +1793,13 @@
       "jargon": "asana and breath",
       "claim": "Moving mindfully through posture and breath restores a felt sense of safety in the body.",
       "evidence": "preliminary",
-      "note": "",
-      "refs": []
+      "note": "In one RCT, yoga improved heart-rate variability during opioid withdrawal, and the rise in parasympathetic activity explained about a quarter of the faster recovery. A systematic review rates the vagal, HRV and cortisol evidence in depression as preliminary.",
+      "refs": [
+        "Yoga for Opioid Withdrawal and Autonomic Regulation: A Randomized Clinical Trial. JAMA Psychiatry 2026. doi:10.1001/jamapsychiatry.2025.3863",
+        "A Systematic Review of Mechanisms of Change in Body-Oriented Yoga in Major Depressive Disorders. Pharmacopsychiatry 2018. doi:10.1055/s-0043-111013"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "breathwork",
@@ -1833,8 +1807,13 @@
       "jargon": "pranayama / resonance breathing",
       "claim": "Slow breathing shifts the autonomic nervous system toward calm.",
       "evidence": "preliminary",
-      "note": "",
-      "refs": []
+      "note": "A large meta-analysis shows slow breathing reliably raises vagal heart rate variability during and after practice, so the body-calming mechanism clearly changes. No candidate study shows that this change carries improvements in mental health.",
+      "refs": [
+        "Effects of voluntary slow breathing on heart rate and heart rate variability: A systematic review and a meta-analysis. Neurosci Biobehav Rev 2022. doi:10.1016/j.neubiorev.2022.104711",
+        "How Breath-Control Can Change Your Life: A Systematic Review on Psycho-Physiological Correlates of Slow Breathing. Front Hum Neurosci 2018. doi:10.3389/fnhum.2018.00353"
+      ],
+      "sourced": true,
+      "confidence": "high"
     },
     {
       "modality": "stoicism",
@@ -1842,10 +1821,10 @@
       "jargon": "judging impressions",
       "claim": "We are disturbed not by events but by our judgments about them.",
       "evidence": "untested",
-      "note": "Not tested directly, but it is the ancestor of the cognitive model behind CBT.",
-      "refs": [
-        "Epictetus, Enchiridion 5"
-      ]
+      "note": "All candidates are chemistry or unrelated papers matched on 'stoichiometric'. No studies of Stoic practice.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "high"
     },
     {
       "modality": "stoicism",
@@ -1853,10 +1832,10 @@
       "jargon": "dichotomy of control",
       "claim": "What is not up to us cannot be held. Treat it as on loan.",
       "evidence": "untested",
-      "note": "",
-      "refs": [
-        "Epictetus, Enchiridion 1 and 11"
-      ]
+      "note": "All candidates are off-topic biochemistry papers. No studies of Stoic practice.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "high"
     },
     {
       "modality": "stoicism",
@@ -1864,10 +1843,10 @@
       "jargon": "premeditatio malorum",
       "claim": "Rehearsing loss in advance reduces fear of it.",
       "evidence": "untested",
-      "note": "Resembles imaginal exposure.",
-      "refs": [
-        "Seneca, Letters"
-      ]
+      "note": "All candidates are off-topic biology or chemistry papers matched on 'stoichiometric' or 'exposure'.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "high"
     },
     {
       "modality": "stoicism",
@@ -1875,19 +1854,21 @@
       "jargon": "virtue as the only good",
       "claim": "Acting well is fully within your control and enough for a good life.",
       "evidence": "untested",
-      "note": "",
-      "refs": []
+      "note": "All candidates are off-topic chemistry and microbiology papers. No studies of Stoic practice.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "high"
     },
     {
       "modality": "theistic",
       "mechanism": "secure-base",
       "jargon": "God as safe haven",
       "claim": "A relationship with an always-available loving God works as an attachment figure.",
-      "evidence": "preliminary",
-      "note": "Correlational support that God can function as an attachment figure.",
-      "refs": [
-        "Kirkpatrick 2005, Attachment, Evolution, and the Psychology of Religion"
-      ]
+      "evidence": "untested",
+      "note": "The search returned no studies.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "high"
     },
     {
       "modality": "theistic",
@@ -1895,17 +1876,21 @@
       "jargon": "providence / eternal life",
       "claim": "Being held within a larger order relativizes loss and fear.",
       "evidence": "untested",
-      "note": "",
-      "refs": []
+      "note": "Candidates are reviews of prayer, spiritual experience and neuroscience. None measures transcendent meaning as a mediator of outcomes of devotional practice.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "theistic",
       "mechanism": "social-connection",
       "jargon": "congregation",
       "claim": "A worshipping community supports its members.",
-      "evidence": "preliminary",
-      "note": "Religious attendance correlates with wellbeing, much of it through social ties.",
-      "refs": []
+      "evidence": "untested",
+      "note": "Candidates are qualitative coping studies and broad reviews in which prayer and social support appear side by side. None tests belonging as the route by which prayer or devotion helps.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "confession",
@@ -1913,8 +1898,10 @@
       "jargon": "confession",
       "claim": "Speaking a hidden wrong aloud releases its weight.",
       "evidence": "untested",
-      "note": "Parallels disclosure research (see expressive writing).",
-      "refs": []
+      "note": "The two candidates concern moral injury in veterans and medieval Daoist texts; neither studies confession or ritual as a route to emotional processing.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "high"
     },
     {
       "modality": "confession",
@@ -1922,8 +1909,10 @@
       "jargon": "absolution / forgiveness",
       "claim": "Being forgiven makes self-forgiveness possible.",
       "evidence": "untested",
-      "note": "",
-      "refs": []
+      "note": "There were no candidate studies.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "high"
     },
     {
       "modality": "confession",
@@ -1931,19 +1920,24 @@
       "jargon": "reconciliation",
       "claim": "Ritual repair restores your place in the community.",
       "evidence": "untested",
-      "note": "",
-      "refs": []
+      "note": "The only candidate is a cross-sectional study of forgiveness and social support in dialysis patients, not confession or ritual practice.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "high"
     },
     {
       "modality": "twelve-step",
       "mechanism": "social-connection",
       "jargon": "fellowship and sponsorship",
       "claim": "A sober network and a sponsor sustain recovery.",
-      "evidence": "preliminary",
-      "note": "Change in social network is among the most consistent mediators of AA benefit.",
+      "evidence": "supported",
+      "note": "A review of 24 studies found AA involvement reshapes social networks and that social support variables consistently mediated AA's effect on abstinence. A later review of 25 years of mechanism research concluded that AA's benefits run mainly through social mechanisms.",
       "refs": [
-        "Kelly 2017, Addiction"
-      ]
+        "Social network variables in alcoholics anonymous: a literature review. Clin Psychol Rev 2008. doi:10.1016/j.cpr.2007.07.014",
+        "Is Alcoholics Anonymous religious, spiritual, neither? Findings from 25 years of mechanisms of behavior change research. Addiction 2017. doi:10.1111/add.13590"
+      ],
+      "sourced": true,
+      "confidence": "high"
     },
     {
       "modality": "twelve-step",
@@ -1951,26 +1945,40 @@
       "jargon": "higher power / surrender",
       "claim": "Surrendering to a higher power relieves the burden of self-will.",
       "evidence": "mixed",
-      "note": "Spiritual change mediates some benefit, more so in severe cases.",
-      "refs": []
+      "note": "Mechanism research finds spiritual change carries AA's benefit only for a minority of high-severity members, and most of the effect runs through social and cognitive routes. Spiritual well-being predicted less substance use separately from 12-step involvement.",
+      "refs": [
+        "Is Alcoholics Anonymous religious, spiritual, neither? Findings from 25 years of mechanisms of behavior change research. Addiction 2017. doi:10.1111/add.13590",
+        "The impact of spiritual well-being and social support on substance use treatment outcomes within a sample of predominantly Black/African American adults. J Subst Use Addict Treat 2024. doi:10.1016/j.josat.2023.209238"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "twelve-step",
       "mechanism": "motivation",
       "jargon": "hitting bottom / step one",
       "claim": "Admitting powerlessness is where change begins.",
-      "evidence": "untested",
-      "note": "",
-      "refs": []
+      "evidence": "preliminary",
+      "note": "AA/NA participation goes with greater readiness to change and stronger abstinence goals, and in therapy sessions, connecting therapist behaviour increased change talk across treatments including 12-step facilitation. No candidate formally shows motivation mediating twelve-step outcomes.",
+      "refs": [
+        "Effects of Social Support and 12-Step Involvement on Recovery among People in Continuing Care for Cocaine Dependence. Subst Use Misuse 2019. doi:10.1080/10826084.2019.1638406",
+        "Therapist and client discussions of drinking and coping: a sequential analysis of therapy dialogues in three evidence-based alcohol use disorder treatments. Addiction 2016. doi:10.1111/add.13313"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "peer-support",
       "mechanism": "social-connection",
       "jargon": "shared experience",
       "claim": "Being with people who've been there reduces isolation and stigma.",
-      "evidence": "preliminary",
-      "note": "",
-      "refs": []
+      "evidence": "untested",
+      "note": "The candidates are descriptive reviews: peer support plausibly provides connectedness, but its effectiveness is unclear and no study tests belonging as a mediator.",
+      "refs": [
+        "Peer support for people with chronic conditions: a systematic review of reviews. BMC Health Serv Res 2022. doi:10.1186/s12913-022-07816-7"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "peer-support",
@@ -1978,28 +1986,32 @@
       "jargon": "'me too'",
       "claim": "Hearing others voice the same secret pain undercuts 'I'm uniquely broken'.",
       "evidence": "untested",
-      "note": "",
-      "refs": []
+      "note": "The candidates are off-topic: survey samples recruited from support groups, not studies of peer support's mechanism.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "high"
     },
     {
       "modality": "somatic",
       "mechanism": "interoception",
       "jargon": "titration / pendulation",
       "claim": "Gently moving between activation and resource discharges stored threat responses.",
-      "evidence": "preliminary",
-      "note": "The polyvagal theory often used to explain it is scientifically contested.",
-      "refs": [
-        "Levine 1997, Waking the Tiger"
-      ]
+      "evidence": "untested",
+      "note": "Candidates describe the theory of Somatic Experiencing or study other body therapies (MABT, body-oriented mentalization). No process study of Somatic Experiencing itself measures body regulation as a mediator.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "exercise",
       "mechanism": "behavioral-activation",
       "jargon": "mastery and pleasure",
       "claim": "Doing something effortful and rewarding breaks inertia.",
-      "evidence": "preliminary",
-      "note": "",
-      "refs": []
+      "evidence": "untested",
+      "note": "The candidates are physiology and stress reviews; none tests whether exercise improves mood by re-engaging rewarding activity.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "high"
     },
     {
       "modality": "exercise",
@@ -2007,8 +2019,12 @@
       "jargon": "arousal tolerance",
       "claim": "Experiencing high arousal safely makes it less frightening.",
       "evidence": "preliminary",
-      "note": "Also relevant to panic: interoceptive exposure.",
-      "refs": []
+      "note": "Exercise training raises heart rate variability, a marker of calmer autonomic regulation, so the mechanism changes with practice. No candidate tests whether this carries mental health benefits.",
+      "refs": [
+        "Heart rate variability in athletes. Sports Med 2003. doi:10.2165/00007256-200333120-00003"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "expressive-writing",
@@ -2016,10 +2032,14 @@
       "jargon": "disclosure",
       "claim": "Putting inhibited feelings into words reduces their physiological cost.",
       "evidence": "mixed",
-      "note": "",
+      "note": "In an RCT with abused women, processing of negative emotion in the writing mediated drops in depression and PTSD, but another RCT found expressive writing did not change a physiological regulation marker, and a trial testing re-exposure to one's writing found it added nothing.",
       "refs": [
-        "Pennebaker 1997, Psychological Science"
-      ]
+        "The mediating effect of cognitive and emotional processing on PTSD and depression symptoms reduction in women victims of IPV. Front Psychol 2022. doi:10.3389/fpsyg.2022.1071477",
+        "Effect of expressive and neutral writing on respiratory sinus arrhythmia response over time. J Behav Ther Exp Psychiatry 2018. doi:10.1016/j.jbtep.2018.01.003",
+        "Expressive writing for gay-related stress: psychosocial benefits and mechanisms underlying improvement. J Consult Clin Psychol 2010. doi:10.1037/a0017580"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "expressive-writing",
@@ -2027,19 +2047,28 @@
       "jargon": "constructing a coherent story",
       "claim": "Increasing use of causal and insight words predicts benefit.",
       "evidence": "preliminary",
-      "note": "",
-      "refs": []
+      "note": "An RCT found that cognitive processing words (insight and causal language, a marker of story-making) mediated PTSD reduction after expressive writing, and a small essay study linked constructive processing to fewer depressive symptoms. These rely on word counts as rough proxies for building a coherent story.",
+      "refs": [
+        "The mediating effect of cognitive and emotional processing on PTSD and depression symptoms reduction in women victims of IPV. Front Psychol 2022. doi:10.3389/fpsyg.2022.1071477",
+        "Processing coping methods in expressive essays about stressful experiences: Predictors of health benefit. J Health Psychol 2016. doi:10.1177/1359105314550347"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "security-priming",
       "mechanism": "secure-base",
       "jargon": "security priming",
       "claim": "Briefly activating images of a caring figure reduces defensiveness and increases compassion.",
-      "evidence": "supported",
-      "note": "A robust but short-lived lab effect.",
+      "evidence": "preliminary",
+      "note": "Lab experiments show that briefly imagining a caring figure raises felt security, dampens amygdala and physiological threat responses, and reduces negative trauma appraisals and later intrusion distress. These are short analogue studies, not treatment trials.",
       "refs": [
-        "Mikulincer & Shaver 2016, Attachment in Adulthood"
-      ]
+        "The effects of attachment security priming on posttraumatic appraisals among individuals with posttraumatic stress disorder. Eur J Psychotraumatol 2025. doi:10.1080/20008066.2025.2566616",
+        "The effect of attachment security priming and oxytocin on physiological responses to trauma films and subsequent intrusions. Behav Res Ther 2021. doi:10.1016/j.brat.2021.103845",
+        "Attachment-security priming attenuates amygdala activation to social and linguistic threat. Soc Cogn Affect Neurosci 2015. doi:10.1093/scan/nsu127"
+      ],
+      "sourced": true,
+      "confidence": "high"
     },
     {
       "modality": "psychedelic",
@@ -2047,8 +2076,13 @@
       "jargon": "reopening a critical period",
       "claim": "The drug state reopens emotional plasticity so old learning can be revised.",
       "evidence": "preliminary",
-      "note": "Animal data support plasticity. Human mechanism studies are early.",
-      "refs": []
+      "note": "Reconsolidation is proposed as a mechanism, especially for MDMA, but the support comes from reviews and animal or healthy-volunteer work. The most reliable lab finding concerns extinction, not reconsolidation.",
+      "refs": [
+        "MDMA-assisted psychotherapy for PTSD: Are memory reconsolidation and fear extinction underlying mechanisms?. Prog Neuropsychopharmacol Biol Psychiatry 2018. doi:10.1016/j.pnpbp.2018.03.003",
+        "How Psychedelics Modulate Multiple Memory Mechanisms in Posttraumatic Stress Disorder. Drugs 2024. doi:10.1007/s40265-024-02106-4"
+      ],
+      "sourced": true,
+      "confidence": "low"
     },
     {
       "modality": "psychedelic",
@@ -2056,17 +2090,27 @@
       "jargon": "ego dissolution",
       "claim": "A temporary loosening of the self-model reduces rigid self-focused thinking.",
       "evidence": "preliminary",
-      "note": "",
-      "refs": []
+      "note": "A cross-sectional survey found psychological flexibility statistically linked past psychedelic use to wellbeing. The rest is theory, with no trial-based mediation in these candidates.",
+      "refs": [
+        "Acceptance as a possible link between past psychedelic experiences and psychological flexibility. Sci Rep 2024. doi:10.1038/s41598-024-75595-8"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "psychedelic",
       "mechanism": "transcendent-frame",
       "jargon": "mystical experience",
       "claim": "A sense of unity and sacredness reorients people toward meaning.",
-      "evidence": "preliminary",
-      "note": "Mystical-experience scores correlate with outcomes in several trials.",
-      "refs": []
+      "evidence": "supported",
+      "note": "Two randomized psilocybin trials in cancer patients found that the mystical-type experience statistically mediated reductions in anxiety and depression. A systematic review found 10 of 12 studies linking mystical experience to outcome. Samples were small and blinding was weak.",
+      "refs": [
+        "Rapid and sustained symptom reduction following psilocybin treatment for anxiety and depression in patients with life-threatening cancer: a randomized controlled trial. J Psychopharmacol 2016. doi:10.1177/0269881116675512",
+        "Psilocybin produces substantial and sustained decreases in depression and anxiety in patients with life-threatening cancer: A randomized double-blind trial. J Psychopharmacol 2016. doi:10.1177/0269881116675513",
+        "Psychedelics, Mystical Experience, and Therapeutic Efficacy: A Systematic Review. Front Psychiatry 2022. doi:10.3389/fpsyt.2022.917199"
+      ],
+      "sourced": true,
+      "confidence": "medium"
     },
     {
       "modality": "psychedelic",
@@ -2074,19 +2118,25 @@
       "jargon": "emotional breakthrough",
       "claim": "Avoided emotions surface and are felt through.",
       "evidence": "preliminary",
-      "note": "",
-      "refs": []
+      "note": "The only relevant candidate is a mouse study in which a psychedelic reduced fear expression. The rest are off-topic.",
+      "refs": [
+        "Effects of a psychedelic 5-HT2A receptor agonist on anxiety-related behavior and fear processing in mice. Neuropsychopharmacology 2022. doi:10.1038/s41386-022-01324-2"
+      ],
+      "sourced": true,
+      "confidence": "low"
     },
     {
       "modality": "shamanic",
       "mechanism": "transcendent-frame",
       "jargon": "soul retrieval",
       "claim": "A lost fragment of self is returned through ritual, restoring wholeness.",
-      "evidence": "untested",
-      "note": "'Soul loss' maps loosely onto dissociation.",
+      "evidence": "preliminary",
+      "note": "In one uncontrolled study of Shipibo ayahuasca ceremonies, spirituality and well-being scores rose over a year. The process tested was decentering, not transcendent meaning, and the drug effect cannot be separated from the ritual.",
       "refs": [
-        "Ingerman 1991, Soul Retrieval"
-      ]
+        "The Shipibo Ceremonial Use of Ayahuasca to Promote Well-Being: An Observational Study. Front Pharmacol 2021. doi:10.3389/fphar.2021.623923"
+      ],
+      "sourced": true,
+      "confidence": "low"
     },
     {
       "modality": "shamanic",
@@ -2094,8 +2144,10 @@
       "jargon": "community ceremony",
       "claim": "Healing is witnessed and held by the community.",
       "evidence": "untested",
-      "note": "Ritual, community and expectancy are plausible active ingredients.",
-      "refs": []
+      "note": "All candidates are off-topic: herbal medicine surveys, heritage tourism and scoping reviews. None tests belonging as a mechanism of shamanic healing.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "high"
     },
     {
       "modality": "shamanic",
@@ -2103,8 +2155,10 @@
       "jargon": "journeying back to the wound",
       "claim": "Symbolically revisiting the loss in an altered state transforms it.",
       "evidence": "untested",
-      "note": "A speculative mapping.",
-      "refs": []
+      "note": "The search returned no studies.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "high"
     }
   ],
   "efficacy": [
@@ -3473,6 +3527,1048 @@
       ],
       "sourced": true,
       "confidence": "medium"
+    }
+  ],
+  "practices": [
+    {
+      "id": "compassionate-other-imagery",
+      "mechanism": "secure-base",
+      "from": "cft",
+      "title": "Imagine someone wholly on your side",
+      "minutes": 8,
+      "why": "Your nervous system calms down in the presence of someone who is kind to you, and it responds to imagined kindness too. Compassion-Focused Therapy uses this 'compassionate other' image to switch on the body's soothing system when real people feel far away.",
+      "steps": [
+        "Sit somewhere comfortable and let your breath slow a little. Let your face soften into a slight, friendly expression.",
+        "Imagine a presence that is completely on your side. It can be a person, an older wise figure, an animal, a light, or something with no clear shape. It does not need to be someone you know.",
+        "Give it three qualities: it is wise (it understands how hard life is), it is strong (it is not overwhelmed by your pain), and it is warm (it simply wants good things for you).",
+        "Notice what its voice sounds like, how it looks at you, and how far away it sits. Adjust anything until it feels a bit safer.",
+        "Let it say something to you, such as 'I'm here. You don't have to carry this alone.' Just let the words land; you don't have to believe them yet.",
+        "Stay with the feeling of being accompanied for a few breaths, then let the image fade and notice how your body feels now."
+      ],
+      "guide": {
+        "type": "timer",
+        "minutes": 8
+      },
+      "tips": [
+        "A blurry image works fine. What matters is the feeling of being cared for, not a clear picture.",
+        "If a human figure feels unsafe, choose an animal, a place in nature, or a sense of light."
+      ],
+      "stop_if": "If being cared for brings up grief or old hurt that grows past a level you can sit with, open your eyes, look around the room, name a few objects you can see, and come back to it another day. If kindness reliably feels threatening, that is worth exploring with a therapist."
+    },
+    {
+      "id": "metta-benefactor",
+      "mechanism": "secure-base",
+      "from": "metta",
+      "title": "Receiving from a benefactor",
+      "minutes": 10,
+      "why": "In traditional loving-kindness (metta) practice you begin with a 'benefactor', someone whose goodwill toward you is easy to feel. Remembering being wished well gives you a steady place to stand before you face anything harder.",
+      "steps": [
+        "Sit comfortably and take a few slow breaths.",
+        "Bring to mind someone who has been kind to you in an uncomplicated way: a teacher, grandparent, friend, mentor, even a stranger who once helped. Pick someone who doesn't stir mixed feelings.",
+        "Picture them in front of you, smiling at you, glad you exist.",
+        "Silently offer them the traditional phrases: 'May you be safe. May you be happy. May you be healthy. May you live with ease.'",
+        "Now imagine them offering the same phrases back to you. Let yourself receive them, the way you'd let warm sun fall on your face.",
+        "Rest in that exchange for the remaining time, repeating the phrases slowly whenever your mind wanders."
+      ],
+      "guide": {
+        "type": "timer",
+        "minutes": 10
+      },
+      "tips": [
+        "Pets count as benefactors. Many people find their goodwill the easiest to feel.",
+        "It's fine if you feel nothing at first. Traditional teachers say the intention matters more than the feeling."
+      ],
+      "stop_if": "If thinking of this person brings up loss (for example, they have died) and the grief becomes too much, switch to a different benefactor or simply rest your attention on your breath and the feeling of your feet on the floor."
+    },
+    {
+      "id": "prayer-of-presence",
+      "mechanism": "secure-base",
+      "from": "theistic",
+      "title": "Resting in a loving presence",
+      "minutes": 10,
+      "why": "Many faith traditions describe God as a safe haven, someone you can turn to and who will not leave. Practices like Centering Prayer invite you not to ask or fix anything, just to rest in that presence, which can quiet a frightened, alone feeling.",
+      "steps": [
+        "Sit comfortably with your eyes closed or lowered.",
+        "Choose a short sacred word or phrase that expresses your trust, such as 'Abba', 'peace', 'be still', 'Allah', or 'here I am'.",
+        "Gently say the word inwardly as a sign that you are consenting to be held by God, however you understand God.",
+        "When thoughts, feelings or worries come, don't fight them. Return ever so gently to your word, as if setting something down.",
+        "At the end, sit in silence for a minute, then offer a simple line of thanks or a short familiar prayer before opening your eyes."
+      ],
+      "guide": {
+        "type": "timer",
+        "minutes": 10
+      },
+      "tips": [
+        "This comes from Centering Prayer (Thomas Keating). The word is a gesture of consent, not a mantra you must keep repeating.",
+        "If 'God' doesn't fit for you, the Compassionate Other or Benefactor practices offer the same kind of support without a religious frame."
+      ],
+      "stop_if": "If your image of God feels harsh or punishing and the practice brings fear or shame, stop and try the Compassionate Other practice instead. A trusted chaplain, pastor or spiritually sensitive counselor can help with this."
+    },
+    {
+      "id": "juxtaposition-small-belief",
+      "mechanism": "reconsolidation",
+      "from": "coherence",
+      "title": "Hold two truths side by side",
+      "minutes": 15,
+      "why": "Coherence Therapy holds that an old emotional 'rule' (like 'if I ask for help, I'll be a burden') can loosen when you feel it at the same moment as a lived experience that contradicts it. The brain notices the mismatch and can update the rule. This version stays with mild, everyday beliefs.",
+      "steps": [
+        "Pick a small, mildly bothersome pattern, something that feels like a 3 out of 10, such as always apologising, or avoiding asking questions at work. Not a traumatic memory.",
+        "Finish this sentence in writing, in your own words: 'Part of me believes that if I ..., then ... will happen.' Read it aloud slowly and notice it feels a little true.",
+        "Now write down one or two real experiences that contradict it, times when you did that thing and the feared result didn't happen, or when you saw someone else do it and they were fine.",
+        "Hold both in mind together: read the belief, then immediately read the contradicting memory. Say: 'I've been believing ..., and yet I also know ...'. Go back and forth 3 or 4 times, slowly.",
+        "Notice anything that shifts, like the belief feeling less certain or a little silly or sad. Don't force a change. Write one sentence about what you noticed."
+      ],
+      "guide": {
+        "type": "steps"
+      },
+      "tips": [
+        "Keep it small. This works best with low-stakes beliefs you can hold without strain.",
+        "Treat the old belief with respect. It usually made sense once, as a way to protect you."
+      ],
+      "stop_if": "Stop if your distress climbs above about 5 out of 10, or if a painful or traumatic memory starts to come up. Put the paper away, look around and name five things you can see, and do something ordinary like making tea. Deeper beliefs connected to painful history are best worked on with a trained therapist."
+    },
+    {
+      "id": "gentle-imagery-rescripting",
+      "mechanism": "reconsolidation",
+      "from": "schema",
+      "title": "Your adult self steps in",
+      "minutes": 15,
+      "why": "In Schema Therapy's imagery rescripting, you revisit an old scene in imagination and let a caring adult step in to give your younger self what was missing. Doing this gently can change how a memory feels without changing the facts. This self-guided version is only for mild, everyday memories.",
+      "steps": [
+        "Choose a mildly uncomfortable childhood moment, around 3 or 4 out of 10: being teased in class, feeling left out, being told off unfairly. Not abuse, violence or anything you've never told anyone.",
+        "Close your eyes and briefly picture the scene from the outside, like watching a film. See your younger self. Spend only a few seconds on the hard part.",
+        "Now imagine your adult self (or a kind, strong figure) walking into the scene. They stand next to the child and do what was needed: speak up, put an arm around them, explain that it isn't their fault.",
+        "Let the younger you hear what they needed to hear, such as 'You didn't do anything wrong' or 'I'm here now.' Notice how the child responds.",
+        "If it feels right, take the child somewhere safe and pleasant in your imagination.",
+        "Open your eyes, feel your feet on the floor, and write a sentence about what the younger you needed."
+      ],
+      "guide": {
+        "type": "steps"
+      },
+      "tips": [
+        "You are not reliving the memory. Move quickly past the hard moment to the part where help arrives.",
+        "If your adult self feels too shaky, send in someone stronger, like a protective grandparent, a favourite character, or the compassionate figure from the secure-base practices."
+      ],
+      "stop_if": "Stop straight away if distress rises above about 5 out of 10, if you start to feel numb or far away, or if a more serious memory surfaces. Open your eyes, press your feet into the floor, name things around you, and do something grounding. Rescripting painful or traumatic memories should be done with a trained therapist, not alone."
+    },
+    {
+      "id": "pause-and-wonder",
+      "mechanism": "mentalizing",
+      "from": "mbt",
+      "title": "Pause, rewind, wonder",
+      "minutes": 10,
+      "why": "Mentalizing means being able to think about what's going on in your own mind and in someone else's. Under stress it tends to collapse into certainty ('they obviously hate me'). Mentalization-Based Treatment helps you slow down, rewind and get curious again, and that tends to make relationships feel less threatening.",
+      "steps": [
+        "Pick a recent interaction that bothered you mildly: a short text, a sharp tone, being ignored.",
+        "Rewind it like a video. Write down only what was actually said and done, with no interpretations.",
+        "Write what you felt and what you assumed they were thinking, then add: 'How sure am I, from 0 to 100%?'",
+        "Now come up with at least three other possible things that might have been going on in their mind, such as tiredness, worry about something else, their own insecurity, or a misread.",
+        "Turn the curiosity toward yourself too: 'What was going on in me that made this land so hard? Was I already tired, hurt, anxious?'",
+        "End by noting one thing you could ask them, or one way you'd like to respond, that comes from curiosity rather than certainty."
+      ],
+      "guide": {
+        "type": "steps"
+      },
+      "tips": [
+        "The aim is to make your view less certain, not to excuse anyone. You can still decide that something wasn't okay.",
+        "If you're very upset, calm your body first (try the TIPP or resonance breathing practices). Mentalizing goes offline when arousal is high."
+      ],
+      "stop_if": "If you're too flooded to think about other perspectives, that's normal. Pause, calm your body, and come back later."
+    },
+    {
+      "id": "relationship-pattern-journal",
+      "mechanism": "mentalizing",
+      "from": "psychodynamic",
+      "title": "Find the pattern that repeats",
+      "minutes": 20,
+      "why": "Psychodynamic therapy notices that we often replay the same relationship pattern across many people. A well-studied method (Luborsky's 'core conflictual relationship theme') looks for three parts: what you wish for, how you expect others to respond, and how you then react. Seeing the pattern gives you a little more choice inside it.",
+      "steps": [
+        "Write down 3 short stories of recent moments with other people that left you upset, with a partner, parent, boss or friend. A few sentences each.",
+        "For each story, underline three things: what you wanted from the other person (your wish), how they responded or how you expected them to, and how you then felt or acted.",
+        "Look across the three stories. Is there a wish that repeats, like wanting to be seen, to be free, or to be taken care of? Is there an expected response that repeats, like being dismissed, controlled or left?",
+        "Ask yourself gently: 'Where did I first learn to expect this?' Just notice what comes to mind, without digging into painful detail.",
+        "Write one sentence that sums up the pattern, for example: 'I want to be heard, I expect to be brushed off, so I go quiet and resentful.'",
+        "Write one small experiment for this week, a moment where you might respond differently."
+      ],
+      "guide": {
+        "type": "timer",
+        "minutes": 20
+      },
+      "tips": [
+        "Patterns are clearer across several stories than inside one.",
+        "Be kind about what you find. These patterns usually started as sensible ways to protect yourself."
+      ],
+      "stop_if": "If asking 'where did I learn this?' pulls you toward painful or traumatic childhood memories, stop there and come back to the present: look around, notice your feet, do something ordinary. That exploration is best done with a therapist."
+    },
+    {
+      "id": "dbt-tipp",
+      "mechanism": "emotion-regulation",
+      "from": "dbt",
+      "title": "TIPP: cool down fast",
+      "minutes": 10,
+      "why": "When emotions spike, the thinking brain goes offline. DBT's TIPP skills use your body's physiology, through cold, movement and slow breathing, to bring arousal down in minutes so you can think again.",
+      "steps": [
+        "T for Temperature: fill a bowl with cold water (add ice if you have it). Hold your breath and put your face in for 15 to 30 seconds, or hold a cold pack over your eyes and cheeks. This triggers the 'dive reflex', which slows your heart rate.",
+        "I for Intense exercise: do 2 to 5 minutes of hard movement, such as fast stairs, jumping jacks or running on the spot, to burn off the stress energy.",
+        "P for Paced breathing: breathe out longer than you breathe in, for example in for 4 and out for 6, for a couple of minutes.",
+        "P for Paired muscle relaxation: as you breathe in, tense a muscle group (fists, shoulders); as you breathe out, let it go and say 'relax' in your head. Work through your body.",
+        "Rate your distress from 0 to 10 before and after. You don't need all four steps; use whichever ones are available."
+      ],
+      "guide": {
+        "type": "steps"
+      },
+      "tips": [
+        "Cold water works best for intense, sudden distress. Many people feel a change within 30 seconds.",
+        "Use TIPP to get through a wave, then come back to the problem once you've calmed down."
+      ],
+      "stop_if": "Skip the cold-water step if you have a heart condition, low heart rate, or an eating disorder, and skip intense exercise if you have a medical reason to avoid it. Check with your doctor first. If you're in crisis or thinking about harming yourself, contact a crisis line or emergency services now."
+    },
+    {
+      "id": "urge-surfing",
+      "mechanism": "emotion-regulation",
+      "from": "mindfulness",
+      "title": "Surf the wave",
+      "minutes": 10,
+      "why": "Strong urges and emotions rise, peak and pass like waves, usually within 20 to 30 minutes, if you don't feed them or fight them. Urge surfing comes from mindfulness-based relapse prevention and teaches you to watch the wave instead of being knocked over by it.",
+      "steps": [
+        "When you notice a strong urge or emotion, such as wanting to snap, scroll, drink or flee, pause and name it: 'An urge to ... is here.'",
+        "Sit down and find where you feel it in your body: tight chest, hot face, restless hands. Describe it to yourself as sensations: tight, buzzing, pressing, warm.",
+        "Imagine the feeling as a wave. Use your breath as a surfboard, riding it as it rises, without acting and without pushing it away.",
+        "Every minute or so, check: is it bigger, smaller or changing shape? Rate it 0 to 10.",
+        "Keep riding until it has dropped noticeably, then choose deliberately what to do next."
+      ],
+      "guide": {
+        "type": "timer",
+        "minutes": 10
+      },
+      "tips": [
+        "The urge often surges just before it falls. That peak is the moment to keep surfing.",
+        "You're not trying to make the feeling go away, only to let it move without obeying it."
+      ],
+      "stop_if": "If the urge is to harm yourself or someone else, don't surf it alone. Reach out to a crisis line or emergency services right away."
+    },
+    {
+      "id": "compassionate-letter",
+      "mechanism": "self-compassion",
+      "from": "cft",
+      "title": "A letter from your compassionate self",
+      "minutes": 15,
+      "why": "Most of us talk to ourselves far more harshly than we would to a friend. Compassion-Focused Therapy uses letter-writing from your 'compassionate self', the wise, warm part of you, to build a kinder inner voice that soothes instead of threatens.",
+      "steps": [
+        "Take a moment to slow your breathing and imagine yourself at your wisest and kindest, the version of you who helps a friend in trouble.",
+        "Pick something you're struggling with or criticising yourself for.",
+        "From that compassionate self, write a letter to yourself beginning 'Dear [your name]'. Acknowledge how hard this is: 'It makes sense that you feel ... because ...'.",
+        "Remind yourself that you're not alone. Lots of people struggle with exactly this.",
+        "Offer encouragement and one small, kind next step, the way a good coach would, not a critic.",
+        "Read it back slowly, ideally aloud, in a warm tone of voice."
+      ],
+      "guide": {
+        "type": "timer",
+        "minutes": 15
+      },
+      "tips": [
+        "Check the tone: if it sounds like a lecture, rewrite it as you would for a friend you love.",
+        "Keep the letter and reread it on hard days."
+      ],
+      "stop_if": "If kindness toward yourself brings up a lot of grief or feels unbearable (common for people who were treated harshly), shorten the letter to a single kind sentence and stop there. That reaction is worth exploring with a therapist."
+    },
+    {
+      "id": "metta-for-yourself",
+      "mechanism": "self-compassion",
+      "from": "metta",
+      "title": "Loving-kindness for yourself",
+      "minutes": 10,
+      "why": "Loving-kindness (metta) is a Buddhist practice of deliberately wishing well-being. Directing those wishes to yourself, with steady repetition, slowly makes warmth toward yourself feel more familiar and less awkward.",
+      "steps": [
+        "Sit comfortably and place a hand on your heart or somewhere that feels soothing.",
+        "Picture yourself as you are right now, or as a young child if that feels easier to be kind to.",
+        "Slowly repeat: 'May I be safe. May I be peaceful. May I be kind to myself. May I accept myself as I am.'",
+        "Let the words go in time with your breath. When your mind wanders, gently start the phrases again.",
+        "If it feels flat, begin with a benefactor or a pet for a minute, then turn the same warmth back toward yourself."
+      ],
+      "guide": {
+        "type": "timer",
+        "minutes": 10
+      },
+      "tips": [
+        "Change the phrases until they feel true for you. 'May I be a little kinder to myself today' is a fine start.",
+        "Feeling awkward or nothing at all is normal. Keep going without forcing a feeling."
+      ],
+      "stop_if": "If the practice brings strong sadness or self-criticism that keeps growing, stop, open your eyes and do something soothing and ordinary. Try the benefactor practice first next time."
+    },
+    {
+      "id": "befriend-a-protector",
+      "mechanism": "self-compassion",
+      "from": "ifs",
+      "title": "Get to know a protector part",
+      "minutes": 15,
+      "why": "Internal Family Systems (IFS) sees your mind as made of 'parts'. Your inner critic, worrier or perfectionist is usually a protector trying to keep you safe. Getting curious about it, instead of fighting it, brings out calm, compassionate 'Self-energy' and often softens the part.",
+      "steps": [
+        "Pick a familiar part that's easy to notice, such as the inner critic, the worrier or the people-pleaser.",
+        "Find it: where do you sense it, in your body or around it? What does it look or sound like?",
+        "Check how you feel toward it. If you feel annoyed or afraid of it, ask those feelings to step back a little so you can be curious. Keep going only once you feel some curiosity or calm.",
+        "Ask it, and wait for an answer to come: 'What are you trying to do for me?' and 'What are you afraid would happen if you stopped?'",
+        "Thank it for working so hard to protect you, even if its methods hurt.",
+        "Let it know you'll come back. Write down what you learned."
+      ],
+      "guide": {
+        "type": "steps"
+      },
+      "tips": [
+        "Answers can come as words, images, feelings or nothing at all. All of that is fine.",
+        "Stay with protectors. If a younger, very hurt part shows up, acknowledge it kindly ('I see you') and save deeper work for a session with an IFS therapist."
+      ],
+      "stop_if": "If very painful memories or overwhelming feelings start to come up, thank the parts, open your eyes, name what you can see around you, and stop for today. Working with deeply hurt parts is best done with an IFS-trained therapist."
+    },
+    {
+      "id": "leaves-on-a-stream",
+      "mechanism": "decentering",
+      "from": "act",
+      "title": "Leaves on a stream",
+      "minutes": 8,
+      "why": "Acceptance and Commitment Therapy (ACT) calls this 'defusion': seeing thoughts as passing words and pictures instead of facts you must obey. Placing them on leaves gives you a little distance, so they have less grip.",
+      "steps": [
+        "Sit comfortably and close your eyes or look softly at the floor.",
+        "Imagine sitting beside a gently flowing stream, with leaves floating past on the water.",
+        "Each time a thought comes, whether a worry, a memory, a plan or 'this is stupid', put it on a leaf and watch it float away.",
+        "If a thought keeps coming back, that's fine. Put it on a new leaf each time.",
+        "When you notice you've been pulled into a thought and lost the stream, gently notice that, then return to the stream. That noticing is the skill."
+      ],
+      "guide": {
+        "type": "timer",
+        "minutes": 8
+      },
+      "tips": [
+        "Don't speed the stream up to get rid of thoughts. You're letting them go, not pushing them away.",
+        "No stream? Use clouds in the sky, or cars passing on a road."
+      ]
+    },
+    {
+      "id": "externalize-the-problem",
+      "mechanism": "decentering",
+      "from": "narrative-therapy",
+      "title": "Give the problem a name",
+      "minutes": 15,
+      "why": "Narrative therapy says 'the person is not the problem; the problem is the problem.' When you name a struggle as something separate, such as 'the Worry' or 'the Gloom', you can study its tricks and notice times you've stood up to it.",
+      "steps": [
+        "Think of a struggle that feels like it defines you, like 'I'm anxious' or 'I'm a failure'.",
+        "Give it a name as if it were a separate character, such as 'the Worry Monster', 'the Fog' or 'Mr Not-Good-Enough'.",
+        "Interview it on paper. When does it show up? What does it tell you? What does it want you to do or avoid? Who in your life does it try to keep you from?",
+        "Now look for exceptions: times when the problem showed up and you didn't do what it said, even slightly. Write down at least one.",
+        "Ask: 'What does that exception say about what I value or what I'm capable of?'",
+        "Write one sentence about how you'd like your relationship with this problem to be."
+      ],
+      "guide": {
+        "type": "timer",
+        "minutes": 15
+      },
+      "tips": [
+        "Playful names help. Humour creates distance.",
+        "Small exceptions count, like getting out of bed despite the Gloom."
+      ]
+    },
+    {
+      "id": "not-mine-contemplation",
+      "mechanism": "decentering",
+      "from": "buddhist-dharma",
+      "title": "This is not me, not mine",
+      "minutes": 12,
+      "why": "In the Buddha's teaching on 'not-self' (anatta), you look closely at sensations, feelings and thoughts and see that they arise and pass on their own, so none of them is a fixed 'you'. Painful states feel less personal and less permanent when seen this way.",
+      "steps": [
+        "Sit comfortably and let your attention rest on your breath for a minute.",
+        "Notice whatever arises: a sound, a body sensation, a feeling, a thought. Briefly label it in your head as 'hearing', 'sensation', 'feeling' or 'thinking'.",
+        "Watch each one change and fade. Notice that you didn't choose for it to come or go.",
+        "When something painful arises, gently reflect, in the words of an early Buddhist teaching: 'This is not mine. This is not what I am. This is not my self.'",
+        "Notice the space in which things come and go. Rest there for a few breaths, then return to noting."
+      ],
+      "guide": {
+        "type": "timer",
+        "minutes": 12
+      },
+      "tips": [
+        "This is not about denying your feelings. It's about seeing them as passing events rather than your identity.",
+        "Keep labels soft and quick, a whisper in the mind rather than an analysis."
+      ],
+      "stop_if": "If you start to feel unreal, detached or disconnected from your body in a way that's unpleasant, stop the contemplation, open your eyes, move your body and name objects around you. Try a body-based practice instead, like the body scan."
+    },
+    {
+      "id": "fear-ladder-first-rung",
+      "mechanism": "exposure",
+      "from": "cbt",
+      "title": "Take the first rung on your fear ladder",
+      "minutes": 20,
+      "why": "Avoiding what scares us keeps the fear alive, because we never learn it's survivable. CBT exposure builds a 'fear ladder' and climbs it one small step at a time. Staying with mild discomfort until it eases teaches your brain the thing is safer than it thought.",
+      "steps": [
+        "Pick an everyday fear you avoid, such as making phone calls, crowded shops, speaking up, or touching a door handle. Not a traumatic memory.",
+        "Write 5 to 8 steps from easiest to hardest, and rate each from 0 to 10 for how scary it is. For phone calls: look at a contact (2), write a script (3), call a recorded line (4), call a shop with a simple question (5), and so on.",
+        "Choose a step that's only about a 3 or 4 out of 10. That's today's step.",
+        "Do it, and stay with it rather than escaping or using tricks to cut the anxiety short (like rushing, or keeping a 'safe' object). Notice the anxiety and let it be there.",
+        "Rate your distress at the start, at the peak, and when you finish. Write down what you predicted would happen, and what actually happened.",
+        "Repeat the same step on other days until it feels easy, then move up one rung."
+      ],
+      "guide": {
+        "type": "steps"
+      },
+      "tips": [
+        "Too easy is better than too hard. You set the pace.",
+        "Repeating a step several times teaches your brain more than doing it once heroically."
+      ],
+      "stop_if": "Stop if your distress goes above about 6 out of 10, or you feel panicky or unreal. Step back to an easier rung, breathe slowly with a longer out-breath, and try again another day. Don't use this for trauma memories, flashbacks or PTSD; trauma-focused exposure should be done with a trained therapist."
+    },
+    {
+      "id": "premeditatio-malorum",
+      "mechanism": "exposure",
+      "from": "stoicism",
+      "title": "Rehearse a small setback",
+      "minutes": 10,
+      "why": "The Stoics practised 'premeditatio malorum', calmly imagining a setback ahead of time. Looking at a feared outcome on purpose, in a measured way, makes it less shocking and reminds you of what you could still do if it happened.",
+      "steps": [
+        "Pick a mild, everyday worry, around 3 out of 10: your presentation going badly, a plan being cancelled, someone saying no.",
+        "Picture it briefly and plainly, as if reading a news report rather than watching a horror film: 'The presentation stumbles. I lose my place.'",
+        "Ask the Stoic questions: 'Is this within my control or not? If it happened, what could I still do? How would someone I admire handle it?'",
+        "Write down two or three concrete things you'd do in response.",
+        "End by turning back to the present: 'Right now, this hasn't happened. What is one useful thing I can do today?'"
+      ],
+      "guide": {
+        "type": "steps"
+      },
+      "tips": [
+        "Keep it brief and matter-of-fact. The goal is preparation, not dwelling.",
+        "If you notice yourself looping or catastrophising, that is worry, not this practice. Stop and come back to the present step."
+      ],
+      "stop_if": "If imagining the setback pushes your distress above about 5 out of 10, or you start spiralling, stop. Do the last step (what's one useful thing today?) and do something physical. If your worries are about trauma, health crises or loss, use this only with support."
+    },
+    {
+      "id": "thought-record",
+      "mechanism": "belief-restructuring",
+      "from": "cbt",
+      "title": "Put a thought on trial",
+      "minutes": 15,
+      "why": "In CBT, the 'thought record' helps you catch automatic thoughts that fuel bad feelings and check them against the evidence, the way a fair judge would. The aim is a more balanced thought, not forced positivity.",
+      "steps": [
+        "Write down the situation briefly: what happened, where, when.",
+        "Name the emotion and rate it 0 to 100.",
+        "Write the 'hot' thought, the one that stings most, like 'Everyone thinks I'm useless.'",
+        "List the evidence for it (facts only) and the evidence against it.",
+        "Write a more balanced thought that fits all the evidence, for example: 'One person seemed annoyed, but two thanked me this week.'",
+        "Re-rate the emotion 0 to 100 and notice any change, even a small one."
+      ],
+      "guide": {
+        "type": "steps"
+      },
+      "tips": [
+        "Ask: 'What would I say to a friend who had this thought?'",
+        "Even a 10-point drop counts as a win."
+      ]
+    },
+    {
+      "id": "judging-impressions",
+      "mechanism": "belief-restructuring",
+      "from": "stoicism",
+      "title": "Separate what happened from your judgment",
+      "minutes": 10,
+      "why": "Epictetus taught that 'it is not things that disturb us, but our judgments about things.' Stoics practised separating the bare event from the story added to it, and asking whether it's within their control. This loosens painful beliefs and shows you where to put your effort.",
+      "steps": [
+        "Pick something that's upsetting you today.",
+        "Write the bare facts, what a camera would record: 'My friend didn't reply for two days.'",
+        "Then write the judgment you added: 'She doesn't care about me.' Notice that this is an interpretation, not the event.",
+        "Draw two columns: 'Up to me' (my actions, my responses, my effort) and 'Not up to me' (others' choices, the past, outcomes).",
+        "Sort the situation into the columns. Choose one thing from 'Up to me' to act on, and let the rest be with a phrase like 'This is not up to me.'",
+        "In the evening, as Seneca did, briefly review: where did I add judgments today, and what did I do well?"
+      ],
+      "guide": {
+        "type": "steps"
+      },
+      "tips": [
+        "This is not about suppressing feelings, just about not piling a harsh story on top of them.",
+        "Keep the 'Up to me' column small and concrete."
+      ]
+    },
+    {
+      "id": "me-too-reach-out",
+      "mechanism": "belief-restructuring",
+      "from": "peer-support",
+      "title": "Find a 'me too'",
+      "minutes": 20,
+      "why": "Shame and hopelessness often rest on a hidden belief: 'I'm the only one, and something is uniquely wrong with me.' In peer support, hearing someone with the same struggle say 'me too' challenges that belief more powerfully than any argument.",
+      "steps": [
+        "Name the struggle you feel most alone with, in one sentence, just for yourself.",
+        "Find people who've lived it: a moderated peer forum, a charity's personal stories page, a memoir, or a recovery podcast. Look for well-run communities, like those run by established mental health charities.",
+        "Read or listen to two or three stories. Note any line that makes you think 'that's exactly how it is for me.'",
+        "Write down the belief you started with (e.g. 'Nobody else feels this') and one sentence about what these stories show instead.",
+        "If you feel ready, take one small step toward connection: reply to a post, look up a local or online peer group's next meeting, or tell one trusted person 'I've been struggling with ...'."
+      ],
+      "guide": {
+        "type": "timer",
+        "minutes": 20
+      },
+      "tips": [
+        "Lurking first is fine. Most people read for a while before sharing.",
+        "Stay away from spaces that compete over how bad things are or that encourage self-harm. Good peer spaces focus on hope and coping."
+      ],
+      "stop_if": "If what you're reading makes you feel worse, triggers urges to harm yourself, or describes trauma in detail, close it and do something grounding. If you're in crisis, contact a crisis line or emergency services rather than a forum."
+    },
+    {
+      "id": "resonance-breathing",
+      "mechanism": "interoception",
+      "from": "breathwork",
+      "title": "Resonance breathing",
+      "minutes": 5,
+      "why": "Breathing slowly, at about six breaths a minute, lines up your heart rhythm and breath in a way that strengthens your body's calming 'brake' (the vagus nerve). It also trains you to feel your body from the inside without fear.",
+      "steps": [
+        "Sit upright but relaxed, with one hand on your belly.",
+        "Breathe in gently through your nose for about 5 seconds, letting your belly rise.",
+        "Breathe out softly through your nose or pursed lips for about 5 seconds.",
+        "Keep the breath light. You don't need big breaths, just slow ones.",
+        "Follow the pacer and notice how the sensations in your chest, belly and hands change."
+      ],
+      "guide": {
+        "type": "breath",
+        "in": 5,
+        "hold": 0,
+        "out": 5,
+        "minutes": 5
+      },
+      "tips": [
+        "If you feel lightheaded, you're breathing too deeply. Make each breath smaller and quieter.",
+        "Twice a day for a few weeks tends to help more than a single long session."
+      ],
+      "stop_if": "If you feel dizzy, short of breath or panicky, return to your normal breathing and open your eyes. Some people with panic find attention on breathing makes them more anxious at first; try the body scan or pendulation instead."
+    },
+    {
+      "id": "pendulation",
+      "mechanism": "interoception",
+      "from": "somatic",
+      "title": "Swing between ease and unease",
+      "minutes": 10,
+      "why": "Somatic therapies teach 'pendulation': moving your attention gently between a place in your body that feels okay and a place that feels a little uncomfortable. Small, manageable doses of discomfort ('titration') teach your nervous system that it can feel things and come back to calm.",
+      "steps": [
+        "Sit comfortably and scan your body for a place that feels neutral or pleasant, like your hands, your feet on the floor, or your back against the chair. This is your 'resource'.",
+        "Rest your attention there for a minute. Describe the sensation: warm, heavy, steady, tingly.",
+        "Now notice a place with mild discomfort, like a tight jaw or a fluttery stomach, around 2 or 3 out of 10. Touch it with your attention for just a few breaths.",
+        "Return to your resource and let your body settle.",
+        "Swing back and forth like this a few times, spending more time in the resource than in the discomfort.",
+        "Finish in the resource, and notice anything that has shifted, such as a deeper breath, a yawn, or warmth."
+      ],
+      "guide": {
+        "type": "steps"
+      },
+      "tips": [
+        "Short visits to the discomfort work better than long ones. Less is more.",
+        "Yawning, sighing, gurgling stomachs and small shakes are signs of your body settling."
+      ],
+      "stop_if": "If sensations grow intense, memories start to come up, or you feel numb or far away, stop going to the uncomfortable spot. Open your eyes, press your feet into the floor, look around and name what you see, and stay with your resource. Deeper somatic work on trauma is best done with a trained practitioner."
+    },
+    {
+      "id": "body-scan",
+      "mechanism": "interoception",
+      "from": "mindfulness",
+      "title": "Body scan",
+      "minutes": 15,
+      "why": "The body scan, a core practice in Mindfulness-Based Stress Reduction (MBSR), moves your attention slowly through your body, noticing sensations without trying to change them. Over time this helps you read your body's signals earlier and relate to them with less alarm.",
+      "steps": [
+        "Lie down or sit comfortably. Let your eyes close or rest your gaze on the floor.",
+        "Start with your toes. Notice whatever is there: warmth, pressure, tingling, or nothing at all.",
+        "Move slowly up through your feet, ankles, calves, knees, thighs, hips, belly, chest, back, hands, arms, shoulders, neck, face and head.",
+        "For each area, simply notice and name the sensations, then let that area go as you move on.",
+        "When your mind wanders, which it will, note where it went and gently return to the body part you were on.",
+        "Finish by sensing your whole body breathing at once."
+      ],
+      "guide": {
+        "type": "timer",
+        "minutes": 15
+      },
+      "tips": [
+        "'Nothing' is a valid sensation. You're noticing, not looking for something special.",
+        "If you fall asleep, try sitting up or keeping your eyes open next time."
+      ],
+      "stop_if": "If focusing on a body area brings up distress or memories, skip that area, move your attention to your hands or feet or to sounds in the room, and open your eyes if that helps."
+    },
+    {
+      "id": "this-too-is-changing",
+      "mechanism": "non-clinging",
+      "from": "buddhist-dharma",
+      "title": "This too is changing",
+      "minutes": 10,
+      "why": "Buddhist teaching calls the grasping that hurts 'tanha' (craving) and its antidote 'anicca' (seeing that everything changes). Watching a craving or fear rise, peak and pass, without obeying it, shows you directly that it doesn't last, and that loosens its grip.",
+      "steps": [
+        "Sit somewhere comfortable and name, in a few words, what you're gripping right now: a person's reply, an outcome, a substance, a feeling of safety.",
+        "Close your eyes or lower your gaze and notice where that wanting lives in your body: chest, throat, stomach, hands.",
+        "Start the timer. Each time you notice the sensation, silently note 'changing' and watch it the way you'd watch a wave: rising, cresting, softening.",
+        "Notice that sounds, thoughts and breaths are also arriving and leaving. Let the craving be one more thing that comes and goes.",
+        "When the timer ends, ask: is the wanting exactly the same strength as when I started? Just notice, without judging the answer."
+      ],
+      "guide": {
+        "type": "timer",
+        "minutes": 8
+      },
+      "tips": [
+        "You're not trying to make the craving vanish. You're learning that you can feel it without having to act on it.",
+        "If your mind wanders into planning or replaying, that's normal. Gently come back to the body."
+      ],
+      "stop_if": "If watching the feeling makes it swell into panic or overwhelm, open your eyes, look around and name five things you can see, and switch to something steadying like a walk or slow breathing."
+    },
+    {
+      "id": "dichotomy-of-control",
+      "mechanism": "non-clinging",
+      "from": "stoicism",
+      "title": "Two columns",
+      "minutes": 10,
+      "why": "The Stoic Epictetus opened his handbook with the 'dichotomy of control': some things are up to us (our choices, effort, how we respond) and most things aren't. Sorting your worry into those two piles lets you put down what was never yours to carry and put your energy where it can work.",
+      "steps": [
+        "Write the situation that's weighing on you at the top of a page in one sentence.",
+        "Draw a line down the middle. Label the left column 'Up to me' and the right 'Not up to me'.",
+        "List every piece of the situation in one column or the other: other people's opinions, the past, outcomes, the weather go right; your words, effort, attitude and next action go left.",
+        "Look at the right column and, for each item, write or say: 'This is not mine to control. I can let it be.'",
+        "From the left column, circle one action you will take today, and do it or schedule it."
+      ],
+      "guide": {
+        "type": "steps"
+      },
+      "tips": [
+        "Many things are partly up to you. Split them: 'whether I get the job' is not, 'how well I prepare' is.",
+        "Letting go of the right column doesn't mean not caring. It means caring without gripping."
+      ]
+    },
+    {
+      "id": "meaning-beyond-me",
+      "mechanism": "transcendent-frame",
+      "from": "meaning-centered",
+      "title": "Who is life asking me to show up for?",
+      "minutes": 15,
+      "why": "Viktor Frankl, who founded logotherapy after surviving the Nazi camps, called it 'self-transcendence': we suffer less helplessly when we're oriented toward something or someone beyond ourselves. Walking outside while holding that question widens your view past your own pain.",
+      "steps": [
+        "Go outside, ideally somewhere with sky, trees or water, and start walking slowly.",
+        "For the first few minutes, just look up and out. Notice how big the sky is, how old the trees or buildings are.",
+        "Quietly ask: 'Who or what is bigger than my pain? Who or what might need me?' It can be a person, a cause, a craft, future generations, nature.",
+        "Let answers come without forcing them. When one feels true, stay with it for a while.",
+        "Before you head back, choose one small way to serve or honor that thing this week."
+      ],
+      "guide": {
+        "type": "timer",
+        "minutes": 12
+      },
+      "tips": [
+        "Frankl's question was not 'what do I want from life?' but 'what is life asking of me?' Try asking it that way.",
+        "If you can't get outside, a window and a photo of a vast landscape still help."
+      ]
+    },
+    {
+      "id": "breath-prayer",
+      "mechanism": "transcendent-frame",
+      "from": "theistic",
+      "title": "Breath prayer",
+      "minutes": 5,
+      "why": "Christians, Muslims, Jews and others have long paired a short phrase with the breath (the Jesus Prayer of Eastern Orthodoxy is one famous example). Resting in a sense of being held by something larger can ease fear, and slow breathing calms your body. You're welcome here whatever you believe.",
+      "steps": [
+        "Choose a short phrase for the in-breath and one for the out-breath. Examples: 'Be still' / 'and know'; 'Held' / 'I am not alone'; or words from your own tradition.",
+        "If you don't believe in God, you can address life, the universe, your ancestors, or simply love.",
+        "Sit comfortably, let your shoulders drop, and start the pacer.",
+        "Silently say the first phrase as you breathe in and the second as you breathe out.",
+        "When your mind wanders, return to the words without scolding yourself."
+      ],
+      "guide": {
+        "type": "breath",
+        "in": 4,
+        "hold": 0,
+        "out": 6,
+        "minutes": 5
+      },
+      "tips": [
+        "Keep the phrase short enough to fit one breath.",
+        "It's fine if it feels awkward at first. Repetition is the point."
+      ]
+    },
+    {
+      "id": "serenity-prayer-sort",
+      "mechanism": "transcendent-frame",
+      "from": "twelve-step",
+      "title": "Serenity, courage, wisdom",
+      "minutes": 10,
+      "why": "Twelve-step fellowships open meetings with the Serenity Prayer and invite members to 'turn over' what they can't fix to a 'higher power', which each person defines for themselves (for many it's the group, nature, or a good orderly direction). Handing over what you can't carry frees you to act on what you can.",
+      "steps": [
+        "Read slowly: 'Grant me the serenity to accept the things I cannot change, courage to change the things I can, and wisdom to know the difference.'",
+        "Write down one thing you need serenity about: something you cannot change.",
+        "Write one thing you need courage for: something you can change.",
+        "Pick a 'higher power' that works for you, whether God, the universe, the people who love you, or simply 'not me'. Imagine handing the first item to it, out loud or on paper.",
+        "Take one small action on the courage item today."
+      ],
+      "guide": {
+        "type": "steps"
+      },
+      "tips": [
+        "You don't need to be in recovery or religious to use this. Many atheists say it as an intention rather than a prayer.",
+        "Saying it aloud often lands differently than reading it silently."
+      ]
+    },
+    {
+      "id": "activity-scheduling",
+      "mechanism": "behavioral-activation",
+      "from": "ba",
+      "title": "Plan tomorrow on purpose",
+      "minutes": 15,
+      "why": "Behavioral activation is built on a simple finding: when you feel low, you do less, then feel lower. Scheduling small activities ahead of time, rather than waiting until you feel like it, breaks that spiral, because action often comes before motivation, not after.",
+      "steps": [
+        "Write down three kinds of activity: small pleasures (a song, a shower, a favorite snack), small accomplishments (one dish washed, one email sent) and connection (a text to a friend).",
+        "Rate each from 1 to 10 for how hard it feels right now, and circle two or three that are a 2 or 3.",
+        "Put them on tomorrow's schedule at specific times, as you would an appointment: 'Tuesday 10am: walk to the corner shop.'",
+        "When you do one, rate it afterward: pleasure 0 to 10 and mastery (sense of accomplishment) 0 to 10.",
+        "At day's end, look at the ratings. Notice which ones lifted you even a little, and schedule more of those."
+      ],
+      "guide": {
+        "type": "steps"
+      },
+      "tips": [
+        "Make it smaller than you think you need. 'Put on shoes' counts.",
+        "Do it whether or not you feel like it, then notice your mood afterward. That's the experiment."
+      ]
+    },
+    {
+      "id": "ten-minute-move",
+      "mechanism": "behavioral-activation",
+      "from": "exercise",
+      "title": "Ten minutes of movement",
+      "minutes": 10,
+      "why": "Even short bouts of movement reliably lift mood for many people, and finishing something physical gives you a small sense of mastery. You don't need a workout; you need ten minutes of moving more than you were.",
+      "steps": [
+        "Pick something you can do right now: a brisk walk, dancing to three songs, climbing stairs, gentle stretching.",
+        "Put on whatever shoes or clothes make it possible. That's step one done.",
+        "Start the timer and move at a pace where you can talk but feel your heart beat a bit faster.",
+        "Halfway through, notice one thing around you: light, air, a sound.",
+        "When the timer ends, rate your mood 0 to 10 and compare it to before."
+      ],
+      "guide": {
+        "type": "timer",
+        "minutes": 10
+      },
+      "tips": [
+        "Outdoors tends to give more lift than indoors, if you can.",
+        "If ten minutes feels like too much, do two. Showing up matters more than intensity."
+      ],
+      "stop_if": "Stop if you feel chest pain, dizziness or unusual breathlessness, and talk to a doctor before trying again."
+    },
+    {
+      "id": "values-bullseye",
+      "mechanism": "values-action",
+      "from": "act",
+      "title": "Values bull's-eye",
+      "minutes": 15,
+      "why": "Acceptance and Commitment Therapy (ACT) helps you act on what matters to you even while painful feelings are present. The bull's-eye exercise shows how close your life is to your values right now and points to one step closer, so your choices come from your values rather than your mood.",
+      "steps": [
+        "Draw a target with four quarters: Work/Learning, Relationships, Personal Growth/Health, Leisure.",
+        "In each quarter, write a few words about the kind of person you want to be there. Write how you want to act, not outcomes: 'patient and present with my kids,' not 'kids who behave.'",
+        "Put an X in each quarter showing how close you've been living to that lately: the center means fully, the edge means far off.",
+        "Pick the quarter where the gap matters most to you.",
+        "Choose one small action this week that would move your X one ring closer, and write down when you'll do it."
+      ],
+      "guide": {
+        "type": "steps"
+      },
+      "tips": [
+        "Values are directions, like 'west'. You never arrive, you just keep heading that way.",
+        "Expect discomfort to come along. ACT says you can take it with you rather than wait for it to leave."
+      ]
+    },
+    {
+      "id": "three-sources-of-meaning",
+      "mechanism": "values-action",
+      "from": "meaning-centered",
+      "title": "Three roads to meaning",
+      "minutes": 15,
+      "why": "Frankl described three sources of meaning that suffering can't fully take away: what you give (creating or doing), what you receive (love, beauty, nature) and the stance you take toward what you can't change. Naming yours reminds you there is still something worth doing.",
+      "steps": [
+        "Write 'Giving' at the top of a page and list things you create, contribute or do for others, even small ones.",
+        "Write 'Receiving' and list people, places, music or moments that move you.",
+        "Write 'Stance' and finish this sentence: 'Even with what I'm facing, I want to meet it with...' (courage, humor, honesty, dignity).",
+        "Read all three lists and circle one item from any list that you can act on today.",
+        "Do it, or put it on today's plan with a time."
+      ],
+      "guide": {
+        "type": "steps"
+      },
+      "tips": [
+        "If a list feels empty, think back to a time before the pain and write what used to be there.",
+        "Small counts: watering a plant is giving."
+      ]
+    },
+    {
+      "id": "evening-review",
+      "mechanism": "values-action",
+      "from": "stoicism",
+      "title": "Seneca's evening review",
+      "minutes": 5,
+      "why": "Seneca described reviewing each day before sleep: what did I do well, where did I fall short, what will I do better? The Stoics held that acting well, with honesty, courage, fairness and self-control, is the one good no circumstance can take from you, so this keeps attention on your own conduct, which you control.",
+      "steps": [
+        "At the end of the day, sit with a notebook for a few minutes.",
+        "Write one moment today when you acted the way you want to act.",
+        "Write one moment you fell short, plainly and without beating yourself up, the way a fair coach would.",
+        "Write what you'll try differently tomorrow in a similar moment.",
+        "Close the notebook and let the day be finished."
+      ],
+      "guide": {
+        "type": "steps"
+      },
+      "tips": [
+        "Seneca said to examine yourself as you would a friend: honestly, but with goodwill.",
+        "Keep it brief. This is a review, not a trial."
+      ]
+    },
+    {
+      "id": "readiness-rulers",
+      "mechanism": "motivation",
+      "from": "mi",
+      "title": "Importance and confidence rulers",
+      "minutes": 10,
+      "why": "Motivational Interviewing (MI) is a counseling approach that helps people find their own reasons to change instead of being lectured. Its 'rulers' let you hear yourself argue for change ('change talk') and spot whether you're stuck on wanting it or on believing you can.",
+      "steps": [
+        "Name one change you're thinking about, in a sentence.",
+        "On a 0 to 10 scale, how important is this change to you? Write the number.",
+        "Ask: 'Why that number and not a lower one?' Write every reason. These are your own reasons for change.",
+        "Now rate 0 to 10: if you decided to do it, how confident are you that you could?",
+        "Ask: 'What would move my confidence up by one point?' Write one or two answers.",
+        "Choose the smallest of those and decide when you'll try it."
+      ],
+      "guide": {
+        "type": "steps"
+      },
+      "tips": [
+        "Asking why your number isn't LOWER is the trick. Asking why it isn't higher only produces excuses.",
+        "Feeling two ways about change is normal. MI calls it ambivalence, and it isn't a flaw."
+      ]
+    },
+    {
+      "id": "honest-tally",
+      "mechanism": "motivation",
+      "from": "twelve-step",
+      "title": "An honest tally",
+      "minutes": 15,
+      "why": "Twelve-step Step One asks you to admit that a pattern has become unmanageable. Many people find that honestly naming its cost, without shame, is what finally tips them toward change and toward asking for help.",
+      "steps": [
+        "Name the pattern you're wrestling with: a substance, a behavior, a relationship, a habit.",
+        "Write what it gives you. Be honest; it does something for you, or you wouldn't keep doing it.",
+        "Write what it has cost you: health, money, time, trust, self-respect, people.",
+        "Write any times you tried to control it on your own, and what happened.",
+        "Read it back and finish this sentence: 'Right now, I'm ready to...' Even 'look up one meeting' counts."
+      ],
+      "guide": {
+        "type": "steps"
+      },
+      "tips": [
+        "This is a step toward help, not a verdict on you. Most people who get free don't do it alone.",
+        "Open meetings and online meetings let you listen without saying a word."
+      ],
+      "stop_if": "If this brings up shame so heavy it feels unsafe, put the page away and talk to someone. If you're physically dependent on alcohol, benzodiazepines or opioids, don't stop suddenly on your own: see a doctor first, because withdrawal can be dangerous."
+    },
+    {
+      "id": "externalizing-letter",
+      "mechanism": "narrative",
+      "from": "narrative-therapy",
+      "title": "A letter to the problem",
+      "minutes": 15,
+      "why": "Narrative therapy holds that 'the person is not the problem; the problem is the problem.' Giving the problem a name and writing to it as something outside you makes room to see its tricks and to notice times you've already stood up to it.",
+      "steps": [
+        "Give the problem a name, like 'the Fog', 'the Critic', or 'Old Panic'.",
+        "Write a letter to it, starting 'Dear ___,'. Tell it how it shows up, what it tells you, and what it has tried to take from you.",
+        "Write about at least one time it didn't win, even partly: a day you got out of bed anyway, a moment you ignored it. Narrative therapists call these 'unique outcomes'.",
+        "Tell it what you want your life to be about instead.",
+        "Sign it, and read it aloud if you can."
+      ],
+      "guide": {
+        "type": "timer",
+        "minutes": 12
+      },
+      "tips": [
+        "Humor and anger are both welcome. It's your letter.",
+        "Keep the letter. Re-reading the 'times it didn't win' part on a hard day helps."
+      ],
+      "stop_if": "If writing pulls you deep into painful memories or leaves you feeling worse and shaky, stop, put the page aside, do something grounding like a walk or a warm drink, and come back another day or with a counselor."
+    },
+    {
+      "id": "legacy-letter",
+      "mechanism": "narrative",
+      "from": "meaning-centered",
+      "title": "What I want them to know",
+      "minutes": 20,
+      "why": "Meaning-centered therapy, developed for people facing serious illness, includes a 'legacy project': passing on what you've learned and who you've been. Seeing your life as a story that reaches others helps it feel whole and worth something, even in the middle of hard chapters.",
+      "steps": [
+        "Choose a person to write to: a child, a friend, a younger you, or someone not yet born.",
+        "Write about a few things you've learned the hard way and how you learned them.",
+        "Write about moments you're proud of, people who shaped you, and what you cared about most.",
+        "Write what you hope for them.",
+        "Decide whether to keep it, share it, or add to it over time."
+      ],
+      "guide": {
+        "type": "timer",
+        "minutes": 15
+      },
+      "tips": [
+        "You don't need to be dying, old or wise to do this. Anyone has a story worth passing on.",
+        "Voice notes or photos with captions work just as well as writing."
+      ],
+      "stop_if": "If it brings up grief you can't hold right now, set it aside, do something comforting, and pick it back up later or with someone you trust."
+    },
+    {
+      "id": "gentle-expressive-writing",
+      "mechanism": "narrative",
+      "from": "expressive-writing",
+      "title": "Writing toward a story",
+      "minutes": 15,
+      "why": "James Pennebaker's research found that writing your deepest thoughts and feelings about a stressful experience for 15 to 20 minutes, over a few days, can ease distress for some people. It seems to help most when the writing moves from raw feeling toward understanding: a story you can make sense of.",
+      "steps": [
+        "Pick something stressful you're living with now, NOT the most traumatic thing that ever happened to you. Begin with a medium-sized difficulty.",
+        "Start the timer and write continuously about your thoughts and feelings about it. Don't worry about spelling or grammar. No one will read it.",
+        "As you go, try linking pieces: 'because,' 'I realize,' 'it makes sense that.'",
+        "Toward the end, write a few lines about what this has taught you or what you want the next chapter to look like.",
+        "When the timer ends, close the page. You can tear it up if you like. Do something ordinary and pleasant afterward."
+      ],
+      "guide": {
+        "type": "timer",
+        "minutes": 15
+      },
+      "tips": [
+        "Pennebaker's studies used three or four sessions on separate days; one at a time is fine.",
+        "Feeling a little sad right after is common and usually fades within hours."
+      ],
+      "stop_if": "Stop at once if you start reliving a trauma (flashbacks, feeling it's happening now, numbness or panic). Ground yourself: feet on the floor, name what you see, cold water on your hands. Trauma memories are best worked through with a trained therapist, not alone."
+    },
+    {
+      "id": "interpersonal-circle",
+      "mechanism": "social-connection",
+      "from": "ipt",
+      "title": "Your circle map",
+      "minutes": 15,
+      "why": "Interpersonal Psychotherapy (IPT) treats depression by looking at your relationships, starting with an 'interpersonal inventory' of who is in your life. Mapping it shows who could support you and which connection is worth tending first.",
+      "steps": [
+        "Draw three circles around a dot that represents you: close, middle, outer.",
+        "Write names in each ring: people you'd call in a crisis go inside, friendly acquaintances go further out. Include pets, groups and online friends if they matter.",
+        "Next to each name, mark + if time with them tends to lift you, − if it drains you, and ~ if it's mixed.",
+        "Notice: who has drifted outward that you miss? Who is a + you rarely see?",
+        "Pick one person and one small move this week: a text, a call, a coffee invitation."
+      ],
+      "guide": {
+        "type": "steps"
+      },
+      "tips": [
+        "A sparse map is common and not a judgment on you. It's simply where to start.",
+        "People on the outer ring often would welcome being moved inward."
+      ]
+    },
+    {
+      "id": "loving-kindness",
+      "mechanism": "social-connection",
+      "from": "metta",
+      "title": "Loving-kindness",
+      "minutes": 10,
+      "why": "Metta (Pali for 'loving-kindness') is a Buddhist practice of silently wishing well to yourself and others. Studies suggest it can increase feelings of warmth and connection, and it works even when you're alone, because it changes how you hold people in mind.",
+      "steps": [
+        "Sit comfortably and bring to mind someone who easily makes you smile: a friend, grandparent, child or pet.",
+        "Silently offer them: 'May you be safe. May you be well. May you be at ease.'",
+        "Then offer the same words to yourself. If that feels hard, picture yourself as a child.",
+        "Then to someone neutral, like a cashier or neighbor you barely know.",
+        "Finally widen it: 'May all beings be safe, well and at ease.' Start the timer and repeat at your own pace."
+      ],
+      "guide": {
+        "type": "timer",
+        "minutes": 8
+      },
+      "tips": [
+        "You don't have to feel warmth. The wishing itself is the practice; feelings often follow later.",
+        "Change the words to ones that feel natural to you."
+      ],
+      "stop_if": "If directing kindness at yourself brings up a flood of grief or self-criticism, return to the easy person or simply rest with your breath. That's a common reaction, and you can come back to it later."
+    },
+    {
+      "id": "peer-group-first-step",
+      "mechanism": "social-connection",
+      "from": "peer-support",
+      "title": "Find your people",
+      "minutes": 20,
+      "why": "Peer support groups bring together people who share an experience: grief, chronic illness, caregiving, addiction, mental health. Being with people who 'get it' without explanation eases isolation and shame in a way that's hard to get anywhere else.",
+      "steps": [
+        "Name the experience you'd most like to talk about with people who've been there.",
+        "Search for '[your experience] support group' plus your town, or 'online'. Look at national organizations (like NAMI, DBSA or Mind), hospitals, libraries and faith communities.",
+        "Pick one group that meets in the next two weeks and write down the date, time and link or address.",
+        "Decide your only goal for the first visit: just show up and listen. You don't have to speak.",
+        "Tell one person you're going, or set a reminder."
+      ],
+      "guide": {
+        "type": "steps"
+      },
+      "tips": [
+        "It often takes trying two or three groups to find one that fits.",
+        "Arriving a few minutes early or staying after is where the real connection often happens."
+      ]
+    },
+    {
+      "id": "feeling-beneath-feeling",
+      "mechanism": "emotional-processing",
+      "from": "eft",
+      "title": "The feeling under the feeling",
+      "minutes": 10,
+      "why": "Emotion-focused approaches (EFT) distinguish 'secondary' emotions, like irritation or numbness, which often cover more tender 'primary' ones like hurt, fear or longing. Gently finding and naming the primary feeling, and what it needs, helps the emotion complete instead of looping.",
+      "steps": [
+        "Think of a recent situation that left you upset, a medium one rather than the worst.",
+        "Name the first feeling on the surface: annoyed, flat, anxious.",
+        "Put a hand on your chest or belly, breathe slowly, and ask: 'If I look just underneath this, what's there?' Wait. It might be hurt, sadness, fear, shame or longing.",
+        "Name it in a sentence: 'Underneath, I feel ___.' Notice where it sits in your body.",
+        "Ask what that feeling needs: comfort, protection, to be seen, to set a boundary. Offer yourself a little of it, in words or a gesture."
+      ],
+      "guide": {
+        "type": "steps"
+      },
+      "tips": [
+        "Go slowly. If nothing appears, 'I don't know yet' is a fine answer.",
+        "Simply naming an emotion often softens it a little."
+      ],
+      "stop_if": "If you feel flooded, numb or pulled into an old painful memory, open your eyes, press your feet into the floor, name five things you can see, and switch to something calming. Deeper emotional work is best done with a therapist."
+    },
+    {
+      "id": "feelings-letter-unsent",
+      "mechanism": "emotional-processing",
+      "from": "expressive-writing",
+      "title": "Say it on paper",
+      "minutes": 15,
+      "why": "Putting feelings into words, as in Pennebaker's expressive writing, gives emotions you've held back somewhere to go. Writing it all out with no plan to send it lets you say the full thing safely.",
+      "steps": [
+        "Pick a feeling you've been swallowing about a current situation, such as anger at a coworker or sadness about a friendship.",
+        "Start the timer. Write to whoever or whatever it's about, saying everything you haven't said. Don't edit.",
+        "Notice where the feeling is in your body as you write. Pause and breathe whenever you need to.",
+        "When it eases, write one line about what you need now.",
+        "Decide what to do with the page: keep it, shred it, burn it safely. Don't send it today."
+      ],
+      "guide": {
+        "type": "timer",
+        "minutes": 12
+      },
+      "tips": [
+        "Stay with present-day situations when doing this alone.",
+        "If you later want to say some of it for real, rewrite it calmly first."
+      ],
+      "stop_if": "If you start reliving a traumatic event or feel panicky, numb or out of your body, stop writing. Ground yourself with your senses (cold water, feet on the floor, describing the room aloud) and save that material for a trained therapist."
+    },
+    {
+      "id": "grief-conversation",
+      "mechanism": "emotional-processing",
+      "from": "ipt",
+      "title": "Remembering the whole person",
+      "minutes": 15,
+      "why": "When IPT works with grief, it helps people 'facilitate mourning': remembering the relationship fully, good and hard parts both, so feelings that got stuck can move. Grief that's allowed to flow tends to soften over time; grief that's held at arm's length often stays frozen.",
+      "steps": [
+        "Choose a loss you're grieving: a person, a relationship, a pet, a role or a way of life.",
+        "Look at a photo or object connected to it, if you have one.",
+        "Write or speak aloud a few things you loved and miss.",
+        "Then, if it feels right, a few things that were hard or that you wish had been different. Mixed feelings are normal.",
+        "End by naming one way you carry them, or that time, forward, and one person you could talk to about them this week."
+      ],
+      "guide": {
+        "type": "timer",
+        "minutes": 12
+      },
+      "tips": [
+        "Tears are fine. So is feeling nothing in particular today.",
+        "Sharing a memory with someone else who knew them can be powerful."
+      ],
+      "stop_if": "If the loss was sudden, violent or traumatic, or this leaves you feeling hopeless or unsafe, stop and reach out to a grief counselor, a trusted person, or a crisis line rather than continuing alone."
     }
   ]
 }

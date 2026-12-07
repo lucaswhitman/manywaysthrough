@@ -17,7 +17,7 @@
   }
   .path-cta:hover { background: var(--sun); color: var(--ground-deep); }
 
-  main { position: relative; flex: 1; min-width: 0; }
+  main { position: relative; z-index: 1; flex: 1; min-width: 0; }
   header { position: absolute; top: 22px; left: 28px; z-index: 2; pointer-events: none; max-width: 520px; }
   h1 { font: 400 44px/1 var(--serif); letter-spacing: -.01em; margin: 0; }
   header p { margin: 8px 0 0; font: 400 14px/1.45 var(--sans); color: var(--ink-soft); }
@@ -52,13 +52,26 @@
   .node.g-untested .halo { opacity: .35; stroke-width: 1; stroke-dasharray: 2 3; }
   .node.g-contradicted .halo { opacity: 1; stroke: var(--against); stroke-width: 2; stroke-dasharray: 4 3; }
 
+  .focused .flow:not(.on) { opacity: 0; }
+  .focused .flow.on.f-supported { opacity: 1; }
+  .focused .flow.on.f-mixed { opacity: .85; }
+  .focused .flow.on.f-preliminary { opacity: .6; }
+  .focused .flow.on.f-target { opacity: .5; }
+  .pop, .node .glow, .ripple { transform-origin: 0 0; }
+  .ripple { fill: none; stroke: var(--sun); stroke-width: 2; pointer-events: none; opacity: 0; }
   @media (prefers-reduced-motion: no-preference) {
-    .reveal .edge { animation: fade .9s both; animation-delay: var(--d); }
+    .reveal .edge, .reveal .flow { animation: fade .9s both; animation-delay: var(--d); }
+    .reveal .pop { animation: pop .7s cubic-bezier(.2, 1.5, .4, 1) both; animation-delay: var(--d); }
+    .node.mechanism .glow { animation: breathe 5s ease-in-out infinite alternate; animation-delay: var(--b); }
+    .ripple { animation: ripple 1.1s ease-out; }
     @keyframes fade { from { opacity: 0; } }
+    @keyframes pop { from { transform: scale(0); opacity: 0; } }
+    @keyframes breathe { from { transform: scale(.8); opacity: .1; } to { transform: scale(1.2); opacity: .32; } }
+    @keyframes ripple { from { transform: scale(1); opacity: .9; } to { transform: scale(5); opacity: 0; } }
   }
 
   aside {
-    width: 420px; flex: none; overflow-y: auto; padding: 30px 32px 48px;
+    position: relative; z-index: 1; width: 420px; flex: none; overflow-y: auto; padding: 30px 32px 48px;
     background: var(--panel); backdrop-filter: blur(10px); border-left: 1px solid var(--rule);
   }
   aside h2 { font: 400 32px/1.1 var(--serif); margin: 0 0 6px; letter-spacing: -.01em; }
@@ -69,6 +82,8 @@
   .row:first-of-type { border-top: 0; }
   .row-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
   .jargon { font-style: italic; color: var(--ink-soft); }
+  a.plink { font: 500 15px var(--sans); text-decoration: none; border-bottom: 1px solid var(--rule); }
+  a.plink:hover, a.plink:focus-visible { border-color: var(--sun); }
   .chips { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 8px; }
   .legend { display: grid; grid-template-columns: 58px 1fr; gap: 8px 12px; align-items: center; font: 400 13px var(--sans); color: var(--ink-soft); margin-top: 10px; }
   .legend svg { width: 58px; height: 10px; cursor: default; }
@@ -85,6 +100,7 @@
 </style>
 </head>
 <body>
+<canvas id="sky" aria-hidden="true"></canvas>
 <main>
   <header>
     <h1>Being Human</h1>
@@ -95,6 +111,7 @@
 </main>
 <aside id="panel" aria-live="polite"></aside>
 
+<script src="sky.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script>
 const W = 1400, H = 1120, TOP = 190;
@@ -172,27 +189,32 @@ fetch('data/map.json', { cache: 'no-store' }).then(r => r.json()).then(data => {
   const edges = world.append('g').selectAll('path').data(edgeData).join('path')
     .attr('class', d => `edge ${d.cls}`).attr('d', d => curve(d.a, d.b))
     .style('--d', d => `${(Math.min(d.a.x, d.b.x) / W) * 1100}ms`);
+  // Pulses of light riding the lines, source to target. Untested and contradicted lines carry none.
+  const flows = world.append('g').selectAll('path').data(edgeData.filter(d => d.cls !== 'untested' && d.cls !== 'contradicted')).join('path')
+    .attr('class', d => `flow f-${d.cls}`).attr('d', d => curve(d.a, d.b))
+    .style('--d', d => `${(Math.min(d.a.x, d.b.x) / W) * 1100 + 600}ms`).style('--o', () => `${-Math.random() * 3}s`);
 
   const nodeSel = world.append('g').selectAll('g').data(nodes).join('g')
     .attr('class', d => `node ${d.kind}`).attr('transform', d => `translate(${d.x},${d.y})`)
     .attr('tabindex', 0).attr('role', 'button').attr('aria-label', d => d.name);
-  nodeSel.filter(d => d.kind === 'mechanism').append('circle').attr('class', 'glow').attr('r', d => d.r * 1.9);
-  nodeSel.append('circle').attr('class', 'halo').attr('r', d => d.kind === 'mechanism' ? d.r + 6 : 11);
-  nodeSel.append('circle').attr('class', 'dot')
+  const inner = nodeSel.append('g').attr('class', 'pop').style('--d', d => `${(d.x / W) * 900 + (d.y / H) * 300}ms`);
+  inner.filter(d => d.kind === 'mechanism').append('circle').attr('class', 'glow').attr('r', d => d.r * 1.9).style('--b', () => `${-Math.random() * 5}s`);
+  inner.append('circle').attr('class', 'halo').attr('r', d => d.kind === 'mechanism' ? d.r + 6 : 11);
+  inner.append('circle').attr('class', 'dot')
     .attr('r', d => d.kind === 'mechanism' ? d.r : d.kind === 'condition' ? 6.5 : 5.5)
     .attr('fill', d => d.kind === 'modality' ? TRADITION[d.tradition] : null);
-  nodeSel.append('text').text(d => d.name)
+  inner.append('text').text(d => d.name)
     .attr('x', d => d.kind === 'condition' ? -14 : d.kind === 'modality' ? 12 : 0)
     .attr('y', d => d.kind === 'mechanism' ? d.r + 18 : 4.5);
 
-  setTimeout(() => world.classed('reveal', false), 2200);
+  setTimeout(() => world.classed('reveal', false), 2600);
 
   // ---- focus logic
   let selected = null;
   function highlight(id) {
     world.classed('focused', !!id);
     nodeSel.classed('on', false).classed('selected', false).attr('class', function () { return this.getAttribute('class').replace(/ g-\w+/g, ''); });
-    edges.classed('on', false);
+    edges.classed('on', false); flows.classed('on', false);
     if (!id) return;
     const n = byId[id], on = new Set([id]), grade = {};
     if (n.kind === 'condition') {
@@ -209,6 +231,8 @@ fetch('data/map.json', { cache: 'no-store' }).then(r => r.json()).then(data => {
       edges.classed('on', d => d.a.id === id || d.b.id === id);
       edgeData.forEach(d => { if (d.a.id === id) on.add(d.b.id); if (d.b.id === id) on.add(d.a.id); });
     }
+    edges.each(function (d) { d.lit = this.classList.contains('on'); });
+    flows.classed('on', d => d.lit);
     nodeSel.classed('on', d => on.has(d.id)).classed('selected', d => d.id === id)
       .each(function (d) { if (grade[d.id]) this.classList.add('g-' + grade[d.id]); });
   }
@@ -216,6 +240,8 @@ fetch('data/map.json', { cache: 'no-store' }).then(r => r.json()).then(data => {
   function select(id) {
     selected = id;
     highlight(id);
+    if (id && !matchMedia('(prefers-reduced-motion: reduce)').matches) nodeSel.filter(d => d.id === id).select('.pop').append('circle').attr('class', 'ripple')
+      .attr('r', d => (d.r || 7) + 4).on('animationend', function () { this.remove(); });
     (id ? { condition: showCondition, mechanism: showMechanism, modality: showModality }[byId[id].kind] : showOverview)(id);
     panel.scrollTop = 0;
     history.replaceState(null, '', id ? '#' + id : location.pathname);
@@ -276,11 +302,14 @@ fetch('data/map.json', { cache: 'no-store' }).then(r => r.json()).then(data => {
       <div class="kicker">${m.traditions.map(t => `${tradLabel(t)}`).join('')} Claimed by ${m.claims.length} practices across ${m.traditions.length} traditions</div>
       <p>${esc(m.description)}</p>
       ${conds.length ? `<h3>Implicated in</h3><div class="chips">${conds.map(c => link(c.id, c.name)).join('')}</div>` : ''}
+      ${(data.practices || []).some(p => p.mechanism === id) ? `<h3>Try it yourself</h3>` + data.practices.filter(p => p.mechanism === id).map(p => `<div class="row">
+        <div class="row-head"><a class="plink" href="path.html?practice=${p.id}">${esc(p.title)}</a><span class="note">${p.minutes} min</span></div>
+        <div class="note">From ${esc(byId[p.from].name)}. ${esc(p.why)}</div></div>`).join('') : ''}
       <h3>Called by many names</h3>
       <p class="note">The grade here is for the mechanism: does this practice actually work <em>through</em> this process?</p>
       ${m.claims.slice().sort(byGrade).map(c => `<div class="row"><div class="row-head">${link(c.modality, byId[c.modality].name)}${meter(c.evidence)}</div>
         <div class="jargon">“${esc(c.jargon)}”</div><div>${esc(c.claim)}</div>
-        ${c.note ? `<div class="note">${esc(c.note)}</div>` : ''}${refs(c.refs)}</div>`).join('')}`;
+        ${c.note ? `<div class="note">${esc(c.note)}${c.confidence === 'low' ? ' <b>Low confidence, awaiting human review.</b>' : ''}</div>` : ''}${refs(c.refs)}</div>`).join('')}`;
   }
 
   function showModality(id) {
@@ -297,7 +326,7 @@ fetch('data/map.json', { cache: 'no-store' }).then(r => r.json()).then(data => {
       <h3>How it says it works</h3>
       ${cs.map(c => `<div class="row"><div class="row-head">${link(c.mechanism, byId[c.mechanism].name)}${meter(c.evidence)}</div>
         <div class="jargon">“${esc(c.jargon)}”</div><div>${esc(c.claim)}</div>
-        ${c.note ? `<div class="note">${esc(c.note)}</div>` : ''}${refs(c.refs)}</div>`).join('')}`;
+        ${c.note ? `<div class="note">${esc(c.note)}${c.confidence === 'low' ? ' <b>Low confidence, awaiting human review.</b>' : ''}</div>` : ''}${refs(c.refs)}</div>`).join('')}`;
   }
 
   const start = location.hash.slice(1);

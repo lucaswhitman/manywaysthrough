@@ -1,0 +1,1224 @@
+[
+ {
+  "modality": "act",
+  "mechanism": "decentering",
+  "grade": "supported",
+  "confidence": "medium",
+  "reason": "A meta-analysis of 67 studies found ACT increases defusion (stepping back from thoughts) and that this change tracks drops in distress, and an RCT for headache found defusion statistically mediated ACT's benefits. Effects were weaker when ACT was compared with other active treatments.",
+  "sources": [
+   {
+    "pmid": "38615492",
+    "doi": "10.1016/j.cpr.2024.102432",
+    "title": "Examining domains of psychological flexibility and inflexibility as treatment mechanisms in acceptance and commitment therapy: A comprehensive systematic and meta-analytic review.",
+    "journal": "Clin Psychol Rev",
+    "year": "2024"
+   },
+   {
+    "pmid": "34375444",
+    "doi": "10.1002/ejp.1851",
+    "title": "Mechanisms of change in acceptance and commitment therapy for primary headaches.",
+    "journal": "Eur J Pain",
+    "year": "2022"
+   }
+  ]
+ },
+ {
+  "modality": "act",
+  "mechanism": "values-action",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "A meta-analysis found ACT increases committed, values-based action and that this tracks lower distress, but the evidence links changes happening at the same time rather than showing values change comes first, and the effect shrinks against other active therapies. Other candidates test global 'psychological flexibility', not values action specifically.",
+  "sources": [
+   {
+    "pmid": "38615492",
+    "doi": "10.1016/j.cpr.2024.102432",
+    "title": "Examining domains of psychological flexibility and inflexibility as treatment mechanisms in acceptance and commitment therapy: A comprehensive systematic and meta-analytic review.",
+    "journal": "Clin Psychol Rev",
+    "year": "2024"
+   },
+   {
+    "pmid": "37105508",
+    "doi": "10.1016/j.jpain.2023.04.008",
+    "title": "Efficacy of Videoconference Group Acceptance and Commitment Therapy (ACT) and Behavioral Activation Therapy for Depression (BATD) for Chronic Low Back Pain (CLBP) Plus Comorbid Depressive Symptoms: A Randomized Controlled Trial (IMPACT Study).",
+    "journal": "J Pain",
+    "year": "2023"
+   }
+  ]
+ },
+ {
+  "modality": "ba",
+  "mechanism": "behavioral-activation",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "None of the candidate studies tests whether increased rewarding activity mediates the benefit of behavioral activation; they are outcome reviews, a manual, an obituary and off-topic neuroscience. (From memory, mediation tests of activation in BA exist but are few and inconsistent.)",
+  "sources": []
+ },
+ {
+  "modality": "breathwork",
+  "mechanism": "interoception",
+  "grade": "preliminary",
+  "confidence": "high",
+  "reason": "A large meta-analysis shows slow breathing reliably raises vagal heart rate variability during and after practice, so the body-calming mechanism clearly changes. No candidate study shows that this change carries improvements in mental health.",
+  "sources": [
+   {
+    "pmid": "35623448",
+    "doi": "10.1016/j.neubiorev.2022.104711",
+    "title": "Effects of voluntary slow breathing on heart rate and heart rate variability: A systematic review and a meta-analysis.",
+    "journal": "Neurosci Biobehav Rev",
+    "year": "2022"
+   },
+   {
+    "pmid": "30245619",
+    "doi": "10.3389/fnhum.2018.00353",
+    "title": "How Breath-Control Can Change Your Life: A Systematic Review on Psycho-Physiological Correlates of Slow Breathing.",
+    "journal": "Front Hum Neurosci",
+    "year": "2018"
+   }
+  ]
+ },
+ {
+  "modality": "buddhist-dharma",
+  "mechanism": "decentering",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "The candidates are theoretical reviews and a study of a classical-music meditation program, not studies of Buddhist teaching on craving. No process study tests decentering as the route of change for this practice.",
+  "sources": []
+ },
+ {
+  "modality": "buddhist-dharma",
+  "mechanism": "non-clinging",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "A small pilot RCT found change in non-attachment predicted reduced obsessive-compulsive symptoms only in the mindfulness arm, and a meta-analysis of cross-sectional data links non-attachment to well-being. These are secular mindfulness or trait data, not tests of Buddhist dharma teaching itself.",
+  "sources": [
+   {
+    "pmid": "41142955",
+    "doi": "10.1007/s12144-025-08245-5",
+    "title": "Non-attachment as a potential mechanism for the effects of mindfulness meditation on obsessive-compulsive symptoms among survivors of adverse childhood experiences.",
+    "journal": "Curr Psychol",
+    "year": "2025"
+   },
+   {
+    "pmid": "35690041",
+    "doi": "10.1016/j.cpr.2022.102175",
+    "title": "Nonattachment mediates the associations between mindfulness, well-being, and psychological distress: A meta-analytic structural equation modeling approach.",
+    "journal": "Clin Psychol Rev",
+    "year": "2022"
+   }
+  ]
+ },
+ {
+  "modality": "cbt",
+  "mechanism": "belief-restructuring",
+  "grade": "supported",
+  "confidence": "medium",
+  "reason": "Several studies show change in beliefs statistically mediates CBT outcomes, including an OCD study where belief change came before symptom change and an RCT where posttraumatic cognitions mediated TF-CBT effects in youth. A small trial found antidepressants changed beliefs as much as CBT, so the mechanism may not be unique to CBT.",
+  "sources": [
+   {
+    "pmid": "25544403",
+    "doi": "10.1016/j.brat.2014.12.006",
+    "title": "Mechanisms of change in cognitive therapy for obsessive compulsive disorder: role of maladaptive beliefs and schemas.",
+    "journal": "Behav Res Ther",
+    "year": "2015"
+   },
+   {
+    "pmid": "28810136",
+    "doi": "10.1016/j.brat.2017.08.001",
+    "title": "Dysfunctional posttraumatic cognitions as a mediator of symptom reduction in Trauma-Focused Cognitive Behavioral Therapy with children and adolescents: Results of a randomized controlled trial.",
+    "journal": "Behav Res Ther",
+    "year": "2017"
+   },
+   {
+    "pmid": "35016095",
+    "doi": "10.1016/j.brat.2022.104035",
+    "title": "Using Socratic Questioning to promote cognitive change and achieve depressive symptom reduction: Evidence of cognitive change as a mediator.",
+    "journal": "Behav Res Ther",
+    "year": "2022"
+   }
+  ]
+ },
+ {
+  "modality": "cbt",
+  "mechanism": "exposure",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "The candidates are general reviews, an editorial and off-topic papers; none tests whether exposure-based learning mediates CBT outcomes.",
+  "sources": []
+ },
+ {
+  "modality": "cft",
+  "mechanism": "secure-base",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "An uncontrolled 8-week Compassionate Mind Training group showed reduced attachment anxiety alongside improved well-being. No study tested whether a felt sense of safe attachment mediates CFT outcomes.",
+  "sources": [
+   {
+    "pmid": "33222375",
+    "doi": "10.1111/papt.12320",
+    "title": "Compassionate Mind Training: An 8-week group for the general public.",
+    "journal": "Psychol Psychother",
+    "year": "2021"
+   }
+  ]
+ },
+ {
+  "modality": "cft",
+  "mechanism": "self-compassion",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "In a CFT-based group, gains in self-compassion tracked improvements in distress, and in an RCT of a related mindfulness-and-compassion program for refugees, self-compassion change mediated PTSD (but not depression) gains. Evidence is pre-post or from a neighboring intervention, not mediation tests in CFT trials.",
+  "sources": [
+   {
+    "pmid": "33222375",
+    "doi": "10.1111/papt.12320",
+    "title": "Compassionate Mind Training: An 8-week group for the general public.",
+    "journal": "Psychol Psychother",
+    "year": "2021"
+   },
+   {
+    "pmid": "35343723",
+    "doi": "10.1037/ccp0000716",
+    "title": "Candidate mechanisms of action of mindfulness-based trauma recovery for refugees (MBTR-R): Self-compassion and self-criticism.",
+    "journal": "J Consult Clin Psychol",
+    "year": "2022"
+   }
+  ]
+ },
+ {
+  "modality": "coherence",
+  "mechanism": "reconsolidation",
+  "grade": "untested",
+  "confidence": "high",
+  "reason": "No candidate studies Coherence Therapy; the hits are a theoretical paper on reconsolidation in psychotherapy, animal research and unrelated reviews.",
+  "sources": []
+ },
+ {
+  "modality": "confession",
+  "mechanism": "emotional-processing",
+  "grade": "untested",
+  "confidence": "high",
+  "reason": "The two candidates concern moral injury in veterans and medieval Daoist texts; neither studies confession or ritual as a route to emotional processing.",
+  "sources": []
+ },
+ {
+  "modality": "confession",
+  "mechanism": "self-compassion",
+  "grade": "untested",
+  "confidence": "high",
+  "reason": "There were no candidate studies.",
+  "sources": []
+ },
+ {
+  "modality": "confession",
+  "mechanism": "social-connection",
+  "grade": "untested",
+  "confidence": "high",
+  "reason": "The only candidate is a cross-sectional study of forgiveness and social support in dialysis patients, not confession or ritual practice.",
+  "sources": []
+ },
+ {
+  "modality": "dbt",
+  "mechanism": "decentering",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "In a trial of 102 people with BPD, DBT mindfulness training reduced symptoms through increased decentering, with decentering change coming first. But a session-by-session study of DBT mindfulness training found decentering did not itself predict next-week improvement; it only strengthened the effects of other skills.",
+  "sources": [
+   {
+    "pmid": "34297670",
+    "doi": "10.7334/psicothema2020.437",
+    "title": "Mindfulness in Borderline Personality Disorder: Decentering Mediates the Effectiveness.",
+    "journal": "Psicothema",
+    "year": "2021"
+   },
+   {
+    "pmid": "39218933",
+    "doi": "10.1186/s40479-024-00265-0",
+    "title": "How does mindfulness skills training work to improve emotion dysregulation in borderline personality disorder?",
+    "journal": "Borderline Personal Disord Emot Dysregul",
+    "year": "2024"
+   }
+  ]
+ },
+ {
+  "modality": "dbt",
+  "mechanism": "emotion-regulation",
+  "grade": "supported",
+  "confidence": "medium",
+  "reason": "In an RCT against active supportive therapy, improved emotion regulation mediated DBT's advantage in self-harm remission among suicidal youth, and in a separate RCT use of DBT skills mediated DBT's superior reduction in emotion dysregulation.",
+  "sources": [
+   {
+    "pmid": "33539915",
+    "doi": "10.1016/j.jaac.2021.01.016",
+    "title": "Dialectical Behavior Therapy for Suicidal Self-Harming Youth: Emotion Regulation, Mechanisms, and Mediators.",
+    "journal": "J Am Acad Child Adolesc Psychiatry",
+    "year": "2021"
+   },
+   {
+    "pmid": "24974307",
+    "doi": "10.1016/j.brat.2014.05.005",
+    "title": "Dialectical behavior therapy skills for transdiagnostic emotion dysregulation: a pilot randomized controlled trial.",
+    "journal": "Behav Res Ther",
+    "year": "2014"
+   }
+  ]
+ },
+ {
+  "modality": "debriefing",
+  "mechanism": "emotional-processing",
+  "grade": "untested",
+  "confidence": "high",
+  "reason": "The only candidate is a qualitative study of nurses' preferences for debriefing; no study tests whether debriefing works through emotional processing.",
+  "sources": []
+ },
+ {
+  "modality": "eft",
+  "mechanism": "emotional-processing",
+  "grade": "preliminary",
+  "confidence": "low",
+  "reason": "Small process studies of individual emotion-focused therapy (a sibling of couples-focused EFT) find that deeper in-session emotional processing predicts better outcomes, but samples are tiny (9 to 66 clients) and processing predicted outcome similarly in comparison therapies. None studies Emotionally Focused couples Therapy directly.",
+  "sources": [
+   {
+    "pmid": "39932942",
+    "doi": "10.1080/10503307.2025.2460535",
+    "title": "Emotion cascade: Harnessing emotional sequences to enhance chair work interventions and reduce self-criticism.",
+    "journal": "Psychother Res",
+    "year": "2026"
+   },
+   {
+    "pmid": "26828910",
+    "doi": "10.1037/pst0000025",
+    "title": "Attachment-based family therapy and emotion-focused therapy for unresolved anger: The role of productive emotional processing.",
+    "journal": "Psychotherapy (Chic)",
+    "year": "2016"
+   },
+   {
+    "pmid": "21086216",
+    "doi": "10.1080/10503307.2010.518637",
+    "title": "An examination of the relationships among clients' affect regulation, in-session emotional processing, the working alliance, and outcome.",
+    "journal": "Psychother Res",
+    "year": "2011"
+   }
+  ]
+ },
+ {
+  "modality": "eft",
+  "mechanism": "secure-base",
+  "grade": "untested",
+  "confidence": "low",
+  "reason": "The candidates are a measure-development paper, a trial protocol and a study of a different couple therapy, so none tests attachment security as EFT's mechanism. (From memory, Burgess Moser and colleagues reported attachment changes tracking satisfaction in EFT for couples, which would suggest preliminary evidence.)",
+  "sources": []
+ },
+ {
+  "modality": "emdr",
+  "mechanism": "exposure",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "The candidates are theoretical reviews, an animal device paper and a lab study of bilateral tones in healthy people; none tests whether exposure mediates EMDR outcomes.",
+  "sources": []
+ },
+ {
+  "modality": "emdr",
+  "mechanism": "reconsolidation",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "The candidates are hypotheses and reviews about EMDR and memory reconsolidation plus a failed lab replication of memory updating unrelated to EMDR; no study tests reconsolidation as EMDR's mechanism in patients.",
+  "sources": []
+ },
+ {
+  "modality": "exercise",
+  "mechanism": "behavioral-activation",
+  "grade": "untested",
+  "confidence": "high",
+  "reason": "The candidates are physiology and stress reviews; none tests whether exercise improves mood by re-engaging rewarding activity.",
+  "sources": []
+ },
+ {
+  "modality": "exercise",
+  "mechanism": "interoception",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "Exercise training raises heart rate variability, a marker of calmer autonomic regulation, so the mechanism changes with practice. No candidate tests whether this carries mental health benefits.",
+  "sources": [
+   {
+    "pmid": "12974657",
+    "doi": "10.2165/00007256-200333120-00003",
+    "title": "Heart rate variability in athletes.",
+    "journal": "Sports Med",
+    "year": "2003"
+   }
+  ]
+ },
+ {
+  "modality": "expressive-writing",
+  "mechanism": "emotional-processing",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "In an RCT with abused women, processing of negative emotion in the writing mediated drops in depression and PTSD, but another RCT found expressive writing did not change a physiological regulation marker, and a trial testing re-exposure to one's writing found it added nothing.",
+  "sources": [
+   {
+    "pmid": "36619070",
+    "doi": "10.3389/fpsyg.2022.1071477",
+    "title": "The mediating effect of cognitive and emotional processing on PTSD and depression symptoms reduction in women victims of IPV.",
+    "journal": "Front Psychol",
+    "year": "2022"
+   },
+   {
+    "pmid": "29408050",
+    "doi": "10.1016/j.jbtep.2018.01.003",
+    "title": "Effect of expressive and neutral writing on respiratory sinus arrhythmia response over time.",
+    "journal": "J Behav Ther Exp Psychiatry",
+    "year": "2018"
+   },
+   {
+    "pmid": "20099955",
+    "doi": "10.1037/a0017580",
+    "title": "Expressive writing for gay-related stress: psychosocial benefits and mechanisms underlying improvement.",
+    "journal": "J Consult Clin Psychol",
+    "year": "2010"
+   }
+  ]
+ },
+ {
+  "modality": "expressive-writing",
+  "mechanism": "narrative",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "An RCT found that cognitive processing words (insight and causal language, a marker of story-making) mediated PTSD reduction after expressive writing, and a small essay study linked constructive processing to fewer depressive symptoms. These rely on word counts as rough proxies for building a coherent story.",
+  "sources": [
+   {
+    "pmid": "36619070",
+    "doi": "10.3389/fpsyg.2022.1071477",
+    "title": "The mediating effect of cognitive and emotional processing on PTSD and depression symptoms reduction in women victims of IPV.",
+    "journal": "Front Psychol",
+    "year": "2022"
+   },
+   {
+    "pmid": "25266296",
+    "doi": "10.1177/1359105314550347",
+    "title": "Processing coping methods in expressive essays about stressful experiences: Predictors of health benefit.",
+    "journal": "J Health Psychol",
+    "year": "2016"
+   }
+  ]
+ },
+ {
+  "modality": "ifs",
+  "mechanism": "decentering",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "In one small uncontrolled pilot of group IFS for PTSD (n=15), decentering scores improved along with symptoms. Nobody has tested whether decentering carries the improvement.",
+  "sources": [
+   {
+    "pmid": "38934934",
+    "doi": "10.1037/tra0001688",
+    "title": "Online group-based internal family systems treatment for posttraumatic stress disorder: Feasibility and acceptability of the program for alleviating and resolving trauma and stress.",
+    "journal": "Psychol Trauma",
+    "year": "2024"
+   }
+  ]
+ },
+ {
+  "modality": "ifs",
+  "mechanism": "reconsolidation",
+  "grade": "untested",
+  "confidence": "high",
+  "reason": "No process studies of IFS and memory reconsolidation turned up in the search.",
+  "sources": []
+ },
+ {
+  "modality": "ifs",
+  "mechanism": "self-compassion",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "In one small uncontrolled pilot of group IFS for PTSD, self-compassion rose along with symptom improvement. Mediation was not tested.",
+  "sources": [
+   {
+    "pmid": "38934934",
+    "doi": "10.1037/tra0001688",
+    "title": "Online group-based internal family systems treatment for posttraumatic stress disorder: Feasibility and acceptability of the program for alleviating and resolving trauma and stress.",
+    "journal": "Psychol Trauma",
+    "year": "2024"
+   }
+  ]
+ },
+ {
+  "modality": "ipt",
+  "mechanism": "emotional-processing",
+  "grade": "preliminary",
+  "confidence": "low",
+  "reason": "Emotional processing is a proposed IPT mechanism, and one small qualitative study found women describing more reflection on and regulation of emotion. No quantitative mediation test was found.",
+  "sources": [
+   {
+    "pmid": "33745285",
+    "doi": "10.1176/appi.psychotherapy.20200039",
+    "title": "Change Mechanisms in Brief Interpersonal Psychotherapy for Women With Perinatal Depression: Qualitative Study.",
+    "journal": "Am J Psychother",
+    "year": "2021"
+   },
+   {
+    "pmid": "24100081",
+    "doi": "10.1016/j.cpr.2013.09.002",
+    "title": "Mechanisms of change in interpersonal therapy (IPT).",
+    "journal": "Clin Psychol Rev",
+    "year": "2013"
+   }
+  ]
+ },
+ {
+  "modality": "ipt",
+  "mechanism": "social-connection",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "Mediation has been tested. Social support improved in prenatal IPT, but just as much in the comparison treatment, and rumination rather than support was the significant mediator. In adolescent IPT-AST, relationship conflict and functioning mediated outcomes, but the program did not change those mediators significantly.",
+  "sources": [
+   {
+    "pmid": "41362292",
+    "doi": "10.1016/j.xjmad.2025.100159",
+    "title": "Change in psychosocial target processes during prenatal depression intervention: A randomized clinical trial.",
+    "journal": "J Mood Anxiety Disord",
+    "year": "2025"
+   },
+   {
+    "pmid": "31429601",
+    "doi": "10.1080/15374416.2019.1644648",
+    "title": "The Depression Prevention Initiative: Mediators of Interpersonal Psychotherapy-Adolescent Skills Training.",
+    "journal": "J Clin Child Adolesc Psychol",
+    "year": "2021"
+   }
+  ]
+ },
+ {
+  "modality": "mbt",
+  "mechanism": "mentalizing",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "In-session coding shows MBT-style interventions raise patients' reflective functioning (mentalizing). None of the candidates shows that change in mentalizing mediates symptom improvement in MBT.",
+  "sources": [
+   {
+    "pmid": "38707623",
+    "doi": "10.3389/fpsyt.2024.1367863",
+    "title": "Mentalizing in psychotherapeutic processes of patients with eating disorders.",
+    "journal": "Front Psychiatry",
+    "year": "2024"
+   },
+   {
+    "pmid": "42615287",
+    "doi": "10.1111/papt.70100",
+    "title": "Reflective functioning skills mediating the relationship between attachment security and therapeutic alliance in mentalization-based treatment for children.",
+    "journal": "Psychol Psychother",
+    "year": "2026"
+   }
+  ]
+ },
+ {
+  "modality": "meaning-centered",
+  "mechanism": "narrative",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "The candidates are reviews and off-topic papers. None tests whether meaning-centered therapy works through building a coherent life story.",
+  "sources": []
+ },
+ {
+  "modality": "meaning-centered",
+  "mechanism": "transcendent-frame",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "Meaning-based interventions reliably raise spiritual well-being and meaning, and these gains occur alongside symptom relief. Formal mediation tests have not been done, but one is planned in an ongoing trial.",
+  "sources": [
+   {
+    "pmid": "42895137",
+    "doi": "10.1017/S1478951526103599",
+    "title": "The effectiveness of meaning-based interventions in reducing suicide-related vulnerability: A systematic review.",
+    "journal": "Palliat Support Care",
+    "year": "2026"
+   },
+   {
+    "pmid": "41864988",
+    "doi": "10.1186/s13063-026-09621-7",
+    "title": "Meaning-Centered Psychotherapy for Cancer Caregivers: Study protocol of a randomized controlled trial.",
+    "journal": "Trials",
+    "year": "2026"
+   }
+  ]
+ },
+ {
+  "modality": "meaning-centered",
+  "mechanism": "values-action",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "The candidates are qualitative or off-topic papers. None tests values-guided action as a mediator of meaning-centered therapy.",
+  "sources": []
+ },
+ {
+  "modality": "metta",
+  "mechanism": "secure-base",
+  "grade": "untested",
+  "confidence": "high",
+  "reason": "No process studies of loving-kindness meditation and attachment security turned up in the search.",
+  "sources": []
+ },
+ {
+  "modality": "metta",
+  "mechanism": "self-compassion",
+  "grade": "supported",
+  "confidence": "medium",
+  "reason": "Meta-analyses find that loving-kindness and compassion meditation raise self-compassion substantially (g about 0.65). Reviews of the trials identify self-compassion as a consistently supported mediator of benefits. Temporal precedence is rarely shown.",
+  "sources": [
+   {
+    "pmid": "37221984",
+    "doi": "10.1002/smi.3273",
+    "title": "Loving-kindness and compassion meditations in the workplace: A meta-analysis and future prospects.",
+    "journal": "Stress Health",
+    "year": "2024"
+   },
+   {
+    "pmid": "35532366",
+    "doi": "10.1111/aphw.12367",
+    "title": "The effects of loving-kindness and compassion meditation on life satisfaction: A systematic review and meta-analysis.",
+    "journal": "Appl Psychol Health Well Being",
+    "year": "2022"
+   },
+   {
+    "pmid": "31945711",
+    "doi": "10.1016/j.cpr.2020.101814",
+    "title": "The effect of four Immeasurables meditations on depressive symptoms: A systematic review and meta-analysis.",
+    "journal": "Clin Psychol Rev",
+    "year": "2020"
+   }
+  ]
+ },
+ {
+  "modality": "metta",
+  "mechanism": "social-connection",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "In one randomized field trial, loving-kindness practice increased positive emotions, which built social support and other resources that predicted wellbeing. A diary study found that practice did not predict next-day loneliness.",
+  "sources": [
+   {
+    "pmid": "18954193",
+    "doi": "10.1037/a0013262",
+    "title": "Open hearts build lives: positive emotions, induced through loving-kindness meditation, build consequential personal resources.",
+    "journal": "J Pers Soc Psychol",
+    "year": "2008"
+   },
+   {
+    "pmid": "38608409",
+    "doi": "10.1016/j.brat.2024.104537",
+    "title": "Is informal practice associated with outcomes in loving-kindness and compassion training? Evidence from pre-post and daily diary assessments.",
+    "journal": "Behav Res Ther",
+    "year": "2024"
+   }
+  ]
+ },
+ {
+  "modality": "mi",
+  "mechanism": "motivation",
+  "grade": "mixed",
+  "confidence": "high",
+  "reason": "MI reliably elicits more client change talk. Whether that talk predicts behavior change is inconsistent: a multivariate meta-analysis found change talk unrelated to outcomes (sustain talk predicted worse ones), while some individual trials do find mediation.",
+  "sources": [
+   {
+    "pmid": "28639815",
+    "doi": "10.1037/adb0000280",
+    "title": "A multivariate meta-analysis of motivational interviewing process and outcome.",
+    "journal": "Psychol Addict Behav",
+    "year": "2017"
+   },
+   {
+    "pmid": "30677627",
+    "doi": "10.1016/j.copsyc.2018.12.010",
+    "title": "Mechanisms of behavior change in motivational interviewing: do we understand how MI works?",
+    "journal": "Curr Opin Psychol",
+    "year": "2019"
+   },
+   {
+    "pmid": "33793282",
+    "doi": "10.1037/adb0000720",
+    "title": "Differential mechanisms of change in motivational interviewing versus health education for smoking cessation induction.",
+    "journal": "Psychol Addict Behav",
+    "year": "2021"
+   }
+  ]
+ },
+ {
+  "modality": "mindfulness",
+  "mechanism": "decentering",
+  "grade": "supported",
+  "confidence": "medium",
+  "reason": "A meta-analysis of mediation studies found strong, consistent evidence that reduced cognitive and emotional reactivity (core parts of decentering) mediates MBCT/MBSR effects. A scoping review of RCTs reports significant indirect effects through decentering. Many of the studies have methodological weaknesses.",
+  "sources": [
+   {
+    "pmid": "25689576",
+    "doi": "10.1016/j.cpr.2015.01.006",
+    "title": "How do mindfulness-based cognitive therapy and mindfulness-based stress reduction improve mental health and wellbeing? A systematic review and meta-analysis of mediation studies.",
+    "journal": "Clin Psychol Rev",
+    "year": "2015"
+   },
+   {
+    "pmid": "39181568",
+    "doi": "10.1136/bmjment-2023-300955",
+    "title": "Target mechanisms of mindfulness-based programmes and practices: a scoping review.",
+    "journal": "BMJ Ment Health",
+    "year": "2024"
+   }
+  ]
+ },
+ {
+  "modality": "mindfulness",
+  "mechanism": "emotion-regulation",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "The candidates are mostly theoretical and neuroimaging reviews. They show brain and self-report changes in emotion regulation with mindfulness, but no direct mediation tests in this set.",
+  "sources": [
+   {
+    "pmid": "26168376",
+    "doi": "10.1177/1745691611419671",
+    "title": "How Does Mindfulness Meditation Work? Proposing Mechanisms of Action From a Conceptual and Neural Perspective.",
+    "journal": "Perspect Psychol Sci",
+    "year": "2011"
+   },
+   {
+    "pmid": "22340145",
+    "doi": "10.1177/070674371205700202",
+    "title": "Mindfulness-based cognitive therapy: theory and practice.",
+    "journal": "Can J Psychiatry",
+    "year": "2012"
+   }
+  ]
+ },
+ {
+  "modality": "mindfulness",
+  "mechanism": "interoception",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "Small neuroimaging studies show mindfulness training changes interoception-related brain networks. No candidate tests whether body-awareness change mediates clinical benefit.",
+  "sources": [
+   {
+    "pmid": "37025109",
+    "doi": "10.3389/fnbeh.2023.1008086",
+    "title": "Interoceptive awareness: MBSR training alters information processing of salience network.",
+    "journal": "Front Behav Neurosci",
+    "year": "2023"
+   }
+  ]
+ },
+ {
+  "modality": "narrative-therapy",
+  "mechanism": "decentering",
+  "grade": "untested",
+  "confidence": "high",
+  "reason": "No process studies of narrative therapy and decentering turned up in the search.",
+  "sources": []
+ },
+ {
+  "modality": "narrative-therapy",
+  "mechanism": "narrative",
+  "grade": "preliminary",
+  "confidence": "low",
+  "reason": "Only qualitative and case-study evidence: parents in an outsider-witness group described re-defining themselves, and case studies describe narrative change in life-review therapy. No quantitative mediation tests were found.",
+  "sources": [
+   {
+    "pmid": "36994875",
+    "doi": "10.1080/17482631.2023.2196822",
+    "title": "Effects of outsider witness practice on a support group for parents of children with autism spectrum disorder.",
+    "journal": "Int J Qual Stud Health Well-being",
+    "year": "2023"
+   },
+   {
+    "pmid": "34941339",
+    "doi": "10.1037/pst0000419",
+    "title": "Life review therapy for holocaust survivors: Two systematic case studies.",
+    "journal": "Psychotherapy (Chic)",
+    "year": "2022"
+   }
+  ]
+ },
+ {
+  "modality": "peer-support",
+  "mechanism": "belief-restructuring",
+  "grade": "untested",
+  "confidence": "high",
+  "reason": "The candidates are off-topic: survey samples recruited from support groups, not studies of peer support's mechanism.",
+  "sources": []
+ },
+ {
+  "modality": "peer-support",
+  "mechanism": "social-connection",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "The candidates are descriptive reviews: peer support plausibly provides connectedness, but its effectiveness is unclear and no study tests belonging as a mediator.",
+  "sources": [
+   {
+    "pmid": "35361215",
+    "doi": "10.1186/s12913-022-07816-7",
+    "title": "Peer support for people with chronic conditions: a systematic review of reviews.",
+    "journal": "BMC Health Serv Res",
+    "year": "2022"
+   }
+  ]
+ },
+ {
+  "modality": "psychedelic",
+  "mechanism": "decentering",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "A cross-sectional survey found psychological flexibility statistically linked past psychedelic use to wellbeing. The rest is theory, with no trial-based mediation in these candidates.",
+  "sources": [
+   {
+    "pmid": "39414891",
+    "doi": "10.1038/s41598-024-75595-8",
+    "title": "Acceptance as a possible link between past psychedelic experiences and psychological flexibility.",
+    "journal": "Sci Rep",
+    "year": "2024"
+   }
+  ]
+ },
+ {
+  "modality": "psychedelic",
+  "mechanism": "emotional-processing",
+  "grade": "preliminary",
+  "confidence": "low",
+  "reason": "The only relevant candidate is a mouse study in which a psychedelic reduced fear expression. The rest are off-topic.",
+  "sources": [
+   {
+    "pmid": "35449450",
+    "doi": "10.1038/s41386-022-01324-2",
+    "title": "Effects of a psychedelic 5-HT2A receptor agonist on anxiety-related behavior and fear processing in mice.",
+    "journal": "Neuropsychopharmacology",
+    "year": "2022"
+   }
+  ]
+ },
+ {
+  "modality": "psychedelic",
+  "mechanism": "reconsolidation",
+  "grade": "preliminary",
+  "confidence": "low",
+  "reason": "Reconsolidation is proposed as a mechanism, especially for MDMA, but the support comes from reviews and animal or healthy-volunteer work. The most reliable lab finding concerns extinction, not reconsolidation.",
+  "sources": [
+   {
+    "pmid": "29524515",
+    "doi": "10.1016/j.pnpbp.2018.03.003",
+    "title": "MDMA-assisted psychotherapy for PTSD: Are memory reconsolidation and fear extinction underlying mechanisms?",
+    "journal": "Prog Neuropsychopharmacol Biol Psychiatry",
+    "year": "2018"
+   },
+   {
+    "pmid": "39455547",
+    "doi": "10.1007/s40265-024-02106-4",
+    "title": "How Psychedelics Modulate Multiple Memory Mechanisms in Posttraumatic Stress Disorder.",
+    "journal": "Drugs",
+    "year": "2024"
+   }
+  ]
+ },
+ {
+  "modality": "psychedelic",
+  "mechanism": "transcendent-frame",
+  "grade": "supported",
+  "confidence": "medium",
+  "reason": "Two randomized psilocybin trials in cancer patients found that the mystical-type experience statistically mediated reductions in anxiety and depression. A systematic review found 10 of 12 studies linking mystical experience to outcome. Samples were small and blinding was weak.",
+  "sources": [
+   {
+    "pmid": "27909164",
+    "doi": "10.1177/0269881116675512",
+    "title": "Rapid and sustained symptom reduction following psilocybin treatment for anxiety and depression in patients with life-threatening cancer: a randomized controlled trial.",
+    "journal": "J Psychopharmacol",
+    "year": "2016"
+   },
+   {
+    "pmid": "27909165",
+    "doi": "10.1177/0269881116675513",
+    "title": "Psilocybin produces substantial and sustained decreases in depression and anxiety in patients with life-threatening cancer: A randomized double-blind trial.",
+    "journal": "J Psychopharmacol",
+    "year": "2016"
+   },
+   {
+    "pmid": "35923458",
+    "doi": "10.3389/fpsyt.2022.917199",
+    "title": "Psychedelics, Mystical Experience, and Therapeutic Efficacy: A Systematic Review.",
+    "journal": "Front Psychiatry",
+    "year": "2022"
+   }
+  ]
+ },
+ {
+  "modality": "psychodynamic",
+  "mechanism": "emotional-processing",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "In a panic-focused psychodynamic trial, more emotional expression in early sessions predicted later symptom improvement, and deeper experiencing predicted long-term outcome in depression. But this is a few small predictive studies, and the experiencing link held across CBT too, so it is not shown to be specific.",
+  "sources": [
+   {
+    "pmid": "30869969",
+    "doi": "10.1037/pst0000215",
+    "title": "In-session emotional expression predicts symptomatic and panic-specific reflective functioning improvements in panic-focused psychodynamic psychotherapy.",
+    "journal": "Psychotherapy (Chic)",
+    "year": "2019"
+   },
+   {
+    "pmid": "34309499",
+    "doi": "10.13109/zptm.2021.67.oa10",
+    "title": "[Not Available].",
+    "journal": "Z Psychosom Med Psychother",
+    "year": "2022"
+   }
+  ]
+ },
+ {
+  "modality": "psychodynamic",
+  "mechanism": "mentalizing",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "Transference-focused psychotherapy raises reflective functioning more than DBT or usual care, especially in patients who start low. No candidate study formally shows that this change in mentalizing carries the symptom improvement.",
+  "sources": [
+   {
+    "pmid": "36174134",
+    "doi": "10.1037/ccp0000760",
+    "title": "Reflective functioning and its potential to moderate the efficacy of manualized psychodynamic therapies versus other treatments for borderline personality disorder.",
+    "journal": "J Consult Clin Psychol",
+    "year": "2023"
+   },
+   {
+    "pmid": "16470612",
+    "doi": "10.1002/jclp.20239",
+    "title": "The mechanisms of change in the treatment of borderline personality disorder with transference focused psychotherapy.",
+    "journal": "J Clin Psychol",
+    "year": "2006"
+   },
+   {
+    "pmid": "30869969",
+    "doi": "10.1037/pst0000215",
+    "title": "In-session emotional expression predicts symptomatic and panic-specific reflective functioning improvements in panic-focused psychodynamic psychotherapy.",
+    "journal": "Psychotherapy (Chic)",
+    "year": "2019"
+   }
+  ]
+ },
+ {
+  "modality": "psychodynamic",
+  "mechanism": "secure-base",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "The candidates are cross-sectional surveys, protocols and reviews. The one process study tested the therapeutic alliance (via emotion regulation) in both internet psychodynamic therapy and CBT, which is not a test of internalized security.",
+  "sources": []
+ },
+ {
+  "modality": "schema",
+  "mechanism": "belief-restructuring",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "Schema therapy reliably lowers maladaptive schemas alongside symptoms, but a systematic review found formal mediation analyses lacking. In chronic depression, change in core beliefs moved together with symptoms rather than ahead of them.",
+  "sources": [
+   {
+    "pmid": "28035734",
+    "doi": "10.1111/papt.12112",
+    "title": "Does schema therapy change schemas and symptoms? A systematic review across mental health disorders.",
+    "journal": "Psychol Psychother",
+    "year": "2017"
+   },
+   {
+    "pmid": "29035800",
+    "doi": "10.1016/j.jbtep.2017.10.002",
+    "title": "Exploring mechanisms of change in schema therapy for chronic depression.",
+    "journal": "J Behav Ther Exp Psychiatry",
+    "year": "2018"
+   }
+  ]
+ },
+ {
+  "modality": "schema",
+  "mechanism": "reconsolidation",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "Only two theory papers propose reconsolidation as part of schema therapy's imagery and narrative work. No study measured it.",
+  "sources": []
+ },
+ {
+  "modality": "schema",
+  "mechanism": "secure-base",
+  "grade": "preliminary",
+  "confidence": "low",
+  "reason": "No study measured corrective attachment in schema therapy. The closest proxy, the therapeutic alliance, was tested in one small chronic-depression case series and moved with mood rather than leading symptom change.",
+  "sources": [
+   {
+    "pmid": "29035800",
+    "doi": "10.1016/j.jbtep.2017.10.002",
+    "title": "Exploring mechanisms of change in schema therapy for chronic depression.",
+    "journal": "J Behav Ther Exp Psychiatry",
+    "year": "2018"
+   }
+  ]
+ },
+ {
+  "modality": "security-priming",
+  "mechanism": "secure-base",
+  "grade": "preliminary",
+  "confidence": "high",
+  "reason": "Lab experiments show that briefly imagining a caring figure raises felt security, dampens amygdala and physiological threat responses, and reduces negative trauma appraisals and later intrusion distress. These are short analogue studies, not treatment trials.",
+  "sources": [
+   {
+    "pmid": "41358646",
+    "doi": "10.1080/20008066.2025.2566616",
+    "title": "The effects of attachment security priming on posttraumatic appraisals among individuals with posttraumatic stress disorder.",
+    "journal": "Eur J Psychotraumatol",
+    "year": "2025"
+   },
+   {
+    "pmid": "33780748",
+    "doi": "10.1016/j.brat.2021.103845",
+    "title": "The effect of attachment security priming and oxytocin on physiological responses to trauma films and subsequent intrusions.",
+    "journal": "Behav Res Ther",
+    "year": "2021"
+   },
+   {
+    "pmid": "25326039",
+    "doi": "10.1093/scan/nsu127",
+    "title": "Attachment-security priming attenuates amygdala activation to social and linguistic threat.",
+    "journal": "Soc Cogn Affect Neurosci",
+    "year": "2015"
+   }
+  ]
+ },
+ {
+  "modality": "shamanic",
+  "mechanism": "reconsolidation",
+  "grade": "untested",
+  "confidence": "high",
+  "reason": "The search returned no studies.",
+  "sources": []
+ },
+ {
+  "modality": "shamanic",
+  "mechanism": "social-connection",
+  "grade": "untested",
+  "confidence": "high",
+  "reason": "All candidates are off-topic: herbal medicine surveys, heritage tourism and scoping reviews. None tests belonging as a mechanism of shamanic healing.",
+  "sources": []
+ },
+ {
+  "modality": "shamanic",
+  "mechanism": "transcendent-frame",
+  "grade": "preliminary",
+  "confidence": "low",
+  "reason": "In one uncontrolled study of Shipibo ayahuasca ceremonies, spirituality and well-being scores rose over a year. The process tested was decentering, not transcendent meaning, and the drug effect cannot be separated from the ritual.",
+  "sources": [
+   {
+    "pmid": "34025402",
+    "doi": "10.3389/fphar.2021.623923",
+    "title": "The Shipibo Ceremonial Use of Ayahuasca to Promote Well-Being: An Observational Study.",
+    "journal": "Front Pharmacol",
+    "year": "2021"
+   }
+  ]
+ },
+ {
+  "modality": "somatic",
+  "mechanism": "interoception",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "Candidates describe the theory of Somatic Experiencing or study other body therapies (MABT, body-oriented mentalization). No process study of Somatic Experiencing itself measures body regulation as a mediator.",
+  "sources": []
+ },
+ {
+  "modality": "stoicism",
+  "mechanism": "belief-restructuring",
+  "grade": "untested",
+  "confidence": "high",
+  "reason": "All candidates are chemistry or unrelated papers matched on 'stoichiometric'. No studies of Stoic practice.",
+  "sources": []
+ },
+ {
+  "modality": "stoicism",
+  "mechanism": "exposure",
+  "grade": "untested",
+  "confidence": "high",
+  "reason": "All candidates are off-topic biology or chemistry papers matched on 'stoichiometric' or 'exposure'.",
+  "sources": []
+ },
+ {
+  "modality": "stoicism",
+  "mechanism": "non-clinging",
+  "grade": "untested",
+  "confidence": "high",
+  "reason": "All candidates are off-topic biochemistry papers. No studies of Stoic practice.",
+  "sources": []
+ },
+ {
+  "modality": "stoicism",
+  "mechanism": "values-action",
+  "grade": "untested",
+  "confidence": "high",
+  "reason": "All candidates are off-topic chemistry and microbiology papers. No studies of Stoic practice.",
+  "sources": []
+ },
+ {
+  "modality": "tf-cbt",
+  "mechanism": "belief-restructuring",
+  "grade": "mixed",
+  "confidence": "high",
+  "reason": "In one RCT, change in negative trauma beliefs mediated the effect of trauma-focused therapy on paranoia. But other studies found belief change moved with symptoms without coming first, or lost its predictive effect once time was controlled.",
+  "sources": [
+   {
+    "pmid": "42936647",
+    "doi": "10.1093/schizbullopen/sgaa036",
+    "title": "Changes in Posttraumatic Cognitions Mediate the Effects of Trauma-Focused Therapy on Paranoia.",
+    "journal": "Schizophr Bull Open",
+    "year": "2020"
+   },
+   {
+    "pmid": "34198230",
+    "doi": "10.1016/j.brat.2021.103918",
+    "title": "The temporal sequence of change in PTSD symptoms and hypothesized mediators in Cognitive Processing Therapy and Written Exposure Therapy for PTSD.",
+    "journal": "Behav Res Ther",
+    "year": "2021"
+   },
+   {
+    "pmid": "37155265",
+    "doi": "10.1037/ccp0000817",
+    "title": "Do changes in dysfunctional posttraumatic cognitions differentially predict PTSD symptom clusters?",
+    "journal": "J Consult Clin Psychol",
+    "year": "2023"
+   }
+  ]
+ },
+ {
+  "modality": "tf-cbt",
+  "mechanism": "exposure",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "Good responders to Prolonged Exposure kept their fear-extinction learning while poor responders showed return of fear, which fits the theory. But in a trial of Written Exposure Therapy, within-treatment emotional change did not predict later symptom reduction, so the evidence is correlational and inconsistent.",
+  "sources": [
+   {
+    "pmid": "35642990",
+    "doi": "10.1016/j.brat.2022.104124",
+    "title": "Acquisition, extinction, and return of fear in veterans in intensive outpatient prolonged exposure therapy: A fear-potentiated startle study.",
+    "journal": "Behav Res Ther",
+    "year": "2022"
+   },
+   {
+    "pmid": "34198230",
+    "doi": "10.1016/j.brat.2021.103918",
+    "title": "The temporal sequence of change in PTSD symptoms and hypothesized mediators in Cognitive Processing Therapy and Written Exposure Therapy for PTSD.",
+    "journal": "Behav Res Ther",
+    "year": "2021"
+   }
+  ]
+ },
+ {
+  "modality": "theistic",
+  "mechanism": "secure-base",
+  "grade": "untested",
+  "confidence": "high",
+  "reason": "The search returned no studies.",
+  "sources": []
+ },
+ {
+  "modality": "theistic",
+  "mechanism": "social-connection",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "Candidates are qualitative coping studies and broad reviews in which prayer and social support appear side by side. None tests belonging as the route by which prayer or devotion helps.",
+  "sources": []
+ },
+ {
+  "modality": "theistic",
+  "mechanism": "transcendent-frame",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "Candidates are reviews of prayer, spiritual experience and neuroscience. None measures transcendent meaning as a mediator of outcomes of devotional practice.",
+  "sources": []
+ },
+ {
+  "modality": "twelve-step",
+  "mechanism": "motivation",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "AA/NA participation goes with greater readiness to change and stronger abstinence goals, and in therapy sessions, connecting therapist behaviour increased change talk across treatments including 12-step facilitation. No candidate formally shows motivation mediating twelve-step outcomes.",
+  "sources": [
+   {
+    "pmid": "31322037",
+    "doi": "10.1080/10826084.2019.1638406",
+    "title": "Effects of Social Support and 12-Step Involvement on Recovery among People in Continuing Care for Cocaine Dependence.",
+    "journal": "Subst Use Misuse",
+    "year": "2019"
+   },
+   {
+    "pmid": "26780564",
+    "doi": "10.1111/add.13313",
+    "title": "Therapist and client discussions of drinking and coping: a sequential analysis of therapy dialogues in three evidence-based alcohol use disorder treatments.",
+    "journal": "Addiction",
+    "year": "2016"
+   }
+  ]
+ },
+ {
+  "modality": "twelve-step",
+  "mechanism": "social-connection",
+  "grade": "supported",
+  "confidence": "high",
+  "reason": "A review of 24 studies found AA involvement reshapes social networks and that social support variables consistently mediated AA's effect on abstinence. A later review of 25 years of mechanism research concluded that AA's benefits run mainly through social mechanisms.",
+  "sources": [
+   {
+    "pmid": "17719158",
+    "doi": "10.1016/j.cpr.2007.07.014",
+    "title": "Social network variables in alcoholics anonymous: a literature review.",
+    "journal": "Clin Psychol Rev",
+    "year": "2008"
+   },
+   {
+    "pmid": "27718303",
+    "doi": "10.1111/add.13590",
+    "title": "Is Alcoholics Anonymous religious, spiritual, neither? Findings from 25 years of mechanisms of behavior change research.",
+    "journal": "Addiction",
+    "year": "2017"
+   }
+  ]
+ },
+ {
+  "modality": "twelve-step",
+  "mechanism": "transcendent-frame",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "Mechanism research finds spiritual change carries AA's benefit only for a minority of high-severity members, and most of the effect runs through social and cognitive routes. Spiritual well-being predicted less substance use separately from 12-step involvement.",
+  "sources": [
+   {
+    "pmid": "27718303",
+    "doi": "10.1111/add.13590",
+    "title": "Is Alcoholics Anonymous religious, spiritual, neither? Findings from 25 years of mechanisms of behavior change research.",
+    "journal": "Addiction",
+    "year": "2017"
+   },
+   {
+    "pmid": "38061630",
+    "doi": "10.1016/j.josat.2023.209238",
+    "title": "The impact of spiritual well-being and social support on substance use treatment outcomes within a sample of predominantly Black/African American adults.",
+    "journal": "J Subst Use Addict Treat",
+    "year": "2024"
+   }
+  ]
+ },
+ {
+  "modality": "yoga",
+  "mechanism": "interoception",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "In one RCT, yoga improved heart-rate variability during opioid withdrawal, and the rise in parasympathetic activity explained about a quarter of the faster recovery. A systematic review rates the vagal, HRV and cortisol evidence in depression as preliminary.",
+  "sources": [
+   {
+    "pmid": "41499110",
+    "doi": "10.1001/jamapsychiatry.2025.3863",
+    "title": "Yoga for Opioid Withdrawal and Autonomic Regulation: A Randomized Clinical Trial.",
+    "journal": "JAMA Psychiatry",
+    "year": "2026"
+   },
+   {
+    "pmid": "28571077",
+    "doi": "10.1055/s-0043-111013",
+    "title": "A Systematic Review of Mechanisms of Change in Body-Oriented Yoga in Major Depressive Disorders.",
+    "journal": "Pharmacopsychiatry",
+    "year": "2018"
+   }
+  ]
+ }
+]

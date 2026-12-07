@@ -1,7 +1,7 @@
 // node test_recommend.mjs
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { recommend, levers } from './recommend.js';
+import { recommend, levers, pickPractices } from './recommend.js';
 
 const data = JSON.parse(readFileSync(new URL('./data/map.json', import.meta.url)));
 const base = { c: [], crisis: false, sev: 1, flags: [], how: [], sp: 'any', cost: 2 };
@@ -32,5 +32,17 @@ assert.ok(dep.indexOf('cbt') < dep.indexOf('metta'));
 // Levers: shared mechanisms rank first.
 const lv = levers(data, { ...base, c: ['anxious-attachment', 'shame'] }, []);
 assert.equal(lv[0].shared, 2);
+
+// Practices: secular preference excludes spiritual sources; trauma/crisis never features memory or feeling work.
+const STIRRING = ['reconsolidation', 'exposure', 'emotional-processing', 'narrative'];
+const spiritual = new Set(data.modalities.filter(m => m.fit?.spiritual).map(m => m.id));
+for (const extra of [{ sp: 'no' }, { crisis: true }, { c: ['ptsd', 'grief'] }]) {
+  const a = { ...base, c: ['anxious-attachment', 'grief'], ...extra };
+  const { recs } = recommend(data, a);
+  const { featured, groups } = pickPractices(data, a, levers(data, a, recs), recs);
+  assert.equal(featured.length, 2);
+  if (a.sp === 'no') assert.ok(groups.every(g => g.practices.every(p => !spiritual.has(p.from))));
+  if (a.crisis || a.c.includes('ptsd')) assert.ok(featured.every(p => !STIRRING.includes(p.mechanism)));
+}
 
 console.log('ok');

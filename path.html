@@ -66,7 +66,9 @@
   .diagram svg { width: 100%; height: auto; display: block; }
   .diagram text { font: 500 13px var(--sans); fill: var(--ink); paint-order: stroke; stroke: var(--ground-deep); stroke-width: 4px; stroke-linejoin: round; }
   .diagram .c text { font: 400 16px var(--serif); text-anchor: end; }
-  .diagram .glow { fill: var(--ink); opacity: .2; filter: url(#blur); }
+  .diagram .glow { fill: var(--ink); opacity: .2; filter: url(#blur); transform-box: fill-box; transform-origin: center; }
+  @media (prefers-reduced-motion: no-preference) { .diagram .glow { animation: breathe 5s ease-in-out infinite alternate; } }
+  @keyframes breathe { from { transform: scale(.8); opacity: .1; } to { transform: scale(1.2); opacity: .32; } }
   .diagram .col { font: italic 400 17px var(--serif); fill: var(--ink-soft); stroke: none; text-anchor: middle; }
 
   section { margin-top: 64px; }
@@ -75,12 +77,52 @@
   .banner a { color: var(--sun); }
 
   .tries { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; margin-top: 24px; }
-  .try { border-top: 2px solid var(--ink); padding-top: 16px; }
-  .try h3 { font: 400 26px/1.2 var(--serif); margin: 0; }
-  .try .why { font: 400 13.5px var(--sans); color: var(--ink-soft); margin: 4px 0 12px; }
-  .try ol { margin: 0; padding-left: 22px; font: 400 17px/1.55 var(--serif); }
-  .try li { margin: 6px 0; }
-  .try li::marker { font: 600 13px var(--sans); color: var(--ink-soft); }
+  .try { border-top: 2px solid var(--ink); padding-top: 16px; display: flex; flex-direction: column; }
+  .try h3 { font: 400 28px/1.2 var(--serif); margin: 6px 0 0; }
+  .from { font: 400 13px var(--sans); color: var(--ink-soft); }
+  .try p { font: 400 17px/1.55 var(--serif); margin: 10px 0 18px; flex: 1; }
+  .try .btn { align-self: flex-start; }
+
+  .group { margin-top: 30px; }
+  .group h3 { font: 600 13px var(--sans); color: var(--ink-soft); margin: 0 0 4px; }
+  .prow { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 12px 0; border-top: 1px solid var(--rule); }
+  .prow b { font: 400 19px var(--serif); display: block; }
+  .prow .quiet { flex: none; border: 1px solid var(--rule); border-radius: 999px; padding: 7px 16px; }
+  .log { display: grid; grid-template-columns: 1fr auto auto; gap: 6px 24px; font: 400 14px var(--sans); margin-top: 14px; }
+  .log .shift { font-variant-numeric: tabular-nums; color: var(--ink-soft); }
+
+  /* guided player */
+  dialog.player {
+    width: min(720px, 100vw); max-width: 100vw; height: min(660px, 100dvh); max-height: 100dvh; padding: 0;
+    border: 1px solid var(--rule); border-radius: 22px; color: var(--ink);
+    background: radial-gradient(ellipse at 50% 30%, var(--ground) 0%, var(--ground-deep) 100%);
+  }
+  dialog.player::backdrop { background: rgba(6, 14, 32, .72); backdrop-filter: blur(6px); }
+  .pl { display: flex; flex-direction: column; height: 100%; padding: 28px 36px 30px; }
+  .pl-top { display: flex; justify-content: space-between; gap: 16px; font: 400 13px var(--sans); color: var(--ink-soft); }
+  .pl-body:focus-visible { outline: none; }
+  .pl-body { flex: 1; display: flex; flex-direction: column; justify-content: center; overflow-y: auto; padding: 16px 0; }
+  .pl-body h2 { font: 400 clamp(30px, 4vw, 40px)/1.1 var(--serif); margin: 0 0 12px; }
+  .pl-body p { font: 400 18px/1.55 var(--serif); margin: 0 0 14px; }
+  .pl-step { font: 400 clamp(24px, 3.2vw, 31px)/1.4 var(--serif); max-width: 30ch; }
+  .pl-foot { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+  .pl details { font: 400 14px/1.5 var(--sans); color: var(--ink-soft); margin: 4px 0 14px; }
+  .pl summary { cursor: pointer; color: var(--ink); }
+  .pl .stop { font: 400 14px/1.5 var(--sans); border-left: 2px solid var(--sun); padding-left: 12px; margin: 6px 0 16px; }
+  .scale label { font: 500 15px var(--sans); display: block; margin-bottom: 10px; }
+  .scale input { width: 100%; accent-color: var(--sun); }
+  .scale .ends { display: flex; justify-content: space-between; font: 400 12.5px var(--sans); color: var(--ink-soft); }
+  .scale output { font: 400 44px var(--serif); display: block; text-align: center; font-variant-numeric: tabular-nums; }
+  .pacer-wrap { display: grid; place-items: center; gap: 22px; }
+  .pacer {
+    width: 230px; height: 230px; border-radius: 50%; border: 1.5px solid var(--ink); transform: scale(.5);
+    background: radial-gradient(circle, color-mix(in srgb, var(--ink) 30%, transparent) 0%, transparent 70%);
+    box-shadow: 0 0 40px color-mix(in srgb, var(--ink) 25%, transparent); transition-property: transform; transition-timing-function: ease-in-out;
+  }
+  .phase { font: 400 28px var(--serif); }
+  .clock { font: 400 76px/1 var(--serif); text-align: center; font-variant-numeric: tabular-nums; }
+  .remaining { font: 400 13px var(--sans); color: var(--ink-soft); text-align: center; }
+  @media (max-width: 720px) { dialog.player { border-radius: 0; height: 100dvh; } .pl { padding: 20px 20px 24px; } }
 
   .rec { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 8px 48px; padding: 26px 0; border-top: 1px solid var(--rule); }
   .rec:first-of-type { border-top: 0; }
@@ -99,12 +141,15 @@
 </style>
 </head>
 <body>
+<canvas id="sky" aria-hidden="true"></canvas>
 <div class="progress"><span id="bar" style="width:0"></span></div>
 <nav><a class="mark" href="path.html">Being Human</a><a class="map" href="index.html">Open the full map</a></nav>
 <main id="app" aria-live="polite"></main>
+<dialog class="player" id="player" aria-label="Guided practice"></dialog>
 
+<script src="sky.js"></script>
 <script type="module">
-import { recommend, levers } from './recommend.js';
+import { recommend, levers, pickPractices } from './recommend.js';
 
 const TRADITION = {
   clinical: '#7fb2ff', contemplative: '#f2b46b', philosophical: '#b79cff', religious: '#f08db5',
@@ -234,12 +279,18 @@ function diagram(conds, mechs, recs) {
     ...data.targets.filter(t => at[t.condition] && at[t.mechanism]).map(t => `<path class="edge target" style="opacity:.5" d="${curve(at[t.condition], at[t.mechanism])}"/>`),
     ...data.claims.filter(c => at[c.mechanism] && at[c.modality]).map(c => `<path class="edge ${c.evidence}" d="${curve(at[c.mechanism], at[c.modality])}"/>`),
   ];
+  const o = () => `--o:${(-Math.random() * 3).toFixed(2)}s`;
+  const flows = [
+    ...data.targets.filter(t => at[t.condition] && at[t.mechanism]).map(t => `<path class="flow f-target" style="opacity:.55;${o()}" d="${curve(at[t.condition], at[t.mechanism])}"/>`),
+    ...data.claims.filter(c => at[c.mechanism] && at[c.modality] && !['untested', 'contradicted'].includes(c.evidence))
+      .map(c => `<path class="flow f-${c.evidence}" style="opacity:.8;${o()}" d="${curve(at[c.mechanism], at[c.modality])}"/>`),
+  ];
   return `<div class="diagram"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="How what you chose connects to mechanisms of change and to the suggested paths">
     <defs><filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7"/></filter></defs>
     <text class="col" x="${X.c - 60}" y="24">What you named</text><text class="col" x="${X.m}" y="24">What keeps it going</text><text class="col" x="${X.r + 90}" y="24">Paths that pull on it</text>
-    ${edges.join('')}
+    ${edges.join('')}${flows.join('')}
     ${C.map(n => `<g class="c"><circle cx="${n.x}" cy="${n.y}" r="6.5" fill="var(--ground-deep)" stroke="var(--ink)" stroke-width="1.6"/><text x="${n.x - 14}" y="${n.y + 5}">${esc(n.name)}</text></g>`).join('')}
-    ${M.map(n => `<g><circle class="glow" cx="${n.x}" cy="${n.y}" r="${n.r * 2}"/><circle cx="${n.x}" cy="${n.y}" r="${n.r}" fill="var(--ink)"/><text x="${n.x}" y="${n.y + n.r + 15}" text-anchor="middle">${esc(n.name)}</text></g>`).join('')}
+    ${M.map(n => `<g><circle class="glow" style="animation-delay:${(-Math.random() * 5).toFixed(2)}s" cx="${n.x}" cy="${n.y}" r="${n.r * 2}"/><circle cx="${n.x}" cy="${n.y}" r="${n.r}" fill="var(--ink)"/><text x="${n.x}" y="${n.y + n.r + 15}" text-anchor="middle">${esc(n.name)}</text></g>`).join('')}
     ${R.map(n => `<g><circle cx="${n.x}" cy="${n.y}" r="6" fill="${n.color}"/><text x="${n.x + 13}" y="${n.y + 4.5}">${esc(n.name)}</text></g>`).join('')}
   </svg></div>`;
 }
@@ -259,10 +310,18 @@ function renderResults(a) {
     ? `<p class="banner">If you can barely get through the day, please talk to a doctor or therapist this week. The ideas below can run alongside that, but shouldn't replace it. <a href="https://www.psychologytoday.com/us/therapists" target="_blank" rel="noopener">Find a therapist</a></p>`
     : a.sev === 2 ? `<p class="banner">This is affecting a lot of your life. The paths below work best with a professional alongside you. If you don't have one, that's a good first step. <a href="https://www.psychologytoday.com/us/therapists" target="_blank" rel="noopener">Find a therapist</a></p>` : '';
 
-  const tries = lv.slice(0, 2).map(({ mech, shared }) => `<div class="try">
-    <h3>${esc(mech.try.title)}</h3>
-    <div class="why">${mech.try.minutes} minutes. Works on ${esc(mech.name.toLowerCase())}${shared > 1 ? `, which shows up in ${shared} of the things you named` : ''}.</div>
-    <ol>${mech.try.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol></div>`).join('');
+  const { featured, groups } = pickPractices(data, a, lv, recs);
+  const from = p => `<span class="from"><span class="trad" style="background:${TRADITION[byId[p.from].tradition]}"></span>From ${esc(byId[p.from].name)}, ${p.minutes} min</span>`;
+  const tries = featured.map(p => `<div class="try">
+    ${from(p)}<h3>${esc(p.title)}</h3>
+    <p>${esc(p.why)}</p>
+    <button class="btn" data-practice="${p.id}">Begin</button></div>`).join('');
+  const more = groups.map(g => `<div class="group"><h3>${esc(g.mech.name)}${g.shared > 1 ? `, in ${g.shared} of the things you named` : ''}</h3>
+    ${g.practices.map(p => `<div class="prow"><div><b>${esc(p.title)}</b>${from(p)}</div><button class="quiet" data-practice="${p.id}">Begin</button></div>`).join('')}</div>`).join('');
+  const log = readLog().slice(-6).reverse();
+  const logHtml = log.length ? `<section><h2 class="sec">Your practice</h2>
+    <p class="sub">How strong the feeling was before and after, on a scale of 0 to 10. Kept only in this browser.</p>
+    <div class="log">${log.map(e => `<span>${esc(practiceById[e.id]?.title || e.id)}</span><span class="shift">${e.before} → ${e.after}</span><span class="shift">${new Date(e.ts).toLocaleDateString()}</span>`).join('')}</div></section>` : '';
 
   const recHtml = recs.map(({ m, ev, how, cautions }) => {
     const fits = how.map(h => HOW[h]);
@@ -291,8 +350,10 @@ function renderResults(a) {
     ${diagram(conds, lv.slice(0, 8), recs)}
 
     <section><h2 class="sec">Start today</h2>
-      <p class="sub">Two small practices aimed at what keeps this going. Try one now and notice what shifts.</p>
-      <div class="tries">${tries}</div></section>
+      <p class="sub">Two small practices aimed at what keeps this going. Each one guides you step by step and asks how you feel before and after, so you can see what actually helps.</p>
+      <div class="tries">${tries}</div>
+      ${more ? `<details style="margin-top:36px"><summary class="quiet">More practices, grouped by what they work on</summary>${more}</details>` : ''}</section>
+    ${logHtml}
 
     <section><h2 class="sec">Paths worth considering</h2>
       <p class="sub">Ranked by the strength of evidence for what you named, then by how well they fit you. The bars show evidence strength.</p>
@@ -302,14 +363,117 @@ function renderResults(a) {
       <p class="sub">Left off your list because of something you told us, or because the evidence points against them.</p>
       ${avoided.map(x => `<div class="avoid"><b>${esc(x.m.name)}</b><div class="note">${esc(x.reason)}</div></div>`).join('')}</section>` : ''}
 
-    <div class="actions" style="margin-top:56px"><a class="btn" href="path.html">Start over</a><a class="quiet" href="index.html">Explore the full map</a><button class="quiet" id="forget">Forget this path on this device</button></div>
-    <p class="fine">Your path is saved only in this browser, so you can come back to it. ${esc(data.meta.status)} This is a guide, not a diagnosis or a substitute for care.</p>
+    <div class="actions" style="margin-top:56px"><a class="btn" href="path.html">Start over</a><a class="quiet" href="index.html">Explore the full map</a><button class="quiet" id="forget">Forget my path and practice log on this device</button></div>
+    <p class="fine">Your path and practice log are saved only in this browser, so you can come back to them. ${esc(data.meta.status)} This is a guide, not a diagnosis or a substitute for care.</p>
   </div>`;
-  document.getElementById('forget').onclick = () => { store.clear(); location.href = 'path.html'; };
+  document.getElementById('forget').onclick = () => { store.clear(); logStore.clear(); location.href = 'path.html'; };
 }
+
+// ---------- guided player
+const practiceById = Object.fromEntries(data.practices.map(p => [p.id, p]));
+const logStore = {
+  key: 'beinghuman:log',
+  clear() { try { localStorage.removeItem(this.key); } catch {} },
+};
+function readLog() { try { return JSON.parse(localStorage.getItem(logStore.key)) || []; } catch { return []; } }
+function writeLog(entry) { try { localStorage.setItem(logStore.key, JSON.stringify([...readLog(), entry].slice(-200))); } catch {} }
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const mmss = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+
+function scale(id, label, value) {
+  return `<div class="scale"><label for="${id}">${label}</label>
+    <output id="${id}-out">${value}</output>
+    <input type="range" id="${id}" min="0" max="10" step="1" value="${value}">
+    <div class="ends"><span>0, calm</span><span>10, overwhelming</span></div></div>`;
+}
+
+function openPlayer(p) {
+  const dlg = document.getElementById('player');
+  const src = byId[p.from];
+  const screens = ['intro', ...p.steps.map((_, k) => k), ...(p.guide.type !== 'steps' ? ['guide'] : []), 'after', 'done'];
+  let s = 0, before = 5, after = 5, cleanup = null;
+
+  const frame = (top, body, foot) => `<div class="pl"><div class="pl-top">${top}</div><div class="pl-body">${body}</div><div class="pl-foot">${foot}</div></div>`;
+  const back = `<button class="quiet" data-nav="-1">Back</button>`;
+  const next = (label = 'Next') => `<button class="btn" data-nav="1" autofocus>${label}</button>`;
+  const fromLine = `<span><span class="trad" style="background:${TRADITION[src.tradition]}"></span>${esc(p.title)}, from ${esc(src.name)}</span>`;
+  const close = `<button class="quiet" data-close>Close</button>`;
+
+  function breathing(body) {
+    const g = p.guide, phases = [['Breathe in', g.in, 1], ['Hold', g.hold, 1], ['Breathe out', g.out, .5], ['Hold', g.hold2 || 0, .5]].filter(x => x[1] > 0);
+    const pacer = body.querySelector('.pacer'), label = body.querySelector('.phase'), rem = body.querySelector('.remaining');
+    let left = g.minutes * 60, i = 0, t1, t2;
+    const step = () => {
+      const [name, sec, sc] = phases[i % phases.length];
+      label.textContent = name;
+      if (!reduceMotion) { pacer.style.transitionDuration = `${sec}s`; pacer.style.transform = `scale(${sc})`; }
+      i += 1; t1 = setTimeout(step, sec * 1000);
+    };
+    const tick = () => { left -= 1; rem.textContent = `${mmss(Math.max(left, 0))} left`; if (left <= 0) { s += 1; render(); } };
+    rem.textContent = `${mmss(left)} left`;
+    requestAnimationFrame(step); t2 = setInterval(tick, 1000);
+    return () => { clearTimeout(t1); clearInterval(t2); };
+  }
+
+  function timer(body) {
+    const clock = body.querySelector('.clock'), btn = body.querySelector('[data-pause]');
+    let left = p.guide.minutes * 60, paused = false;
+    const t = setInterval(() => { if (paused) return; left -= 1; clock.textContent = mmss(Math.max(left, 0)); if (left <= 0) { s += 1; render(); } }, 1000);
+    btn.onclick = () => { paused = !paused; btn.textContent = paused ? 'Resume' : 'Pause'; };
+    return () => clearInterval(t);
+  }
+
+  function render() {
+    cleanup?.(); cleanup = null;
+    const cur = screens[s];
+    if (cur === 'intro') {
+      dlg.innerHTML = frame(`<span>${fromLine}</span><span>${p.minutes} min</span>`,
+        `<h2>${esc(p.title)}</h2><p>${esc(p.why)}</p>
+         ${p.stop_if ? `<div class="stop">${esc(p.stop_if)}</div>` : ''}
+         ${p.tips?.length ? `<details><summary>Tips for doing it well</summary><ul>${p.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul></details>` : ''}
+         ${scale('before', 'Before you start: how strong is what you are feeling right now?', before)}`,
+        close + next('Begin'));
+    } else if (typeof cur === 'number') {
+      dlg.innerHTML = frame(`${fromLine}<span>Step ${cur + 1} of ${p.steps.length}</span>`,
+        `<div class="pl-step">${esc(p.steps[cur])}</div>`,
+        back + next(cur === p.steps.length - 1 && p.guide.type === 'steps' ? 'I’m done' : 'Next'));
+    } else if (cur === 'guide' && p.guide.type === 'breath') {
+      dlg.innerHTML = frame(fromLine, `<div class="pacer-wrap"><div class="pacer"></div><div class="phase" aria-live="polite"></div><div class="remaining"></div></div>`,
+        back + next('I’m done'));
+      cleanup = breathing(dlg);
+    } else if (cur === 'guide') {
+      dlg.innerHTML = frame(fromLine, `<div class="clock" role="timer">${mmss(p.guide.minutes * 60)}</div><p class="remaining">Take your time. It ends on its own.</p>`,
+        `<button class="quiet" data-pause>Pause</button>` + next('I’m done'));
+      cleanup = timer(dlg);
+    } else if (cur === 'after') {
+      dlg.innerHTML = frame(fromLine, `<h2>And now?</h2>${scale('after', 'How strong is what you are feeling now?', after)}`, back + next('Save'));
+    } else {
+      writeLog({ id: p.id, ts: Date.now(), before, after });
+      const msg = after < before ? `From ${before} to ${after}. Something shifted. Notice what helped, so you can come back to it.`
+        : after === before ? `No change this time, and that's useful to know too. Some practices work over days, not minutes. Try it a few more times before judging it.`
+        : `It went up, from ${before} to ${after}. That can happen when a practice brings feelings closer. If it feels like too much, try something that calms the body, like slow breathing, or reach out to someone.`;
+      dlg.innerHTML = frame(fromLine, `<h2>Thank you for doing that.</h2><p>${esc(msg)}</p>`, `<span></span><button class="btn" data-close>Done</button>`);
+    }
+    dlg.querySelectorAll('input[type=range]').forEach(r => r.oninput = () => {
+      dlg.querySelector(`#${r.id}-out`).textContent = r.value;
+      r.id === 'before' ? before = +r.value : after = +r.value;
+    });
+  }
+
+  dlg.onclick = e => {
+    const nav = e.target.closest('[data-nav]');
+    if (nav) { s = Math.max(0, s + +nav.dataset.nav); render(); }
+    if (e.target.closest('[data-close]')) dlg.close();
+  };
+  dlg.onclose = () => { cleanup?.(); if (screens[s] === 'done' && q.get('c')) renderResults(parse(q)); };
+  render();
+  dlg.showModal();
+}
+app.addEventListener('click', e => { const b = e.target.closest('[data-practice]'); if (b) openPlayer(practiceById[b.dataset.practice]); });
 
 const q = new URLSearchParams(location.search);
 if (q.get('c')) { store.set(q.toString()); renderResults(parse(q)); } else renderIntro();
+if (practiceById[q.get('practice')]) openPlayer(practiceById[q.get('practice')]);
 </script>
 </body>
 </html>

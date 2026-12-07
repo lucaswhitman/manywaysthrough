@@ -284,7 +284,7 @@ fetch('data/map.json', { cache: 'no-store' }).then(r => r.json()).then(data => {
       <div class="legend">
         ${GRADES.map(g => `${sample(g)}<span>${cap(g)}: ${esc(data.meta.evidence_scale[g])}</span>`).join('')}
       </div>
-      <p class="note">Faint lines on the left link a kind of suffering to the mechanisms that keep it going. Larger mechanisms are claimed by more separate traditions.</p>
+      <p class="note">Faint lines on the left link a kind of suffering to the ways it can change. Larger mechanisms are claimed by more separate traditions.</p>
       <div class="key">${Object.keys(TRADITION).map(t => `<span>${tradLabel(t)}${cap(t)}</span>`).join('')}</div>
       <h3>Mechanisms, by how many traditions claim them</h3>
       ${ranked.map(m => `<div class="row"><div class="row-head">${link(m.id, m.name)}<span>${m.traditions.map(tradLabel).join('')}</span></div>
@@ -298,7 +298,7 @@ fetch('data/map.json', { cache: 'no-store' }).then(r => r.json()).then(data => {
     const helps = efficacy.filter(e => e.condition === id).sort(byGrade);
     panel.innerHTML = `${back}
       <h2>${esc(c.name)}</h2><p>${esc(c.description)}</p>
-      <h3>What keeps it going</h3>
+      <h3>How it can change</h3>
       <div class="chips">${levers.map(m => link(m.id, m.name)).join('')}</div>
       <h3>What helps, strongest evidence first</h3>
       ${helps.map(e => `<div class="row"><div class="row-head">${link(e.modality, byId[e.modality].name)}${meter(e.evidence)}</div>

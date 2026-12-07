@@ -318,7 +318,7 @@ function diagram(conds, mechs, recs) {
   ];
   return `<div class="diagram"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="How what you chose connects to mechanisms of change and to the suggested paths">
     <defs><filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7"/></filter></defs>
-    <text class="col" x="${X.c - 60}" y="24">What you named</text><text class="col" x="${X.m}" y="24">What keeps it going</text><text class="col" x="${X.r + 90}" y="24">Paths that pull on it</text>
+    <text class="col" x="${X.c - 60}" y="24">What you named</text><text class="col" x="${X.m}" y="24">How it can change</text><text class="col" x="${X.r + 90}" y="24">Paths that pull on it</text>
     ${edges.join('')}${flows.join('')}
     ${C.map(n => `<g class="c"><circle cx="${n.x}" cy="${n.y}" r="6.5" fill="var(--ground-deep)" stroke="var(--ink)" stroke-width="1.6"/><text x="${n.x - 14}" y="${n.y + 5}">${esc(n.name)}</text></g>`).join('')}
     ${M.map(n => `<g><circle class="glow" style="animation-delay:${(-Math.random() * 5).toFixed(2)}s" cx="${n.x}" cy="${n.y}" r="${n.r * 2}"/><circle cx="${n.x}" cy="${n.y}" r="${n.r}" fill="var(--ink)"/><text x="${n.x}" y="${n.y + n.r + 15}" text-anchor="middle">${esc(n.name)}</text></g>`).join('')}

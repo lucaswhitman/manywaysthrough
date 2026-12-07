@@ -24,7 +24,7 @@ Two separate questions are graded separately:
 - `efficacy`: modality × condition. *Does it help?* (outcome evidence)
 - `claims`: modality → mechanism. *Does it work the way it says?* (process / mediation evidence), with the tradition's own `jargon`
 
-Plus `conditions`, `mechanisms` (the shared vocabulary), `modalities` (each with a `tradition`), and `targets` (condition → the mechanisms that keep it going).
+Plus `conditions`, `mechanisms` (the shared vocabulary), `modalities` (each with a `tradition`), and `targets` (condition → the mechanisms that can ease it).
 
 This one file is the source of truth for the web page, for summaries, and later for model and voice queries.
 

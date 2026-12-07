@@ -74,7 +74,7 @@ RCTS = 'randomized controlled trial[pt]'
 
 def get(endpoint, **params):
     # curl, not urllib: curl uses the macOS keychain, which trusts this network's TLS proxy; Python's bundle doesn't.
-    params["tool"] = "beinghuman"
+    params["tool"] = "manywaysthrough"
     url = EUTILS + endpoint + "?" + urllib.parse.urlencode(params)
     for attempt in range(4):
         r = subprocess.run(["curl", "-sf", "--max-time", "30", url], capture_output=True)

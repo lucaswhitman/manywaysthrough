@@ -3,3 +3,6 @@
 papers/
 evidence/candidates/
 evidence/claim-candidates/
+dist/
+node_modules/
+.wrangler/

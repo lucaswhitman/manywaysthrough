@@ -1,0 +1,11 @@
+{
+  // Cloudflare builds with `npm run build`, then `npx wrangler deploy` reads this file.
+  // Only dist/ is published: without "assets.directory" the whole repository (pipeline, evidence, tests) would be served.
+  "name": "manywaysthrough",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./dist" },
+  "routes": [
+    { "pattern": "manywaysthrough.com", "custom_domain": true },
+    { "pattern": "www.manywaysthrough.com", "custom_domain": true }
+  ]
+}

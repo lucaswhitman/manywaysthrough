@@ -1,4 +1,6 @@
-# Being Human
+# Many Ways Through
+
+https://manywaysthrough.com
 
 A map of every way humans have tried to relieve suffering (clinical, contemplative, philosophical, religious, indigenous, emerging). Each one is reduced to the change mechanisms it claims and graded against the evidence.
 
@@ -8,6 +10,9 @@ python3 -m http.server   # then open http://localhost:8000
 python3 check.py         # validate data/map.json after editing it
 ```
 The map reads left to right: **what hurts → how change happens → what people do.** Line brightness = strength of evidence. Mechanism size = how many separate traditions claim it. Click a node for details; press Esc or click empty space to go back. Views are deep-linkable, e.g. `#anxious-attachment`.
+
+## Deploy
+Cloudflare Workers static assets, built from `main` on every push: build command `npm run build`, deploy command `npx wrangler deploy`. `wrangler.jsonc` publishes only `dist/` (the public pages, `theme.css`, `sky.js`, `recommend.js`, `data/map.json`) at manywaysthrough.com and www. Run `npm test` before pushing.
 
 ## Path finder: `path.html`
 A guided intake for the person who is suffering. It covers a crisis check, what's weighing on them, severity, safety flags and preferences. It returns what seems to be going on, two practices to try today, ranked paths, and paths to approach with care. Ranking lives in `recommend.js`; run its tests with `node test_recommend.mjs`. Results are encoded in the URL, so nothing leaves the browser.

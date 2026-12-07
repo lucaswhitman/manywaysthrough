@@ -6,6 +6,7 @@
 <title>Find Your Path</title>
 <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="theme.css">
 <style>
   body { min-height: 100vh; }
@@ -183,12 +184,24 @@ const CRISIS = `<div class="crisis" role="alert">
 const data = await fetch('data/map.json', { cache: 'no-store' }).then(r => r.json());
 const byId = Object.fromEntries([...data.conditions, ...data.mechanisms, ...data.modalities].map(x => [x.id, x]));
 
+// Sixteen options at once is too many, so the intake asks for an area first. Every condition must be in exactly one group.
+const GROUPS = [
+  ['fear', 'Worry, fear, or panic', ['gad', 'social-anxiety', 'panic', 'ocd']],
+  ['low', 'Feeling low, empty, or worn out', ['depression', 'stress', 'existential', 'grief']],
+  ['past', 'Something that happened to me', ['ptsd', 'complex-trauma']],
+  ['people', 'My relationships, or feeling alone', ['anxious-attachment', 'relationship', 'loneliness']],
+  ['self', 'My feelings, my urges, or how I treat myself', ['dysregulation', 'shame', 'addiction']],
+];
+console.assert(GROUPS.flatMap(g => g[2]).sort().join() === data.conditions.map(c => c.id).sort().join(), 'GROUPS out of sync with conditions');
+
 const STEPS = [
   { key: 'crisis', type: 'one', q: 'First, how are you doing right now?',
     sub: "In the past two weeks, have you had thoughts that you'd be better off dead, or of hurting yourself?",
     options: [['0', 'No'], ['1', 'Yes'], ['2', "I'd rather not say"]] },
-  { key: 'c', type: 'many', max: 3, q: "What's weighing on you?", sub: 'Choose up to three. Go with what feels closest, not what sounds right.',
-    options: data.conditions.map(c => [c.id, c.plain]) },
+  { key: 'g', type: 'many', max: 2, q: "Where does it hurt most?", sub: 'Choose one or two. You can narrow it down next.',
+    options: GROUPS },
+  { key: 'c', type: 'many', max: 3, q: 'Which of these sound like you?', sub: 'Choose up to three. Go with what feels closest, not what sounds right.',
+    options: () => GROUPS.filter(g => ans.g.includes(g[0])).flatMap(g => g[2]).map(id => [id, byId[id].plain]) },
   { key: 'sev', type: 'one', q: 'How much is it getting in the way?', sub: 'Of work, relationships, or looking after yourself.',
     options: [['0', 'A little'], ['1', 'Noticeably'], ['2', 'A lot'], ['3', 'I can barely get through the day']] },
   { key: 'flags', type: 'many', optional: true, q: "A few things that change what's safe to suggest.", sub: 'Choose any that apply, or none.',
@@ -204,7 +217,7 @@ const STEPS = [
 ];
 
 // ---------- intake
-const ans = { c: [], flags: [], how: [] };
+const ans = { g: [], c: [], flags: [], how: [] };
 let step = -1;
 
 function renderIntro() {
@@ -212,13 +225,13 @@ function renderIntro() {
   bar.style.width = '0';
   app.innerHTML = `<div class="step">
     <h1>Find a path through what you're carrying.</h1>
-    <p class="sub">Seven short questions about what hurts and how you like to work. You'll get a few things to try today and the approaches with the best evidence for you. Your answers stay in your browser.</p>
+    <p class="sub">A few short questions about what hurts and how you like to work. You'll get a few things to try today and the approaches with the best evidence for you. Your answers stay in your browser.</p>
     <div class="actions">
       ${store.get() ? `<a class="btn" href="path.html?${esc(store.get())}">Return to your path</a><button class="quiet" id="go">Start fresh</button>`
                     : `<button class="btn" id="go">Begin</button><a class="quiet" href="index.html">Or explore the map</a>`}
     </div>
     <p class="fine">This is a guide, not a diagnosis or a substitute for care. Evidence grades were assigned by an AI model from published research and haven’t been reviewed by a clinician. <a href="about.html">About and limits</a></p></div>`;
-  document.getElementById('go').onclick = () => { Object.assign(ans, { c: [], flags: [], how: [], crisis: undefined, sev: undefined, sp: undefined, cost: undefined }); step = 0; renderStep(); };
+  document.getElementById('go').onclick = () => { Object.assign(ans, { g: [], c: [], flags: [], how: [], crisis: undefined, sev: undefined, sp: undefined, cost: undefined }); step = 0; renderStep(); };
 }
 
 function answered(s) {
@@ -234,7 +247,7 @@ function renderStep() {
   app.innerHTML = `<div class="step">
     <h1>${esc(s.q)}</h1>${s.sub ? `<p class="sub">${esc(s.sub)}</p>` : ''}
     <div class="opts" role="${s.type === 'one' ? 'radiogroup' : 'group'}" aria-label="${esc(s.q)}">
-      ${s.options.map(([id, label]) => `<button class="opt" data-id="${id}" role="${s.type === 'one' ? 'radio' : 'checkbox'}"><span class="light"></span>${esc(label)}</button>`).join('')}
+      ${(typeof s.options === 'function' ? s.options() : s.options).map(([id, label]) => `<button class="opt" data-id="${id}" role="${s.type === 'one' ? 'radio' : 'checkbox'}"><span class="light"></span>${esc(label)}</button>`).join('')}
     </div>
     <div id="crisis-slot"></div>
     <div class="actions">
@@ -265,6 +278,8 @@ function renderStep() {
   };
   document.getElementById('back').onclick = () => { step -= 1; step < 0 ? renderIntro() : renderStep(); };
   next.onclick = () => {
+    // Drop picks from an area the person has since deselected.
+    if (s.key === 'g') ans.c = ans.c.filter(id => GROUPS.some(g => ans.g.includes(g[0]) && g[2].includes(id)));
     if (step < STEPS.length - 1) { step += 1; renderStep(); window.scrollTo(0, 0); return; }
     show(new URLSearchParams({ c: ans.c, crisis: ans.crisis, sev: ans.sev, flags: ans.flags, how: ans.how, sp: ans.sp, cost: ans.cost }), true);
   };

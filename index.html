@@ -265,7 +265,7 @@ fetch('data/map.json', { cache: 'no-store' }).then(r => r.json()).then(data => {
       <div class="chips">${levers.map(m => link(m.id, m.name)).join('')}</div>
       <h3>What helps, strongest evidence first</h3>
       ${helps.map(e => `<div class="row"><div class="row-head">${link(e.modality, byId[e.modality].name)}${meter(e.evidence)}</div>
-        ${e.note ? `<div class="note">${esc(e.note)}</div>` : ''}${refs(e.refs)}</div>`).join('')}`;
+        ${e.note ? `<div class="note">${esc(e.note)}${e.confidence === 'low' ? ' <b>Low confidence, awaiting human review.</b>' : ''}</div>` : ''}${refs(e.refs)}</div>`).join('')}`;
   }
 
   function showMechanism(id) {
@@ -293,7 +293,7 @@ fetch('data/map.json', { cache: 'no-store' }).then(r => r.json()).then(data => {
       <p>${esc(m.summary)}</p>
       <h3>Does it help?</h3>
       ${es.length ? es.map(e => `<div class="row"><div class="row-head">${link(e.condition, byId[e.condition].name)}${meter(e.evidence)}</div>
-        ${e.note ? `<div class="note">${esc(e.note)}</div>` : ''}${refs(e.refs)}</div>`).join('') : '<p class="note">No outcome data recorded yet.</p>'}
+        ${e.note ? `<div class="note">${esc(e.note)}${e.confidence === 'low' ? ' <b>Low confidence, awaiting human review.</b>' : ''}</div>` : ''}${refs(e.refs)}</div>`).join('') : '<p class="note">No outcome data recorded yet.</p>'}
       <h3>How it says it works</h3>
       ${cs.map(c => `<div class="row"><div class="row-head">${link(c.mechanism, byId[c.mechanism].name)}${meter(c.evidence)}</div>
         <div class="jargon">“${esc(c.jargon)}”</div><div>${esc(c.claim)}</div>

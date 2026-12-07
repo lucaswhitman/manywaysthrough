@@ -1,0 +1,2508 @@
+[
+ {
+  "modality": "act",
+  "condition": "addiction",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "A meta-analysis of 10 RCTs found a small-to-medium benefit of ACT over other active treatments on substance use, including smoking. The review is early and small, so the authors call it promising, not established.",
+  "sources": [
+   {
+    "pmid": "26298552",
+    "doi": "10.1016/j.drugalcdep.2015.08.004",
+    "title": "An initial meta-analysis of Acceptance and Commitment Therapy for treating substance use disorders.",
+    "journal": "Drug Alcohol Depend",
+    "year": "2015"
+   }
+  ]
+ },
+ {
+  "modality": "act",
+  "condition": "depression",
+  "grade": "supported",
+  "confidence": "medium",
+  "reason": "A meta-analysis of 39 RCTs found ACT beat control conditions (g = 0.57), including psychological placebo and usual care. A review of 36 RCTs on depression and anxiety found ACT roughly as effective as standard CBT.",
+  "sources": [
+   {
+    "pmid": "25547522",
+    "doi": "10.1159/000365764",
+    "title": "A meta-analysis of the efficacy of acceptance and commitment therapy for clinically relevant mental and physical health problems.",
+    "journal": "Psychother Psychosom",
+    "year": "2015"
+   },
+   {
+    "pmid": "29080598",
+    "doi": "10.1016/j.psc.2017.08.009",
+    "title": "Acceptance and Commitment Therapy as a Treatment for Anxiety and Depression: A Review.",
+    "journal": "Psychiatr Clin North Am",
+    "year": "2017"
+   }
+  ]
+ },
+ {
+  "modality": "act",
+  "condition": "existential",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "Only small RCTs, such as 50 cancer survivors treated for death anxiety and a pilot in multiple sclerosis, suggest ACT may ease existential distress. No review has pooled them.",
+  "sources": [
+   {
+    "pmid": "42317021",
+    "doi": "10.1002/pon.70492",
+    "title": "Effects of Acceptance and Commitment Therapy on Death Anxiety in Cancer Survivors: A Randomized Controlled Trial.",
+    "journal": "Psychooncology",
+    "year": "2026"
+   },
+   {
+    "pmid": "33780806",
+    "doi": "10.1016/j.msard.2021.102914",
+    "title": "Comparative effectiveness of psychotherapy approaches on Death Anxiety in Multiple Sclerosis Patients. A pilot randomized controlled trial.",
+    "journal": "Mult Scler Relat Disord",
+    "year": "2021"
+   }
+  ]
+ },
+ {
+  "modality": "act",
+  "condition": "gad",
+  "grade": "supported",
+  "confidence": "medium",
+  "reason": "A meta-analysis of 23 RCTs in DSM-5 anxiety disorders found ACT reduced anxiety when added to usual care and worked about as well as CBT. Most trials had unclear risk of bias, and the benefit over usual care faded by 6-12 months.",
+  "sources": [
+   {
+    "pmid": "34650179",
+    "doi": "10.1038/s41598-021-99882-w",
+    "title": "A systematic review and meta-analysis of acceptance- and mindfulness-based interventions for DSM-5 anxiety disorders.",
+    "journal": "Sci Rep",
+    "year": "2021"
+   },
+   {
+    "pmid": "30694201",
+    "doi": "10.2196/12530",
+    "title": "Internet-Delivered Acceptance and Commitment Therapy for Anxiety Treatment: Systematic Review.",
+    "journal": "J Med Internet Res",
+    "year": "2019"
+   },
+   {
+    "pmid": "22563639",
+    "doi": "10.1037/a0028310",
+    "title": "Randomized clinical trial of cognitive behavioral therapy (CBT) versus acceptance and commitment therapy (ACT) for mixed anxiety disorders.",
+    "journal": "J Consult Clin Psychol",
+    "year": "2012"
+   }
+  ]
+ },
+ {
+  "modality": "act",
+  "condition": "ocd",
+  "grade": "supported",
+  "confidence": "medium",
+  "reason": "A 2025 meta-analysis of mindfulness- and acceptance-based programs for OCD found large reductions in severity vs controls in 33 RCTs (g = -0.87). A 176-patient RCT found group ACT non-inferior to CBT with exposure and response prevention.",
+  "sources": [
+   {
+    "pmid": "39862744",
+    "doi": "10.1016/j.janxdis.2025.102977",
+    "title": "Mindfulness- and acceptance-based programmes for obsessive-compulsive disorder: A systematic review and meta-analysis.",
+    "journal": "J Anxiety Disord",
+    "year": "2025"
+   },
+   {
+    "pmid": "35625042",
+    "doi": "10.3390/brainsci12050656",
+    "title": "The Applicability of Acceptance and Commitment Therapy for Obsessive-Compulsive Disorder: A Systematic Review and Meta-Analysis.",
+    "journal": "Brain Sci",
+    "year": "2022"
+   },
+   {
+    "pmid": "39987908",
+    "doi": "10.1159/000544070",
+    "title": "Group Acceptance and Commitment Therapy versus Cognitive Behavioral Therapy/Exposure Response Prevention for Obsessive Compulsive Disorder: A Block Randomized Controlled Trial.",
+    "journal": "Psychother Psychosom",
+    "year": "2025"
+   }
+  ]
+ },
+ {
+  "modality": "act",
+  "condition": "shame",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "A small systematic review found inconsistent effects of ACT on self-compassion and little change in self-criticism, with limited certainty. Shame-specific evidence is limited to single-case and small trials.",
+  "sources": [
+   {
+    "pmid": "42255053",
+    "doi": "10.1002/hsr2.72525",
+    "title": "Effects of Acceptance and Commitment Therapy on Self-Compassion, Self-Criticism, and Emotional Well-Being in Adults With Mental Health Concerns: A Systematic Review.",
+    "journal": "Health Sci Rep",
+    "year": "2026"
+   },
+   {
+    "pmid": "36373413",
+    "doi": "10.1177/01454455221129989",
+    "title": "Acceptance and Compassion-Based Therapy Targeting Shame in Body Dysmorphic Disorder: A Multiple Baseline Study.",
+    "journal": "Behav Modif",
+    "year": "2023"
+   }
+  ]
+ },
+ {
+  "modality": "act",
+  "condition": "social-anxiety",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "Several RCTs compare ACT with CBT and waitlist for social anxiety disorder, and a review of internet ACT calls the social anxiety results promising but needing more trials. No review focused on social anxiety was found among the candidates.",
+  "sources": [
+   {
+    "pmid": "30694201",
+    "doi": "10.2196/12530",
+    "title": "Internet-Delivered Acceptance and Commitment Therapy for Anxiety Treatment: Systematic Review.",
+    "journal": "J Med Internet Res",
+    "year": "2019"
+   },
+   {
+    "pmid": "31735246",
+    "doi": "10.1016/j.beth.2019.07.001",
+    "title": "Examining Positive and Negative Affect as Outcomes and Moderators of Cognitive-Behavioral Therapy and Acceptance and Commitment Therapy for Social Anxiety Disorder.",
+    "journal": "Behav Ther",
+    "year": "2019"
+   }
+  ]
+ },
+ {
+  "modality": "act",
+  "condition": "stress",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "Reviews suggest ACT reduces stress and burnout, but effects are small (g = -0.20 in youth) or come from small trials mostly against waitlist. A nurse burnout meta-analysis pooled ACT with web-based CBT.",
+  "sources": [
+   {
+    "pmid": "38128510",
+    "doi": "10.1159/000535048",
+    "title": "Interventions Based on Acceptance and Commitment Therapy for Stress Reduction in Children and Adolescents: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+    "journal": "Psychopathology",
+    "year": "2024"
+   },
+   {
+    "pmid": "35105253",
+    "doi": "10.1080/09638237.2021.2022628",
+    "title": "Acceptance and commitment therapy (ACT) for professional staff burnout: a systematic review and narrative synthesis of controlled trials.",
+    "journal": "J Ment Health",
+    "year": "2023"
+   },
+   {
+    "pmid": "42707490",
+    "doi": "10.3389/fpubh.2026.1879258",
+    "title": "Digital health interventions for reducing occupational burnout in nurses: a systematic review and meta-analysis.",
+    "journal": "Front Public Health",
+    "year": "2026"
+   }
+  ]
+ },
+ {
+  "modality": "ba",
+  "condition": "depression",
+  "grade": "supported",
+  "confidence": "high",
+  "reason": "A 2026 meta-analysis of 105 trials found behavioral activation clearly beat control conditions for adult depression (SMD 0.67), with effects lasting to 12 months. A Cochrane review found it about as effective as CBT (moderate certainty).",
+  "sources": [
+   {
+    "pmid": "42492146",
+    "doi": "10.1016/j.cpr.2026.102783",
+    "title": "Behavioral activation for depression: A comprehensive systematic review and meta-analysis.",
+    "journal": "Clin Psychol Rev",
+    "year": "2026"
+   },
+   {
+    "pmid": "32628293",
+    "doi": "10.1002/14651858.CD013305.pub2",
+    "title": "Behavioural activation therapy for depression in adults.",
+    "journal": "Cochrane Database Syst Rev",
+    "year": "2020"
+   }
+  ]
+ },
+ {
+  "modality": "breathwork",
+  "condition": "gad",
+  "grade": "untested",
+  "confidence": "low",
+  "reason": "None of the candidates tests breathing exercises in people with generalized anxiety disorder. They cover yoga, cancer patients, cough or panic physiology. Small trials of slow breathing or HRV biofeedback for GAD may exist outside this search, so a human should check.",
+  "sources": []
+ },
+ {
+  "modality": "breathwork",
+  "condition": "panic",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "In a small RCT of panic disorder, both capnometry-guided breathing therapies cut panic severity (effect sizes about 1.3-1.5), and gains held at 6 months. There was no non-breathing comparison and no review.",
+  "sources": [
+   {
+    "pmid": "22901344",
+    "doi": "10.4088/JCP.11m07068",
+    "title": "Opposing breathing therapies for panic disorder: a randomized controlled trial of lowering vs raising end-tidal P(CO₂).",
+    "journal": "J Clin Psychiatry",
+    "year": "2012"
+   },
+   {
+    "pmid": "18835608",
+    "doi": "10.1016/j.jpsychires.2008.08.003",
+    "title": "Changes in respiration mediate changes in fear of bodily sensations in panic disorder.",
+    "journal": "J Psychiatr Res",
+    "year": "2009"
+   }
+  ]
+ },
+ {
+  "modality": "breathwork",
+  "condition": "stress",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "A review of 29 RCTs found box breathing gives short-term but inconsistent stress relief. A pranayama meta-analysis in medical students rests mostly on single-arm studies.",
+  "sources": [
+   {
+    "pmid": "42768274",
+    "doi": "10.1007/s10484-026-09812-7",
+    "title": "Systematic Review of Randomised Controlled Trials Evaluating Box Breathing for Stress, Autonomic, and Clinical Outcomes.",
+    "journal": "Appl Psychophysiol Biofeedback",
+    "year": "2026"
+   },
+   {
+    "pmid": "42326246",
+    "doi": "10.7759/cureus.109256",
+    "title": "Aggregate Effects of Yoga-Based Volitional Breathing Interventions on Perceived Stress and Anxiety Levels Among Medical Students Worldwide: A Systematic Review and Meta-Analysis.",
+    "journal": "Cureus",
+    "year": "2026"
+   }
+  ]
+ },
+ {
+  "modality": "buddhist-dharma",
+  "condition": "addiction",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "The only candidate is a correlational review of religiosity and drinking, not a test of Buddhist practice for addiction.",
+  "sources": []
+ },
+ {
+  "modality": "buddhist-dharma",
+  "condition": "existential",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "No candidate studies were found for Buddhist teaching and existential distress.",
+  "sources": []
+ },
+ {
+  "modality": "cbt",
+  "condition": "addiction",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "A meta-analysis of 30 RCTs found CBT plus medication beat usual care plus medication for alcohol and drug use disorders, but the effect was small (g 0.18-0.28). CBT did no better than other evidence-based therapies.",
+  "sources": [
+   {
+    "pmid": "32558914",
+    "doi": "10.1001/jamanetworkopen.2020.8279",
+    "title": "Combined Pharmacotherapy and Cognitive Behavioral Therapy for Adults With Alcohol or Substance Use Disorders: A Systematic Review and Meta-analysis.",
+    "journal": "JAMA Netw Open",
+    "year": "2020"
+   }
+  ]
+ },
+ {
+  "modality": "cbt",
+  "condition": "depression",
+  "grade": "supported",
+  "confidence": "high",
+  "reason": "An individual-patient network meta-analysis of 39 RCTs (about 9,750 people) found both guided and unguided internet CBT beat control conditions for depression in the short and long term. CBT is a first-line treatment for depression.",
+  "sources": [
+   {
+    "pmid": "33471111",
+    "doi": "10.1001/jamapsychiatry.2020.4364",
+    "title": "Internet-Based Cognitive Behavioral Therapy for Depression: A Systematic Review and Individual Patient Data Network Meta-analysis.",
+    "journal": "JAMA Psychiatry",
+    "year": "2021"
+   }
+  ]
+ },
+ {
+  "modality": "cbt",
+  "condition": "gad",
+  "grade": "supported",
+  "confidence": "high",
+  "reason": "A 2024 network meta-analysis of 65 RCTs found CBT reduced GAD symptoms vs usual care (SMD -0.74, moderate certainty). Placebo-controlled trials also show moderate benefits.",
+  "sources": [
+   {
+    "pmid": "37851421",
+    "doi": "10.1001/jamapsychiatry.2023.3971",
+    "title": "Psychotherapies for Generalized Anxiety Disorder in Adults: A Systematic Review and Network Meta-Analysis of Randomized Clinical Trials.",
+    "journal": "JAMA Psychiatry",
+    "year": "2024"
+   },
+   {
+    "pmid": "40238104",
+    "doi": "10.1001/jamapsychiatry.2025.0482",
+    "title": "Cognitive Behavior Therapy for Mental Disorders in Adults: A Unified Series of Meta-Analyses.",
+    "journal": "JAMA Psychiatry",
+    "year": "2025"
+   },
+   {
+    "pmid": "29451967",
+    "doi": "10.1002/da.22728",
+    "title": "Cognitive behavioral therapy for anxiety and related disorders: A meta-analysis of randomized placebo-controlled trials.",
+    "journal": "Depress Anxiety",
+    "year": "2018"
+   }
+  ]
+ },
+ {
+  "modality": "cbt",
+  "condition": "grief",
+  "grade": "supported",
+  "confidence": "medium",
+  "reason": "A meta-analysis of internet-based grief treatments found benefit on grief symptoms (g = 0.54, low certainty). Large RCTs show grief-focused CBT beats supportive counseling in youth and mindfulness therapy in adults with prolonged grief disorder.",
+  "sources": [
+   {
+    "pmid": "34889769",
+    "doi": "10.2196/29661",
+    "title": "Effectiveness and Feasibility of Internet-Based Interventions for Grief After Bereavement: Systematic Review and Meta-analysis.",
+    "journal": "JMIR Ment Health",
+    "year": "2021"
+   },
+   {
+    "pmid": "38656428",
+    "doi": "10.1001/jamapsychiatry.2024.0432",
+    "title": "Cognitive Behavior Therapy vs Mindfulness in Treatment of Prolonged Grief Disorder: A Randomized Clinical Trial.",
+    "journal": "JAMA Psychiatry",
+    "year": "2024"
+   },
+   {
+    "pmid": "33472391",
+    "doi": "10.1176/appi.ajp.2020.20050548",
+    "title": "CBT for Prolonged Grief in Children and Adolescents: A Randomized Clinical Trial.",
+    "journal": "Am J Psychiatry",
+    "year": "2021"
+   }
+  ]
+ },
+ {
+  "modality": "cbt",
+  "condition": "loneliness",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "Psychological interventions reduce loneliness with a small-to-medium effect (g = 0.43), but that review is not CBT-specific. A review of digital CBT in older adults found a small effect (SMD -0.27) with low certainty.",
+  "sources": [
+   {
+    "pmid": "34339939",
+    "doi": "10.1016/j.cpr.2021.102066",
+    "title": "The effectiveness of psychological interventions for loneliness: A systematic review and meta-analysis.",
+    "journal": "Clin Psychol Rev",
+    "year": "2021"
+   },
+   {
+    "pmid": "42000072",
+    "doi": "10.1016/j.jad.2026.121807",
+    "title": "The effectiveness of digital cognitive behavioral therapy in reducing loneliness among older adults: A systematic review and meta-analysis.",
+    "journal": "J Affect Disord",
+    "year": "2026"
+   }
+  ]
+ },
+ {
+  "modality": "cbt",
+  "condition": "ocd",
+  "grade": "supported",
+  "confidence": "high",
+  "reason": "A meta-analysis of 37 RCTs found very large effects of CBT/ERP for OCD vs waitlist and placebo (about 1.3), and CBT beat medication. A 2025 unified meta-analysis confirms CBT is effective for OCD.",
+  "sources": [
+   {
+    "pmid": "26117062",
+    "doi": "10.1016/j.cpr.2015.06.003",
+    "title": "Cognitive behavioral treatments of obsessive-compulsive disorder. A systematic review and meta-analysis of studies published 1993-2014.",
+    "journal": "Clin Psychol Rev",
+    "year": "2015"
+   },
+   {
+    "pmid": "40238104",
+    "doi": "10.1001/jamapsychiatry.2025.0482",
+    "title": "Cognitive Behavior Therapy for Mental Disorders in Adults: A Unified Series of Meta-Analyses.",
+    "journal": "JAMA Psychiatry",
+    "year": "2025"
+   },
+   {
+    "pmid": "15507582",
+    "doi": "10.1001/jama.292.16.1969",
+    "title": "Cognitive-behavior therapy, sertraline, and their combination for children and adolescents with obsessive-compulsive disorder: the Pediatric OCD Treatment Study (POTS) randomized controlled trial.",
+    "journal": "JAMA",
+    "year": "2004"
+   }
+  ]
+ },
+ {
+  "modality": "cbt",
+  "condition": "panic",
+  "grade": "supported",
+  "confidence": "high",
+  "reason": "Large meta-analyses find CBT effective for panic disorder vs controls (g 0.5-1.0) and vs placebo, with benefits lasting up to 12 months, although the long-term effects are smaller.",
+  "sources": [
+   {
+    "pmid": "40238104",
+    "doi": "10.1001/jamapsychiatry.2025.0482",
+    "title": "Cognitive Behavior Therapy for Mental Disorders in Adults: A Unified Series of Meta-Analyses.",
+    "journal": "JAMA Psychiatry",
+    "year": "2025"
+   },
+   {
+    "pmid": "29451967",
+    "doi": "10.1002/da.22728",
+    "title": "Cognitive behavioral therapy for anxiety and related disorders: A meta-analysis of randomized placebo-controlled trials.",
+    "journal": "Depress Anxiety",
+    "year": "2018"
+   },
+   {
+    "pmid": "31758858",
+    "doi": "10.1001/jamapsychiatry.2019.3986",
+    "title": "Long-term Outcomes of Cognitive Behavioral Therapy for Anxiety-Related Disorders: A Systematic Review and Meta-analysis.",
+    "journal": "JAMA Psychiatry",
+    "year": "2020"
+   }
+  ]
+ },
+ {
+  "modality": "cbt",
+  "condition": "relationship",
+  "grade": "supported",
+  "confidence": "medium",
+  "reason": "A meta-analysis of 13 RCTs found cognitive-behavioral couples therapy had a moderate benefit for relationship distress (g = 0.42).",
+  "sources": [
+   {
+    "pmid": "32808591",
+    "doi": "10.1080/26408066.2020.1806164",
+    "title": "Cognitive-Behavioral Therapy for Relationship Distress: Meta-analysis of RCTs with Social Work Implications.",
+    "journal": "J Evid Based Soc Work (2019)",
+    "year": "2021"
+   }
+  ]
+ },
+ {
+  "modality": "cbt",
+  "condition": "social-anxiety",
+  "grade": "supported",
+  "confidence": "high",
+  "reason": "Meta-analyses find CBT effective for social anxiety disorder (g = 0.74 vs controls), with gains maintained 12 months or more. Effects in the 2025 unified meta-analysis are between 0.5 and 1.0.",
+  "sources": [
+   {
+    "pmid": "36265270",
+    "doi": "10.1016/j.janxdis.2022.102640",
+    "title": "Long-term outcomes of cognitive behavioural therapy for social anxiety disorder: A meta-analysis of randomised controlled trials.",
+    "journal": "J Anxiety Disord",
+    "year": "2022"
+   },
+   {
+    "pmid": "40238104",
+    "doi": "10.1001/jamapsychiatry.2025.0482",
+    "title": "Cognitive Behavior Therapy for Mental Disorders in Adults: A Unified Series of Meta-Analyses.",
+    "journal": "JAMA Psychiatry",
+    "year": "2025"
+   },
+   {
+    "pmid": "16822113",
+    "doi": "10.1037/0022-006X.74.3.568",
+    "title": "Cognitive therapy versus exposure and applied relaxation in social phobia: A randomized controlled trial.",
+    "journal": "J Consult Clin Psychol",
+    "year": "2006"
+   }
+  ]
+ },
+ {
+  "modality": "cbt",
+  "condition": "stress",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "Reviews of workplace stress programs find CBT-based interventions reduce stress, anxiety and depression in health workers. Many comparisons are against no intervention, and the studies are heterogeneous.",
+  "sources": [
+   {
+    "pmid": "32338522",
+    "doi": "10.1177/0890117120920451",
+    "title": "Interventions to Improve Mental Health, Well-Being, Physical Health, and Lifestyle Behaviors in Physicians and Nurses: A Systematic Review.",
+    "journal": "Am J Health Promot",
+    "year": "2020"
+   },
+   {
+    "pmid": "34511476",
+    "doi": "10.3233/WOR-213577",
+    "title": "Addressing psychosocial work-related stress interventions: A systematic review.",
+    "journal": "Work",
+    "year": "2021"
+   }
+  ]
+ },
+ {
+  "modality": "cft",
+  "condition": "anxious-attachment",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "The only candidate is a correlational meta-analysis linking self-compassion with less anxious attachment. No study tests whether compassion-focused therapy changes attachment anxiety.",
+  "sources": []
+ },
+ {
+  "modality": "cft",
+  "condition": "depression",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "A meta-analysis of compassion-focused therapy in clinical groups found only small effects on depression (about 0.25), mostly against waitlist. A broader compassion meta-analysis found moderate effects (d = 0.64), but RCT risk of bias is often high.",
+  "sources": [
+   {
+    "pmid": "36649790",
+    "doi": "10.1016/j.jad.2023.01.010",
+    "title": "The effectiveness of compassion focused therapy with clinical populations: A systematic review and meta-analysis.",
+    "journal": "J Affect Disord",
+    "year": "2023"
+   },
+   {
+    "pmid": "29029675",
+    "doi": "10.1016/j.beth.2017.06.003",
+    "title": "A Meta-Analysis of Compassion-Based Interventions: Current State of Knowledge and Future Directions.",
+    "journal": "Behav Ther",
+    "year": "2017"
+   },
+   {
+    "pmid": "37362192",
+    "doi": "10.1007/s12671-023-02148-x",
+    "title": "Effects of Self-Compassion Interventions on Reducing Depressive Symptoms, Anxiety, and Stress: A Meta-Analysis.",
+    "journal": "Mindfulness (N Y)",
+    "year": "2023"
+   }
+  ]
+ },
+ {
+  "modality": "cft",
+  "condition": "shame",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "Reviews find compassion-focused therapy reduces self-criticism and body-weight shame, but few studies are controlled and certainty is limited. One RCT in severe obesity found clear reductions in shame vs usual care.",
+  "sources": [
+   {
+    "pmid": "36172899",
+    "doi": "10.1111/bjc.12394",
+    "title": "Effect of compassion-focused therapy on self-criticism and self-soothing: A meta-analysis.",
+    "journal": "Br J Clin Psychol",
+    "year": "2023"
+   },
+   {
+    "pmid": "34694950",
+    "doi": "10.1080/08870446.2021.1955118",
+    "title": "A systematic review of compassion-based interventions for individuals struggling with body weight shame.",
+    "journal": "Psychol Health",
+    "year": "2023"
+   },
+   {
+    "pmid": "41880241",
+    "doi": "10.1371/journal.pone.0342744",
+    "title": "Compassion-focused group therapy improves depression, emotional eating, self-criticism and shame in people living with severe obesity: A single-centre, examiner-blind randomized controlled trial.",
+    "journal": "PLoS One",
+    "year": "2026"
+   }
+  ]
+ },
+ {
+  "modality": "coherence",
+  "condition": "anxious-attachment",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "No candidate studies were found.",
+  "sources": []
+ },
+ {
+  "modality": "confession",
+  "condition": "shame",
+  "grade": "untested",
+  "confidence": "low",
+  "reason": "No trial tests confession itself. Two small RCTs of self-forgiveness interventions reduced guilt and shame, but whether those count as confession needs a human check.",
+  "sources": []
+ },
+ {
+  "modality": "dbt",
+  "condition": "anxious-attachment",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "The only candidate is one 90-patient RCT in borderline personality disorder. After a year of DBT, attachment security did not increase, whereas it did with transference-focused therapy. No reviews were found.",
+  "sources": [
+   {
+    "pmid": "17154733",
+    "doi": "10.1037/0022-006X.74.6.1027",
+    "title": "Change in attachment patterns and reflective function in a randomized control trial of transference-focused psychotherapy for borderline personality disorder.",
+    "journal": "J Consult Clin Psychol",
+    "year": "2006"
+   }
+  ]
+ },
+ {
+  "modality": "dbt",
+  "condition": "complex-trauma",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "A 2025 guideline with meta-analyses gave only a weak recommendation for DBT-PTSD in complex PTSD with borderline features, rating overall certainty low. One large trial (n=193) in childhood-abuse PTSD found DBT-PTSD modestly better than cognitive processing therapy (d=0.33), and the gap held at 9 months.",
+  "sources": [
+   {
+    "pmid": "40234083",
+    "doi": "10.1136/bmjment-2024-301158",
+    "title": "Psychotherapies for adults with complex presentations of PTSD: a clinical guideline and five systematic reviews with meta-analyses.",
+    "journal": "BMJ Ment Health",
+    "year": "2025"
+   },
+   {
+    "pmid": "32697288",
+    "doi": "10.1001/jamapsychiatry.2020.2148",
+    "title": "Dialectical Behavior Therapy for Posttraumatic Stress Disorder (DBT-PTSD) Compared With Cognitive Processing Therapy (CPT) in Complex Presentations of PTSD in Women Survivors of Childhood Abuse: A Randomized Clinical Trial.",
+    "journal": "JAMA Psychiatry",
+    "year": "2020"
+   },
+   {
+    "pmid": "39221987",
+    "doi": "10.1080/20008066.2024.2393061",
+    "title": "Long-term effects of dialectical behaviour therapy for posttraumatic stress disorder and cognitive processing therapy 9 months after treatment termination.",
+    "journal": "Eur J Psychotraumatol",
+    "year": "2024"
+   }
+  ]
+ },
+ {
+  "modality": "dbt",
+  "condition": "dysregulation",
+  "grade": "supported",
+  "confidence": "medium",
+  "reason": "Reviews of borderline personality disorder, the core emotional-dysregulation diagnosis, find DBT reduces self-harm (SMD -0.54, low certainty). As an add-on, DBT skills training reduces BPD severity (SMD -0.66, moderate certainty). A Cochrane review of mostly DBT and MBT trials found a clinically relevant drop in BPD severity versus usual care (SMD -0.52, moderate quality).",
+  "sources": [
+   {
+    "pmid": "35088687",
+    "doi": "10.1192/bjp.2021.204",
+    "title": "Psychotherapies for borderline personality disorder: a focused systematic review and meta-analysis.",
+    "journal": "Br J Psychiatry",
+    "year": "2022"
+   },
+   {
+    "pmid": "32368793",
+    "doi": "10.1002/14651858.CD012955.pub2",
+    "title": "Psychological therapies for people with borderline personality disorder.",
+    "journal": "Cochrane Database Syst Rev",
+    "year": "2020"
+   },
+   {
+    "pmid": "33875025",
+    "doi": "10.1017/S0033291721001355",
+    "title": "Efficacy of dialectical behavior therapy for adolescent self-harm and suicidal ideation: a systematic review and meta-analysis.",
+    "journal": "Psychol Med",
+    "year": "2021"
+   }
+  ]
+ },
+ {
+  "modality": "debriefing",
+  "condition": "ptsd",
+  "grade": "contradicted",
+  "confidence": "high",
+  "reason": "A Cochrane review found that single-session debriefing did not prevent PTSD, and one trial found a higher PTSD risk at one year (OR 2.88). Later meta-analyses of work-related and military debriefing found no consistent benefit.",
+  "sources": [
+   {
+    "pmid": "11686967",
+    "doi": "10.1002/14651858.CD000560",
+    "title": "Psychological debriefing for preventing post traumatic stress disorder (PTSD).",
+    "journal": "Cochrane Database Syst Rev",
+    "year": "2001"
+   },
+   {
+    "pmid": "38204890",
+    "doi": "10.3389/fpsyg.2023.1248924",
+    "title": "Revisiting the debriefing debate: does psychological debriefing reduce PTSD symptomology following work-related trauma? A meta-analysis.",
+    "journal": "Front Psychol",
+    "year": "2023"
+   },
+   {
+    "pmid": "34318331",
+    "doi": "10.1093/milmed/usab310",
+    "title": "Combat and Operational Stress Control Interventions and PTSD: A Systematic Review and Meta-Analysis.",
+    "journal": "Mil Med",
+    "year": "2022"
+   }
+  ]
+ },
+ {
+  "modality": "eft",
+  "condition": "anxious-attachment",
+  "grade": "preliminary",
+  "confidence": "low",
+  "reason": "Our search found no trials measuring attachment anxiety. Small uncontrolled EFT studies are believed to report decreases in attachment anxiety. Needs a human check against the original studies.",
+  "sources": [],
+  "override": true
+ },
+ {
+  "modality": "eft",
+  "condition": "relationship",
+  "grade": "supported",
+  "confidence": "medium",
+  "reason": "A meta-analysis of randomized trials found emotionally focused couples therapy improved relationship satisfaction (g=0.73 at post-test, g=0.66 at 6 months), though publication bias is possible. A 2026 review rated its support as modest because of small samples and few independent replications.",
+  "sources": [
+   {
+    "pmid": "29781200",
+    "doi": "10.1111/jmft.12336",
+    "title": "The Efficacy of Emotionally Focused Couples Therapy and Behavioral Couples Therapy: A Meta-Analysis.",
+    "journal": "J Marital Fam Ther",
+    "year": "2019"
+   },
+   {
+    "pmid": "42599011",
+    "doi": "10.1111/jmft.70162",
+    "title": "Empirically Supported Couple Therapy Models for Couple Relationship Distress: A Replication and Update.",
+    "journal": "J Marital Fam Ther",
+    "year": "2026"
+   }
+  ]
+ },
+ {
+  "modality": "emdr",
+  "condition": "complex-trauma",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "A meta-analysis of trials in people likely to have complex PTSD found EMDR beat usual care on PTSD symptoms (g=-1.26), but this rests on only 4 low-quality trials and little data on the complex-PTSD symptom clusters. Childhood-onset trauma predicted poorer outcomes.",
+  "sources": [
+   {
+    "pmid": "30857567",
+    "doi": "10.1017/S0033291719000436",
+    "title": "Psychological interventions for ICD-11 complex PTSD symptoms: systematic review and meta-analysis.",
+    "journal": "Psychol Med",
+    "year": "2019"
+   },
+   {
+    "pmid": "25455628",
+    "doi": "10.1016/j.cpr.2014.10.004",
+    "title": "Meta-analysis of psychological treatments for posttraumatic stress disorder in adult survivors of childhood abuse.",
+    "journal": "Clin Psychol Rev",
+    "year": "2014"
+   }
+  ]
+ },
+ {
+  "modality": "emdr",
+  "condition": "ptsd",
+  "grade": "supported",
+  "confidence": "high",
+  "reason": "A meta-analysis found EMDR clearly beats control conditions for PTSD (g=0.93), but few trials had low risk of bias. An individual-participant meta-analysis found EMDR works about as well as other trauma therapies.",
+  "sources": [
+   {
+    "pmid": "32043428",
+    "doi": "10.1080/16506073.2019.1703801",
+    "title": "Eye movement desensitization and reprocessing for mental health problems: a systematic review and meta-analysis.",
+    "journal": "Cogn Behav Ther",
+    "year": "2020"
+   },
+   {
+    "pmid": "38173121",
+    "doi": "10.1017/S0033291723003446",
+    "title": "EMDR v. other psychological therapies for PTSD: a systematic review and individual participant data meta-analysis.",
+    "journal": "Psychol Med",
+    "year": "2024"
+   }
+  ]
+ },
+ {
+  "modality": "exercise",
+  "condition": "addiction",
+  "grade": "preliminary",
+  "confidence": "low",
+  "reason": "Almost all candidate reviews and trials are off-topic. The only relevant signal is substance use as a secondary outcome in a PTSD exercise meta-analysis (SMD 0.52). Dedicated meta-analyses of exercise for substance use disorders are believed to exist but are not in the candidates, so a human should check.",
+  "sources": [
+   {
+    "pmid": "34850063",
+    "doi": "10.1093/milmed/usab497",
+    "title": "Physical Exercise as Treatment for PTSD: A Systematic Review and Meta-Analysis.",
+    "journal": "Mil Med",
+    "year": "2022"
+   }
+  ]
+ },
+ {
+  "modality": "exercise",
+  "condition": "depression",
+  "grade": "supported",
+  "confidence": "high",
+  "reason": "Large meta-analyses of randomized trials in people with depression find exercise reduces symptoms. A BMJ network meta-analysis of 218 trials found this, and a BJSM meta-analysis found SMD -0.95 overall and -0.67 in low-risk-of-bias trials. Certainty is graded low because few trials were blinded.",
+  "sources": [
+   {
+    "pmid": "38355154",
+    "doi": "10.1136/bmj-2023-075847",
+    "title": "Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials.",
+    "journal": "BMJ",
+    "year": "2024"
+   },
+   {
+    "pmid": "36731907",
+    "doi": "10.1136/bjsports-2022-106282",
+    "title": "Exercise as medicine for depressive symptoms? A systematic review and meta-analysis with meta-regression.",
+    "journal": "Br J Sports Med",
+    "year": "2023"
+   },
+   {
+    "pmid": "40432290",
+    "doi": "10.1111/inm.70054",
+    "title": "The Effects of Aerobic and Resistance Exercise on Depression and Anxiety: Systematic Review With Meta-Analysis.",
+    "journal": "Int J Ment Health Nurs",
+    "year": "2025"
+   }
+  ]
+ },
+ {
+  "modality": "exercise",
+  "condition": "gad",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "Meta-analyses in people with anxiety disorders find a moderate benefit (SMD -0.58 across 6 small trials), but no review isolates GAD, and reviewers flag small, methodologically weak trials. A 286-patient primary-care trial of mixed anxiety disorders was positive.",
+  "sources": [
+   {
+    "pmid": "28088704",
+    "doi": "10.1016/j.psychres.2016.12.020",
+    "title": "An examination of the anxiolytic effects of exercise for people with anxiety and stress-related disorders: A meta-analysis.",
+    "journal": "Psychiatry Res",
+    "year": "2017"
+   },
+   {
+    "pmid": "25697132",
+    "doi": "10.1007/s12160-014-9685-9",
+    "title": "Exercise as Treatment for Anxiety: Systematic Review and Analysis.",
+    "journal": "Ann Behav Med",
+    "year": "2015"
+   },
+   {
+    "pmid": "34644619",
+    "doi": "10.1016/j.jad.2021.10.006",
+    "title": "Effects of exercise on symptoms of anxiety in primary care patients: A randomized controlled trial.",
+    "journal": "J Affect Disord",
+    "year": "2022"
+   }
+  ]
+ },
+ {
+  "modality": "exercise",
+  "condition": "panic",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "An umbrella review counts panic disorder among the conditions where aerobic exercise helps (pooled SMD -0.67 across disorders), but panic-specific evidence is thin. A 419-patient cluster trial found exercise plus case management gave a modest extra drop in anxiety (about 3 BAI points) and fewer panic attacks.",
+  "sources": [
+   {
+    "pmid": "40043589",
+    "doi": "10.1016/j.jpsychires.2025.02.024",
+    "title": "Exercise as a transdiagnostic intervention for improving mental health: An umbrella review.",
+    "journal": "J Psychiatr Res",
+    "year": "2025"
+   },
+   {
+    "pmid": "30995952",
+    "doi": "10.3238/arztebl.2019.0159",
+    "title": "Panic Disorder in Primary Care.",
+    "journal": "Dtsch Arztebl Int",
+    "year": "2019"
+   }
+  ]
+ },
+ {
+  "modality": "exercise",
+  "condition": "stress",
+  "grade": "mixed",
+  "confidence": "low",
+  "reason": "Most candidates are off-topic. A systematic review of physical-activity interventions in students found that just over half of 58 studies improved mental health or stress, and one trial in older adults found a small-to-moderate drop in perceived stress. The candidates hold no meta-analysis in people with clinically elevated stress.",
+  "sources": [
+   {
+    "pmid": "38563387",
+    "doi": "10.1093/heapro/daae027",
+    "title": "The effectiveness of physical activity interventions in improving higher education students' mental health: A systematic review.",
+    "journal": "Health Promot Int",
+    "year": "2024"
+   },
+   {
+    "pmid": "38892674",
+    "doi": "10.3390/nu16111741",
+    "title": "Exercise and Nutrition in the Mental Health of the Older Adult Population: A Randomized Controlled Clinical Trial.",
+    "journal": "Nutrients",
+    "year": "2024"
+   }
+  ]
+ },
+ {
+  "modality": "expressive-writing",
+  "condition": "depression",
+  "grade": "mixed",
+  "confidence": "high",
+  "reason": "A meta-analysis of 31 trials found expressive writing has only a very small effect on depression, anxiety and stress (g=-0.12), mostly in healthy or subclinical samples. A review in cancer patients found no effect on depression.",
+  "sources": [
+   {
+    "pmid": "36536513",
+    "doi": "10.1111/bjc.12408",
+    "title": "The delayed, durable effect of expressive writing on depression, anxiety and stress: A meta-analytic review of studies with long-term follow-ups.",
+    "journal": "Br J Clin Psychol",
+    "year": "2023"
+   },
+   {
+    "pmid": "38157056",
+    "doi": "10.1007/s00520-023-08255-8",
+    "title": "Systematic review and meta-analysis of the effectiveness of expressive writing disclosure on cancer and palliative care patients' health-related outcomes.",
+    "journal": "Support Care Cancer",
+    "year": "2023"
+   }
+  ]
+ },
+ {
+  "modality": "expressive-writing",
+  "condition": "grief",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "There are no reviews, only a few small trials. A 2026 waitlist-controlled trial (n=66) found less grief (d=-0.93), while a 200-person trial found expressive writing did not reduce anticipatory grief in caregivers.",
+  "sources": [
+   {
+    "pmid": "42380941",
+    "doi": "10.1186/s12904-026-02210-0",
+    "title": "Writing about the disrupted self: a randomized controlled trial of a structured online expressive writing intervention for bereaved Chinese adults.",
+    "journal": "BMC Palliat Care",
+    "year": "2026"
+   },
+   {
+    "pmid": "37005577",
+    "doi": "10.1186/s12888-023-04715-x",
+    "title": "Effects of family-based dignity intervention and expressive writing on anticipatory grief in family caregivers of patients with cancer: a randomized controlled trial.",
+    "journal": "BMC Psychiatry",
+    "year": "2023"
+   }
+  ]
+ },
+ {
+  "modality": "expressive-writing",
+  "condition": "ptsd",
+  "grade": "preliminary",
+  "confidence": "low",
+  "reason": "Candidates only include expressive writing as one component of broader reviews, such as preventing PTSD after childbirth, and small trials in people with HIV. A structured protocol, written exposure therapy, has trial support for PTSD but does not appear in the candidates, so a human should check.",
+  "sources": [
+   {
+    "pmid": "38122842",
+    "doi": "10.1016/j.ajog.2023.12.013",
+    "title": "Preventing posttraumatic stress disorder following childbirth: a systematic review and meta-analysis.",
+    "journal": "Am J Obstet Gynecol",
+    "year": "2024"
+   },
+   {
+    "pmid": "37149898",
+    "doi": "10.1080/09540121.2023.2206098",
+    "title": "Exploring self-esteem during expressive writing about trauma predicts decreased depression in people with HIV.",
+    "journal": "AIDS Care",
+    "year": "2023"
+   }
+  ]
+ },
+ {
+  "modality": "ifs",
+  "condition": "anxious-attachment",
+  "grade": "untested",
+  "confidence": "high",
+  "reason": "No studies of Internal Family Systems therapy for anxious attachment were found.",
+  "sources": []
+ },
+ {
+  "modality": "ifs",
+  "condition": "complex-trauma",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "No studies of Internal Family Systems therapy for complex trauma appear in the candidates.",
+  "sources": []
+ },
+ {
+  "modality": "ifs",
+  "condition": "ptsd",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "The only outcome study is a small mixed-methods evaluation of an IFS group for trauma-exposed adolescents in care, which found less negative self-cognition (eta2=0.40). The one review concerns borderline personality disorder, not PTSD.",
+  "sources": [
+   {
+    "pmid": "42241954",
+    "doi": "10.1016/j.chiabu.2026.108140",
+    "title": "A mixed-methods study of the development and evaluation of an Internal Family Systems (IFS)-based group intervention for post-traumatic cognitions and fear of compassion among trauma-exposed adolescents in Out-of-Home Care (OOHC).",
+    "journal": "Child Abuse Negl",
+    "year": "2026"
+   }
+  ]
+ },
+ {
+  "modality": "ifs",
+  "condition": "shame",
+  "grade": "untested",
+  "confidence": "high",
+  "reason": "No studies of Internal Family Systems therapy for shame were found.",
+  "sources": []
+ },
+ {
+  "modality": "ipt",
+  "condition": "depression",
+  "grade": "supported",
+  "confidence": "high",
+  "reason": "A network meta-analysis of 331 trials (34,285 patients) found interpersonal therapy and the other main psychotherapies all beat usual care and waitlist for depression, with no clear differences between them. A perinatal meta-analysis also found IPT clearly effective.",
+  "sources": [
+   {
+    "pmid": "34002502",
+    "doi": "10.1002/wps.20860",
+    "title": "Psychotherapies for depression: a network meta-analysis covering efficacy, acceptability and long-term outcomes of all main treatment types.",
+    "journal": "World Psychiatry",
+    "year": "2021"
+   },
+   {
+    "pmid": "29501991",
+    "doi": "10.1016/j.jad.2018.01.018",
+    "title": "A systematic review and meta-analysis of interpersonal psychotherapy for perinatal women.",
+    "journal": "J Affect Disord",
+    "year": "2018"
+   },
+   {
+    "pmid": "37074698",
+    "doi": "10.1001/jamapsychiatry.2023.0702",
+    "title": "Effect of Brief Interpersonal Therapy on Depression During Pregnancy: A Randomized Clinical Trial.",
+    "journal": "JAMA Psychiatry",
+    "year": "2023"
+   }
+  ]
+ },
+ {
+  "modality": "ipt",
+  "condition": "grief",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "There is no adequate review. In a JAMA trial for complicated grief, IPT helped but did worse than a grief-targeted treatment (response 28% vs 51%).",
+  "sources": [
+   {
+    "pmid": "15928281",
+    "doi": "10.1001/jama.293.21.2601",
+    "title": "Treatment of complicated grief: a randomized controlled trial.",
+    "journal": "JAMA",
+    "year": "2005"
+   },
+   {
+    "pmid": "17824358",
+    "doi": "",
+    "title": "The aftermath of suicide: managing survivors' bereavement.",
+    "journal": "Can J Psychiatry",
+    "year": "2007"
+   }
+  ]
+ },
+ {
+  "modality": "mbt",
+  "condition": "anxious-attachment",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "No candidate study tests whether mentalization-based treatment changes anxious attachment. One trial only found attachment did not predict dropout from MBT.",
+  "sources": []
+ },
+ {
+  "modality": "mbt",
+  "condition": "dysregulation",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "In borderline personality disorder, meta-analyses found MBT reduced self-harm (RR 0.51) and suicide-related outcomes (RR 0.10), but the certainty was low and the trials were few. A systematic review flagged confounding and poor fidelity reporting in most MBT studies.",
+  "sources": [
+   {
+    "pmid": "35088687",
+    "doi": "10.1192/bjp.2021.204",
+    "title": "Psychotherapies for borderline personality disorder: a focused systematic review and meta-analysis.",
+    "journal": "Br J Psychiatry",
+    "year": "2022"
+   },
+   {
+    "pmid": "32368793",
+    "doi": "10.1002/14651858.CD012955.pub2",
+    "title": "Psychological therapies for people with borderline personality disorder.",
+    "journal": "Cochrane Database Syst Rev",
+    "year": "2020"
+   },
+   {
+    "pmid": "30091506",
+    "doi": "10.1111/papt.12195",
+    "title": "Mentalization-based treatment and its evidence-base status: A systematic literature review.",
+    "journal": "Psychol Psychother",
+    "year": "2019"
+   }
+  ]
+ },
+ {
+  "modality": "meaning-centered",
+  "condition": "existential",
+  "grade": "supported",
+  "confidence": "medium",
+  "reason": "A meta-analysis of 10 trials in advanced cancer found meaning-centered interventions improved meaning in life (effect -0.96) and spiritual well-being (-0.37) versus usual care or other support. A randomized trial confirmed small-to-medium gains in meaning and spiritual well-being.",
+  "sources": [
+   {
+    "pmid": "30024439",
+    "doi": "10.1097/NCC.0000000000000628",
+    "title": "Meaning-Centered Interventions for Patients With Advanced or Terminal Cancer: A Meta-analysis.",
+    "journal": "Cancer Nurs",
+    "year": "2019"
+   },
+   {
+    "pmid": "29757459",
+    "doi": "10.1002/cncr.31539",
+    "title": "Individual meaning-centered psychotherapy for the treatment of psychological and existential distress: A randomized controlled trial in patients with advanced cancer.",
+    "journal": "Cancer",
+    "year": "2018"
+   },
+   {
+    "pmid": "38316668",
+    "doi": "10.1007/s12529-024-10262-w",
+    "title": "A Systematic Review of Interventions for Demoralization in Patients with Chronic Diseases.",
+    "journal": "Int J Behav Med",
+    "year": "2025"
+   }
+  ]
+ },
+ {
+  "modality": "meaning-centered",
+  "condition": "grief",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "There are only small trials, such as logotherapy programmes for sudden bereavement and for chronic sorrow in palliative patients. A review of interventions for bereaved parents found a lack of reliable research.",
+  "sources": [
+   {
+    "pmid": "40911469",
+    "doi": "10.1080/07481187.2025.2556121",
+    "title": "Effectiveness of a grief programme for sudden bereavement: A logotherapy approach.",
+    "journal": "Death Stud",
+    "year": "2026"
+   },
+   {
+    "pmid": "39138762",
+    "doi": "10.1007/s00520-024-08792-w",
+    "title": "Effect of logotherapy counseling program on chronic sorrow, dignity, and meaning in life of palliative care patients: a randomized controlled trial.",
+    "journal": "Support Care Cancer",
+    "year": "2024"
+   },
+   {
+    "pmid": "36097578",
+    "doi": "10.1007/s12144-022-03703-w",
+    "title": "The loss of a child, bereavement and the search for meaning: A systematic review of the most recent parental interventions.",
+    "journal": "Curr Psychol",
+    "year": "2022"
+   }
+  ]
+ },
+ {
+  "modality": "metta",
+  "condition": "anxious-attachment",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "Only one trial of community adults touches this. Attachment anxiety moderated emotional responses to meditation, but loving-kindness practice was not shown to reduce anxious attachment itself.",
+  "sources": [
+   {
+    "pmid": "35201791",
+    "doi": "10.1037/emo0001049",
+    "title": "Attachment insecurity moderates emotion responses to mindfulness and loving-kindness meditation in adults raised in low socioeconomic status households.",
+    "journal": "Emotion",
+    "year": "2022"
+   }
+  ]
+ },
+ {
+  "modality": "metta",
+  "condition": "depression",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "Meta-analyses find a moderate effect of kindness-based meditation on depressive symptoms against passive controls (g=-0.61), but smaller effects against active controls (d=0.38 overall in RCTs). The studies are of low-to-moderate quality and mostly in non-clinical samples.",
+  "sources": [
+   {
+    "pmid": "24979314",
+    "doi": "10.1037/a0037249",
+    "title": "Effect of kindness-based meditation on health and well-being: a systematic review and meta-analysis.",
+    "journal": "J Consult Clin Psychol",
+    "year": "2014"
+   },
+   {
+    "pmid": "31945711",
+    "doi": "10.1016/j.cpr.2020.101814",
+    "title": "The effect of four Immeasurables meditations on depressive symptoms: A systematic review and meta-analysis.",
+    "journal": "Clin Psychol Rev",
+    "year": "2020"
+   }
+  ]
+ },
+ {
+  "modality": "metta",
+  "condition": "loneliness",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "In one 108-person trial, loving-kindness meditation reduced loneliness, but no more than an active control did. A second trial showed contemplative dyads raised feelings of connectedness. There are no reviews.",
+  "sources": [
+   {
+    "pmid": "41849424",
+    "doi": "10.1093/scan/nsag015",
+    "title": "Lonelier people feel less empathic despite intact neural empathy responses after meditation training.",
+    "journal": "Soc Cogn Affect Neurosci",
+    "year": "2026"
+   },
+   {
+    "pmid": "28030741",
+    "doi": "10.1001/jamapsychiatry.2016.3360",
+    "title": "Effects of Contemplative Dyads on Engagement and Perceived Social Connectedness Over 9 Months of Mental Training: A Randomized Clinical Trial.",
+    "journal": "JAMA Psychiatry",
+    "year": "2017"
+   }
+  ]
+ },
+ {
+  "modality": "metta",
+  "condition": "shame",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "A small pilot trial (n=32) of cognitive work combined with loving-kindness meditation cut trauma-related shame versus waitlist (d=-2.14). However, a lab study in people with borderline traits found brief loving-kindness meditation did not reduce induced shame.",
+  "sources": [
+   {
+    "pmid": "38323870",
+    "doi": "10.1080/20008066.2024.2308439",
+    "title": "The effects of a combination of cognitive interventions and loving-kindness meditations (C-METTA) on guilt, shame and PTSD symptoms: results from a pilot randomized controlled trial.",
+    "journal": "Eur J Psychotraumatol",
+    "year": "2024"
+   },
+   {
+    "pmid": "28710927",
+    "doi": "10.1016/j.brat.2017.07.004",
+    "title": "Effects of brief mindful breathing and loving-kindness meditation on shame and social problem solving abilities among individuals with high borderline personality traits.",
+    "journal": "Behav Res Ther",
+    "year": "2017"
+   }
+  ]
+ },
+ {
+  "modality": "mi",
+  "condition": "addiction",
+  "grade": "mixed",
+  "confidence": "high",
+  "reason": "A Cochrane review of 93 trials found motivational interviewing gives a small-to-moderate reduction in substance use right after treatment (SMD 0.48, low certainty) that shrinks over time and disappears by long-term follow-up. A cannabis meta-analysis was more positive.",
+  "sources": [
+   {
+    "pmid": "38084817",
+    "doi": "10.1002/14651858.CD008063.pub3",
+    "title": "Motivational interviewing for substance use reduction.",
+    "journal": "Cochrane Database Syst Rev",
+    "year": "2023"
+   },
+   {
+    "pmid": "33965941",
+    "doi": "10.1159/000515667",
+    "title": "Motivational Interviewing for Cannabis Use Disorders: A Systematic Review and Meta-Analysis.",
+    "journal": "Eur Addict Res",
+    "year": "2021"
+   }
+  ]
+ },
+ {
+  "modality": "mindfulness",
+  "condition": "addiction",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "A large 2018 meta-analysis found mindfulness programs helped addictive disorders and smoking, but an earlier review of actively controlled trials found low or insufficient evidence for reducing substance use. Results depend on the program and comparison; specific programs such as Mindfulness-Oriented Recovery Enhancement show promise for opioid misuse.",
+  "sources": [
+   {
+    "pmid": "29126747",
+    "doi": "10.1016/j.cpr.2017.10.011",
+    "title": "Mindfulness-based interventions for psychiatric disorders: A systematic review and meta-analysis.",
+    "journal": "Clin Psychol Rev",
+    "year": "2018"
+   },
+   {
+    "pmid": "24395196",
+    "doi": "10.1001/jamainternmed.2013.13018",
+    "title": "Meditation programs for psychological stress and well-being: a systematic review and meta-analysis.",
+    "journal": "JAMA Intern Med",
+    "year": "2014"
+   },
+   {
+    "pmid": "38395015",
+    "doi": "10.1016/j.brat.2024.104494",
+    "title": "Mindfulness-induced self-transcendence promotes universal love with consequent effects on opioid misuse.",
+    "journal": "Behav Res Ther",
+    "year": "2024"
+   }
+  ]
+ },
+ {
+  "modality": "mindfulness",
+  "condition": "anxious-attachment",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "Most evidence is correlational: anxious attachment goes with lower trait mindfulness (r about .34). One small trial of trauma-informed MBSR in survivors of violence found less anxious attachment, but no review has tested mindfulness as a treatment for it.",
+  "sources": [
+   {
+    "pmid": "29201245",
+    "doi": "10.1007/s12671-017-0733-y",
+    "title": "The Relationship Between Adult Attachment Orientation and Mindfulness: a Systematic Review and Meta-analysis.",
+    "journal": "Mindfulness (N Y)",
+    "year": "2017"
+   },
+   {
+    "pmid": "27002222",
+    "doi": "10.1002/jclp.22273",
+    "title": "Trauma-Informed Mindfulness-Based Stress Reduction for Female Survivors of Interpersonal Violence: Results From a Stage I RCT.",
+    "journal": "J Clin Psychol",
+    "year": "2016"
+   }
+  ]
+ },
+ {
+  "modality": "mindfulness",
+  "condition": "depression",
+  "grade": "supported",
+  "confidence": "high",
+  "reason": "A meta-analysis of randomized trials in psychiatric disorders found mindfulness-based programs beat no treatment and active controls, and worked about as well as standard treatments. The most consistent evidence was for depression. Trials in depressed older adults also show fewer symptoms.",
+  "sources": [
+   {
+    "pmid": "29126747",
+    "doi": "10.1016/j.cpr.2017.10.011",
+    "title": "Mindfulness-based interventions for psychiatric disorders: A systematic review and meta-analysis.",
+    "journal": "Clin Psychol Rev",
+    "year": "2018"
+   },
+   {
+    "pmid": "38263131",
+    "doi": "10.1186/s12889-024-17759-9",
+    "title": "Effect of mindfulness-based stress reduction (MBSR) program on depression, emotion regulation, and sleep problems: A randomized controlled trial study on depressed elderly.",
+    "journal": "BMC Public Health",
+    "year": "2024"
+   }
+  ]
+ },
+ {
+  "modality": "mindfulness",
+  "condition": "dysregulation",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "Reviews of mindfulness training in borderline personality disorder (5 trials) and in adolescents report less emotional dysregulation and impulsivity. The trials are few and small, and reviewers say more research is needed before firm conclusions.",
+  "sources": [
+   {
+    "pmid": "34553512",
+    "doi": "10.1002/pmh.1529",
+    "title": "Mindfulness training for borderline personality disorder: A systematic review of contemporary literature.",
+    "journal": "Personal Ment Health",
+    "year": "2022"
+   },
+   {
+    "pmid": "40693243",
+    "doi": "10.1177/09727531251355311",
+    "title": "Mindfulness-based Interventions for Emotional Dysregulation in Adolescents: A Systematic Review.",
+    "journal": "Ann Neurosci",
+    "year": "2026"
+   }
+  ]
+ },
+ {
+  "modality": "mindfulness",
+  "condition": "existential",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "A 2023 meta-analysis of psychological and spiritual programs for meaning in people with cancer found no overall effect, with low-certainty evidence. A small pilot trial of a mindfulness program found gains in existential well-being. No review looks at mindfulness alone.",
+  "sources": [
+   {
+    "pmid": "37584817",
+    "doi": "10.1007/s00520-023-07986-y",
+    "title": "Psychological and spiritual interventions to enhance meaning in adults diagnosed with cancer: a systematic review with meta-analysis and meta-regression.",
+    "journal": "Support Care Cancer",
+    "year": "2023"
+   },
+   {
+    "pmid": "39342143",
+    "doi": "10.1186/s12904-024-01564-7",
+    "title": "Mindfulness to enhance quality of life and support advance care planning: a pilot randomized controlled trial for adults with advanced cancer and their family caregivers.",
+    "journal": "BMC Palliat Care",
+    "year": "2024"
+   }
+  ]
+ },
+ {
+  "modality": "mindfulness",
+  "condition": "gad",
+  "grade": "supported",
+  "confidence": "medium",
+  "reason": "A 2021 meta-analysis of anxiety disorders found short-term anxiety relief from mindfulness- and acceptance-based therapies, with MBCT and ACT comparable to CBT. A large 2023 trial found 8-week MBSR was non-inferior to escitalopram. How much of the benefit goes beyond placebo is still unclear.",
+  "sources": [
+   {
+    "pmid": "34650179",
+    "doi": "10.1038/s41598-021-99882-w",
+    "title": "A systematic review and meta-analysis of acceptance- and mindfulness-based interventions for DSM-5 anxiety disorders.",
+    "journal": "Sci Rep",
+    "year": "2021"
+   },
+   {
+    "pmid": "36350591",
+    "doi": "10.1001/jamapsychiatry.2022.3679",
+    "title": "Mindfulness-Based Stress Reduction vs Escitalopram for the Treatment of Adults With Anxiety Disorders: A Randomized Clinical Trial.",
+    "journal": "JAMA Psychiatry",
+    "year": "2023"
+   },
+   {
+    "pmid": "23541163",
+    "doi": "10.4088/JCP.12m08083",
+    "title": "Randomized controlled trial of mindfulness meditation for generalized anxiety disorder: effects on anxiety and stress reactivity.",
+    "journal": "J Clin Psychiatry",
+    "year": "2013"
+   }
+  ]
+ },
+ {
+  "modality": "mindfulness",
+  "condition": "loneliness",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "A 2021 meta-analysis found 8-week mindfulness programs reduced loneliness scores compared with waitlist, but the evidence was rated low quality (GRADE). In cancer patients, MBSR gave a small reduction in loneliness (SMD -0.35).",
+  "sources": [
+   {
+    "pmid": "33716901",
+    "doi": "10.3389/fpsyg.2021.633319",
+    "title": "Can Mindfulness Help to Alleviate Loneliness? A Systematic Review and Meta-Analysis.",
+    "journal": "Front Psychol",
+    "year": "2021"
+   },
+   {
+    "pmid": "37713902",
+    "doi": "10.1097/MD.0000000000034917",
+    "title": "Using mindfulness-based stress reduction to relieve loneliness, anxiety, and depression in cancer patients: A systematic review and meta-analysis.",
+    "journal": "Medicine (Baltimore)",
+    "year": "2023"
+   }
+  ]
+ },
+ {
+  "modality": "mindfulness",
+  "condition": "ocd",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "A 2025 meta-analysis found mindfulness- and acceptance-based programs reduced OCD severity as much as CBT/ERP, and much more than waitlist. A 2026 meta-analysis of 6 RCTs also found no difference from CBT. The trials are mostly small and of mixed quality. Held at mixed by editorial override: the trials are small and of mixed quality.",
+  "sources": [
+   {
+    "pmid": "39862744",
+    "doi": "10.1016/j.janxdis.2025.102977",
+    "title": "Mindfulness- and acceptance-based programmes for obsessive-compulsive disorder: A systematic review and meta-analysis.",
+    "journal": "J Anxiety Disord",
+    "year": "2025"
+   },
+   {
+    "pmid": "40772842",
+    "doi": "10.47626/1516-4446-2025-4214",
+    "title": "Mindfulness for obsessive-compulsive disorder: a systematic review and meta-analysis.",
+    "journal": "Braz J Psychiatry",
+    "year": "2026"
+   },
+   {
+    "pmid": "41115123",
+    "doi": "10.1159/000548961",
+    "title": "Clinical and Neuroimaging Effects of Mindfulness-Based Cognitive Therapy for Symptomatic Obsessive-Compulsive Disorder Patients after First-Line Treatments: A Randomised Controlled Trial.",
+    "journal": "Psychother Psychosom",
+    "year": "2026"
+   }
+  ],
+  "override": true
+ },
+ {
+  "modality": "mindfulness",
+  "condition": "ptsd",
+  "grade": "mixed",
+  "confidence": "low",
+  "reason": "The candidates hold no PTSD-specific review. A 2026 meta-analysis of digital mindfulness programs found a small effect on PTSD (d=0.30), and a large chronic-pain trial in veterans improved PTSD as a secondary outcome. I recall a 2017 meta-analysis (Hopwood & Schutte) and a 2015 JAMA trial in veterans showing modest benefits, but a human should check these.",
+  "sources": [
+   {
+    "pmid": "43112570",
+    "doi": "10.2196/90730",
+    "title": "Digital Mindfulness-Based Interventions for Psychiatric Disorders: Systematic Review and Meta-Analysis.",
+    "journal": "J Med Internet Res",
+    "year": "2026"
+   },
+   {
+    "pmid": "39158851",
+    "doi": "10.1001/jamainternmed.2024.3940",
+    "title": "Telehealth Mindfulness-Based Interventions for Chronic Pain: The LAMP Randomized Clinical Trial.",
+    "journal": "JAMA Intern Med",
+    "year": "2024"
+   }
+  ]
+ },
+ {
+  "modality": "mindfulness",
+  "condition": "relationship",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "Only single trials in sexual-health populations exist. Group MBCT for low sexual desire improved relationship satisfaction slightly, but in a trial with couples after prostate cancer, relationship satisfaction did not improve. No review addresses relationship distress.",
+  "sources": [
+   {
+    "pmid": "34383535",
+    "doi": "10.1037/ccp0000661",
+    "title": "A randomized trial comparing group mindfulness-based cognitive therapy with group supportive sex education and therapy for the treatment of female sexual interest/arousal disorder.",
+    "journal": "J Consult Clin Psychol",
+    "year": "2021"
+   },
+   {
+    "pmid": "36763954",
+    "doi": "10.1093/jsxmed/qdac038",
+    "title": "A randomized comparison of group mindfulness and group cognitive behavioral therapy vs control for couples after prostate cancer with sexual dysfunction.",
+    "journal": "J Sex Med",
+    "year": "2023"
+   }
+  ]
+ },
+ {
+  "modality": "mindfulness",
+  "condition": "social-anxiety",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "A 2021 meta-analysis of 11 RCTs found mindfulness programs beat no treatment (g=0.89) but were somewhat less effective than CBT (g=-0.29), with a small lasting effect at 12 months. A trial comparing MBSR with group CBT found both reduced negative emotion.",
+  "sources": [
+   {
+    "pmid": "33895444",
+    "doi": "10.1016/j.psychres.2021.113935",
+    "title": "Mindfulness-based interventions for social anxiety disorder: A systematic review and meta-analysis.",
+    "journal": "Psychiatry Res",
+    "year": "2021"
+   },
+   {
+    "pmid": "34287622",
+    "doi": "10.1001/jamapsychiatry.2021.1862",
+    "title": "Evaluation of Cognitive Behavioral Therapy vs Mindfulness Meditation in Brain Changes During Reappraisal and Acceptance Among Patients With Social Anxiety Disorder: A Randomized Clinical Trial.",
+    "journal": "JAMA Psychiatry",
+    "year": "2021"
+   }
+  ]
+ },
+ {
+  "modality": "mindfulness",
+  "condition": "stress",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "Reviews consistently report less perceived stress after mindfulness training, for example in nurses (SMD -0.81). That evidence is rated very low certainty, and a review of actively controlled trials found only low evidence for less stress or distress.",
+  "sources": [
+   {
+    "pmid": "37599884",
+    "doi": "10.3389/fpsyt.2023.1218340",
+    "title": "Effects of a mindfulness-based interventions on stress, burnout in nurses: a systematic review and meta-analysis.",
+    "journal": "Front Psychiatry",
+    "year": "2023"
+   },
+   {
+    "pmid": "24395196",
+    "doi": "10.1001/jamainternmed.2013.13018",
+    "title": "Meditation programs for psychological stress and well-being: a systematic review and meta-analysis.",
+    "journal": "JAMA Intern Med",
+    "year": "2014"
+   },
+   {
+    "pmid": "32989406",
+    "doi": "10.1007/s12671-020-01500-9",
+    "title": "The Effectiveness of Mindfulness-Based Stress Reduction on the Psychological Functioning of Healthcare Professionals: a Systematic Review.",
+    "journal": "Mindfulness (N Y)",
+    "year": "2021"
+   }
+  ]
+ },
+ {
+  "modality": "peer-support",
+  "condition": "depression",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "A 2024 umbrella review of peer support found mixed results from mostly low-quality reviews, with some benefit for depression, especially perinatal depression. A meta-analysis of perinatal peer support found lower depression and anxiety scores.",
+  "sources": [
+   {
+    "pmid": "38418998",
+    "doi": "10.1186/s12916-024-03260-y",
+    "title": "The effectiveness, implementation, and experiences of peer support approaches for mental health: a systematic umbrella review.",
+    "journal": "BMC Med",
+    "year": "2024"
+   },
+   {
+    "pmid": "39279033",
+    "doi": "10.1111/wvn.12747",
+    "title": "Effectiveness of peer support interventions in improving mothers' psychosocial well-being during the perinatal period: A systematic review and meta-analysis.",
+    "journal": "Worldviews Evid Based Nurs",
+    "year": "2024"
+   }
+  ]
+ },
+ {
+  "modality": "peer-support",
+  "condition": "grief",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "The evidence is mainly qualitative. Bereaved parents describe support groups as helpful, but a review of interventions after a child's death found very little good-quality evidence of effect.",
+  "sources": [
+   {
+    "pmid": "36241452",
+    "doi": "10.3917/rsi.149.0031",
+    "title": "[Bereaved parents’ experience of support groups following perinatal bereavement: a thematic synthesis].",
+    "journal": "Rech Soins Infirm",
+    "year": "2022"
+   },
+   {
+    "pmid": "25805741",
+    "doi": "10.1177/0269216315576674",
+    "title": "Interventions for bereaved parents following a child's death: A systematic review.",
+    "journal": "Palliat Med",
+    "year": "2015"
+   }
+  ]
+ },
+ {
+  "modality": "peer-support",
+  "condition": "loneliness",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "A review of university student programs found most support-group and social-contact interventions reduced loneliness, but the size of the benefit was unclear. A meta-analysis in serious mental illness suggested peer support may reduce loneliness.",
+  "sources": [
+   {
+    "pmid": "36496554",
+    "doi": "10.1111/camh.12614",
+    "title": "Review: Interventions addressing loneliness amongst university students: a systematic review.",
+    "journal": "Child Adolesc Ment Health",
+    "year": "2023"
+   },
+   {
+    "pmid": "34432588",
+    "doi": "10.3928/02793695-20210818-01",
+    "title": "Effectiveness of Family- and Individual-Led Peer Support for People With Serious Mental Illness: A Meta-Analysis.",
+    "journal": "J Psychosoc Nurs Ment Health Serv",
+    "year": "2022"
+   }
+  ]
+ },
+ {
+  "modality": "peer-support",
+  "condition": "shame",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "No candidate study tests peer support as a treatment for shame. The matches are qualitative reviews about stigma and an unrelated skills-training trial.",
+  "sources": []
+ },
+ {
+  "modality": "psychedelic",
+  "condition": "addiction",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "Reviews find promising signals: LSD trials (mostly from the 1960s–70s) favor it for substance use disorders, and a placebo-controlled phase 2 psilocybin trial for alcohol use disorder gave the best recent evidence. Most studies are small, old or open-label.",
+  "sources": [
+   {
+    "pmid": "39887551",
+    "doi": "10.1111/add.16762",
+    "title": "Psychedelic-assisted treatment for substance use disorder: A narrative systematic review.",
+    "journal": "Addiction",
+    "year": "2025"
+   },
+   {
+    "pmid": "40669303",
+    "doi": "10.1016/j.psychres.2025.116622",
+    "title": "Efficacy and Safety of LSD in the treatment of mental and substance use disorders: A systematic review of randomized controlled trials.",
+    "journal": "Psychiatry Res",
+    "year": "2025"
+   }
+  ]
+ },
+ {
+  "modality": "psychedelic",
+  "condition": "anxious-attachment",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "No studies of psychedelics for anxious attachment were found.",
+  "sources": []
+ },
+ {
+  "modality": "psychedelic",
+  "condition": "depression",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "A 2024 BMJ meta-analysis found psilocybin clearly reduced depression scores compared with control treatments (g=0.66). A large trial in treatment-resistant depression found a 25 mg dose beat a 1 mg dose at 3 weeks. Blinding is hard to maintain and benefits may fade by 12 weeks. Held at mixed by editorial override: participants can usually tell they got the drug, which weakens the trials, and no regulator has approved it.",
+  "sources": [
+   {
+    "pmid": "38692686",
+    "doi": "10.1136/bmj-2023-078084",
+    "title": "Efficacy of psilocybin for treating symptoms of depression: systematic review and meta-analysis.",
+    "journal": "BMJ",
+    "year": "2024"
+   },
+   {
+    "pmid": "36322843",
+    "doi": "10.1056/NEJMoa2206443",
+    "title": "Single-Dose Psilocybin for a Treatment-Resistant Episode of Major Depression.",
+    "journal": "N Engl J Med",
+    "year": "2022"
+   },
+   {
+    "pmid": "33852780",
+    "doi": "10.1056/NEJMoa2032994",
+    "title": "Trial of Psilocybin versus Escitalopram for Depression.",
+    "journal": "N Engl J Med",
+    "year": "2021"
+   }
+  ],
+  "override": true
+ },
+ {
+  "modality": "psychedelic",
+  "condition": "existential",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "A 2024 Cochrane review found psilocybin/LSD-assisted therapy may ease anxiety, depression and possibly existential distress in people with life-threatening illness, but rated certainty low to very low because trials were small and blinding failed. Individual RCTs report large, lasting effects.",
+  "sources": [
+   {
+    "pmid": "39260823",
+    "doi": "10.1002/14651858.CD015383.pub2",
+    "title": "Psychedelic-assisted therapy for treating anxiety, depression, and existential distress in people with life-threatening diseases.",
+    "journal": "Cochrane Database Syst Rev",
+    "year": "2024"
+   },
+   {
+    "pmid": "27909165",
+    "doi": "10.1177/0269881116675513",
+    "title": "Psilocybin produces substantial and sustained decreases in depression and anxiety in patients with life-threatening cancer: A randomized double-blind trial.",
+    "journal": "J Psychopharmacol",
+    "year": "2016"
+   },
+   {
+    "pmid": "40858059",
+    "doi": "10.1016/j.genhosppsych.2025.08.001",
+    "title": "Psilocybin-assisted psychotherapy for depression and anxiety associated with life threatening illness: A phase 2b randomized controlled trial.",
+    "journal": "Gen Hosp Psychiatry",
+    "year": "2025"
+   }
+  ]
+ },
+ {
+  "modality": "psychedelic",
+  "condition": "ocd",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "There is only one small placebo-controlled trial of repeated psilocybin doses, which found large reductions in OCD symptoms. Broader reviews mention only a small amount of supporting evidence.",
+  "sources": [
+   {
+    "pmid": "41825921",
+    "doi": "10.1177/02698811261424214",
+    "title": "A randomized clinical trial of repeated doses of psilocybin for the treatment of obsessive-compulsive disorder.",
+    "journal": "J Psychopharmacol",
+    "year": "2026"
+   },
+   {
+    "pmid": "38574699",
+    "doi": "10.1016/j.psychres.2024.115886",
+    "title": "Efficacy and safety of psychedelics for the treatment of mental disorders: A systematic review and meta-analysis.",
+    "journal": "Psychiatry Res",
+    "year": "2024"
+   }
+  ]
+ },
+ {
+  "modality": "psychedelic",
+  "condition": "ptsd",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "Two phase 3 placebo-controlled trials found MDMA-assisted therapy reduced PTSD severity (d=0.91 and d=0.7), and a meta-analysis found a large effect against active controls (SMD -0.86). Concerns about functional unblinding mean regulators have not yet approved it. Held at mixed by editorial override: the FDA declined to approve MDMA-assisted therapy in 2024, partly over unblinding and trial conduct.",
+  "sources": [
+   {
+    "pmid": "33972795",
+    "doi": "10.1038/s41591-021-01336-3",
+    "title": "MDMA-assisted therapy for severe PTSD: a randomized, double-blind, placebo-controlled phase 3 study.",
+    "journal": "Nat Med",
+    "year": "2021"
+   },
+   {
+    "pmid": "37709999",
+    "doi": "10.1038/s41591-023-02565-4",
+    "title": "MDMA-assisted therapy for moderate to severe PTSD: a randomized, placebo-controlled phase 3 trial.",
+    "journal": "Nat Med",
+    "year": "2023"
+   },
+   {
+    "pmid": "35285280",
+    "doi": "10.1177/00048674221083868",
+    "title": "A systematic literature review and meta-analysis of the effect of psilocybin and methylenedioxymethamphetamine on mental, behavioural or developmental disorders.",
+    "journal": "Aust N Z J Psychiatry",
+    "year": "2023"
+   }
+  ],
+  "override": true
+ },
+ {
+  "modality": "psychodynamic",
+  "condition": "anxious-attachment",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "Evidence comes from secondary analyses of trials. In social anxiety, attachment anxiety did not change right after psychodynamic therapy but improved by follow-up. In borderline patients, transference-focused therapy shifted attachment representations.",
+  "sources": [
+   {
+    "pmid": "29518077",
+    "doi": "10.1371/journal.pone.0192802",
+    "title": "Changes of attachment characteristics during psychotherapy of patients with social anxiety disorder: Results from the SOPHO-Net trial.",
+    "journal": "PLoS One",
+    "year": "2018"
+   },
+   {
+    "pmid": "28903103",
+    "doi": "10.1159/000460257",
+    "title": "Change of Unresolved Attachment in Borderline Personality Disorder: RCT Study of Transference-Focused Psychotherapy.",
+    "journal": "Psychother Psychosom",
+    "year": "2017"
+   }
+  ]
+ },
+ {
+  "modality": "psychodynamic",
+  "condition": "complex-trauma",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "No review addresses complex trauma directly. In chronic depression, patients with childhood trauma did better with long-term psychoanalytic therapy than with CBT, and a review notes short-term psychodynamic therapy works well in depressed patients with a history of childhood abuse.",
+  "sources": [
+   {
+    "pmid": "39119997",
+    "doi": "10.1192/bjp.2024.112",
+    "title": "Childhood trauma and differential response to long-term psychoanalytic versus cognitive-behavioural therapy for chronic depression in adults.",
+    "journal": "Br J Psychiatry",
+    "year": "2024"
+   },
+   {
+    "pmid": "38687843",
+    "doi": "10.47626/2237-6089-2023-0764",
+    "title": "Efficacy and suitability of adding short-term psychodynamic psychotherapy (STPP) to pharmacotherapy in patients with depressive disorders: a systematic review.",
+    "journal": "Trends Psychiatry Psychother",
+    "year": "2025"
+   }
+  ]
+ },
+ {
+  "modality": "psychodynamic",
+  "condition": "depression",
+  "grade": "supported",
+  "confidence": "medium",
+  "reason": "A 2021 network meta-analysis of 331 trials found all main psychotherapies, psychodynamic therapy included, more effective than usual care or waitlist, with few differences between them. Psychodynamic therapy did not clearly beat pill placebo. A 2025 trial found short-term psychodynamic therapy as effective as CBT.",
+  "sources": [
+   {
+    "pmid": "34002502",
+    "doi": "10.1002/wps.20860",
+    "title": "Psychotherapies for depression: a network meta-analysis covering efficacy, acceptability and long-term outcomes of all main treatment types.",
+    "journal": "World Psychiatry",
+    "year": "2021"
+   },
+   {
+    "pmid": "39934737",
+    "doi": "10.1186/s12888-025-06544-6",
+    "title": "Comparative effectiveness of short-term psychodynamic psychotherapy and cognitive behavioral therapy for major depression in psychiatric outpatient clinics: a randomized controlled trial.",
+    "journal": "BMC Psychiatry",
+    "year": "2025"
+   }
+  ]
+ },
+ {
+  "modality": "psychodynamic",
+  "condition": "dysregulation",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "Reviews of borderline personality disorder find specialized psychotherapies, including psychodynamic ones such as mentalization-based and transference-focused therapy, moderately better than control treatments. The certainty for the psychodynamic approaches specifically is low.",
+  "sources": [
+   {
+    "pmid": "37902689",
+    "doi": "10.1037/ccp0000833",
+    "title": "Psychotherapies for the treatment of borderline personality disorder: A systematic review.",
+    "journal": "J Consult Clin Psychol",
+    "year": "2024"
+   },
+   {
+    "pmid": "28249086",
+    "doi": "10.1001/jamapsychiatry.2016.4287",
+    "title": "Efficacy of Psychotherapies for Borderline Personality Disorder: A Systematic Review and Meta-analysis.",
+    "journal": "JAMA Psychiatry",
+    "year": "2017"
+   },
+   {
+    "pmid": "30091375",
+    "doi": "10.1177/0004867418791257",
+    "title": "Specialized psychotherapies for adults with borderline personality disorder: A systematic review and meta-analysis.",
+    "journal": "Aust N Z J Psychiatry",
+    "year": "2018"
+   }
+  ]
+ },
+ {
+  "modality": "psychodynamic",
+  "condition": "gad",
+  "grade": "mixed",
+  "confidence": "low",
+  "reason": "The candidates hold no GAD-specific psychodynamic review. An anxiety-disorder meta-analysis shows within-group gains from psychodynamic therapy based on only 5 study arms. I recall a 2009 RCT (Leichsenring et al.) in which short-term psychodynamic therapy matched CBT on overall anxiety but did worse on worry, but a human should check this.",
+  "sources": [
+   {
+    "pmid": "25932596",
+    "doi": "10.1097/YIC.0000000000000078",
+    "title": "Efficacy of treatments for anxiety disorders: a meta-analysis.",
+    "journal": "Int Clin Psychopharmacol",
+    "year": "2015"
+   }
+  ]
+ },
+ {
+  "modality": "psychodynamic",
+  "condition": "panic",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "A 2022 network meta-analysis found short-term psychodynamic therapy beat usual care for panic disorder (SMD -0.61), but with low confidence in the evidence. A Cochrane network review also rated the evidence low. In a large trial, panic-focused psychodynamic therapy matched CBT and kept its gains at 12 months.",
+  "sources": [
+   {
+    "pmid": "35049483",
+    "doi": "10.1192/bjp.2021.148",
+    "title": "Comparative efficacy and acceptability of psychotherapies for panic disorder with or without agoraphobia: systematic review and network meta-analysis of randomised controlled trials.",
+    "journal": "Br J Psychiatry",
+    "year": "2022"
+   },
+   {
+    "pmid": "27071857",
+    "doi": "10.1002/14651858.CD011004.pub2",
+    "title": "Psychological therapies for panic disorder with or without agoraphobia in adults: a network meta-analysis.",
+    "journal": "Cochrane Database Syst Rev",
+    "year": "2016"
+   },
+   {
+    "pmid": "30256548",
+    "doi": "10.4088/JCP.17m11807",
+    "title": "Twelve-Month Outcomes Following Successful Panic-Focused Psychodynamic Psychotherapy, Cognitive-Behavioral Therapy, or Applied Relaxation Training for Panic Disorder.",
+    "journal": "J Clin Psychiatry",
+    "year": "2018"
+   }
+  ]
+ },
+ {
+  "modality": "psychodynamic",
+  "condition": "relationship",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "No relevant studies of psychodynamic therapy for relationship problems were found. The only match is a review of predictors of depression treatment outcome.",
+  "sources": []
+ },
+ {
+  "modality": "psychodynamic",
+  "condition": "social-anxiety",
+  "grade": "supported",
+  "confidence": "medium",
+  "reason": "A 2026 meta-analysis of 11 RCTs found short-term psychodynamic therapy beat waitlist with a large effect (g=-0.97) and matched active treatments. A 2025 network meta-analysis ranked it the most effective non-CBT therapy, though CBT was best overall.",
+  "sources": [
+   {
+    "pmid": "41787584",
+    "doi": "10.1186/s40359-026-04306-x",
+    "title": "Short-term psychodynamic psychotherapy for social anxiety disorder: a meta-analysis of randomized controlled trials.",
+    "journal": "BMC Psychol",
+    "year": "2026"
+   },
+   {
+    "pmid": "40023260",
+    "doi": "10.1016/j.jad.2025.02.092",
+    "title": "Psychotherapies for social anxiety disorder in adults: A systematic review and Bayesian network meta-analysis.",
+    "journal": "J Affect Disord",
+    "year": "2025"
+   },
+   {
+    "pmid": "29895001",
+    "doi": "10.1159/000488990",
+    "title": "Cognitive-Behavioral and Psychodynamic Therapy in Adolescents with Social Anxiety Disorder: A Multicenter Randomized Controlled Trial.",
+    "journal": "Psychother Psychosom",
+    "year": "2018"
+   }
+  ]
+ },
+ {
+  "modality": "schema",
+  "condition": "anxious-attachment",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "No trials of schema therapy target anxious attachment. The only related study, a 10-person case series of imagery rescripting (a schema therapy technique) for hoarding disorder, found anxious attachment barely changed.",
+  "sources": [
+   {
+    "pmid": "42462484",
+    "doi": "10.1016/j.brat.2026.105115",
+    "title": "Treating hoarding disorder with imagery rescripting following insufficient response to cognitive behavioural therapy: A randomised multiple baseline case series.",
+    "journal": "Behav Res Ther",
+    "year": "2026"
+   }
+  ]
+ },
+ {
+  "modality": "schema",
+  "condition": "complex-trauma",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "No review of schema therapy for complex trauma. One randomized trial (n=114) in adults with PTSD from childhood trauma found imagery rescripting, a core schema therapy technique, gave large improvements (d about 0.9-1.2) that matched EMDR and lasted a year, but it had no control arm beyond a waitlist period.",
+  "sources": [
+   {
+    "pmid": "39916551",
+    "doi": "10.1080/20008066.2025.2454191",
+    "title": "Imagery Rescripting (ImRs) and Eye Movement Desensitization and Reprocessing (EMDR) as treatment of childhood-trauma related post-traumatic stress disorder (Ch-PTSD) in adults: effects on Schema Modes.",
+    "journal": "Eur J Psychotraumatol",
+    "year": "2025"
+   }
+  ]
+ },
+ {
+  "modality": "schema",
+  "condition": "dysregulation",
+  "grade": "supported",
+  "confidence": "medium",
+  "reason": "Emotional dysregulation is central to borderline personality disorder. A meta-analysis found specialized therapies including schema therapy reduce BPD severity with a medium effect (SMD -0.59, moderate quality), a large multicentre trial found combined individual and group schema therapy beat optimal usual care (d 0.73-1.14), and a 2026 trial found it as effective as DBT. A 2024 review rated schema-specific certainty as low.",
+  "sources": [
+   {
+    "pmid": "30091375",
+    "doi": "10.1177/0004867418791257",
+    "title": "Specialized psychotherapies for adults with borderline personality disorder: A systematic review and meta-analysis.",
+    "journal": "Aust N Z J Psychiatry",
+    "year": "2018"
+   },
+   {
+    "pmid": "35234828",
+    "doi": "10.1001/jamapsychiatry.2022.0010",
+    "title": "Effectiveness of Predominantly Group Schema Therapy and Combined Individual and Group Schema Therapy for Borderline Personality Disorder: A Randomized Clinical Trial.",
+    "journal": "JAMA Psychiatry",
+    "year": "2022"
+   },
+   {
+    "pmid": "42018336",
+    "doi": "10.1001/jamapsychiatry.2026.0418",
+    "title": "Dialectical Behavior Therapy vs Schema Therapy for Patients With Borderline Personality Disorder: The BOOTS Multicenter Randomized Clinical Trial.",
+    "journal": "JAMA Psychiatry",
+    "year": "2026"
+   }
+  ]
+ },
+ {
+  "modality": "schema",
+  "condition": "shame",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "No review of schema therapy for shame. Small trials of schema-informed approaches show shame or self-criticism improving in body dysmorphic disorder (vs waitlist) and in students, but shame is a secondary or mediating outcome.",
+  "sources": [
+   {
+    "pmid": "36608978",
+    "doi": "10.1016/j.beth.2022.07.006",
+    "title": "Efficacy of Cognitive Therapy for Body Dysmorphic Disorder: A Randomized Controlled Pilot Trial.",
+    "journal": "Behav Ther",
+    "year": "2023"
+   },
+   {
+    "pmid": "40714698",
+    "doi": "10.1016/j.jbtep.2025.102053",
+    "title": "Facing your inner critic: a randomized controlled trial investigating a virtual reality intervention with and without a perspective change for excessive self-criticism.",
+    "journal": "J Behav Ther Exp Psychiatry",
+    "year": "2025"
+   }
+  ]
+ },
+ {
+  "modality": "security-priming",
+  "condition": "anxious-attachment",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "A meta-analysis of 120 mostly lab studies found security priming lifts mood and behaviour in the moment (d=0.51), with larger effects in people high in attachment anxiety, but it did not measure lasting change in attachment anxiety. A week-long mobile priming trial left attachment security unchanged.",
+  "sources": [
+   {
+    "pmid": "35209765",
+    "doi": "10.1177/10888683211054592",
+    "title": "Attachment Security Priming: A Meta-Analysis.",
+    "journal": "Pers Soc Psychol Rev",
+    "year": "2022"
+   },
+   {
+    "pmid": "30231750",
+    "doi": "10.1080/14616734.2018.1517811",
+    "title": "\"Partner in Prime\"? Effects of repeated mobile security priming on attachment security and perceived stress in daily life.",
+    "journal": "Attach Hum Dev",
+    "year": "2019"
+   }
+  ]
+ },
+ {
+  "modality": "shamanic",
+  "condition": "addiction",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "None of the candidate studies test shamanic practice for addiction. The reviews are off-topic (tuberculosis, trauma epidemiology) or only describe traditional healing as part of informal recovery.",
+  "sources": []
+ },
+ {
+  "modality": "shamanic",
+  "condition": "existential",
+  "grade": "untested",
+  "confidence": "high",
+  "reason": "No studies were found for shamanic practice and existential distress.",
+  "sources": []
+ },
+ {
+  "modality": "shamanic",
+  "condition": "grief",
+  "grade": "untested",
+  "confidence": "high",
+  "reason": "No studies were found for shamanic practice and grief.",
+  "sources": []
+ },
+ {
+  "modality": "somatic",
+  "condition": "complex-trauma",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "Only one small pilot trial (32 women with childhood trauma): a sensorimotor-psychotherapy group improved body awareness and anxiety compared with waitlist. No review exists.",
+  "sources": [
+   {
+    "pmid": "32419670",
+    "doi": "10.1080/15299732.2020.1760173",
+    "title": "A Pilot RCT of A Body-Oriented Group Therapy For Complex Trauma Survivors: An Adaptation of Sensorimotor Psychotherapy.",
+    "journal": "J Trauma Dissociation",
+    "year": "2021"
+   }
+  ]
+ },
+ {
+  "modality": "somatic",
+  "condition": "ptsd",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "Evidence rests on one randomized trial of Somatic Experiencing (n=63) that found large reductions in PTSD symptoms versus waitlist (d 0.94-1.26). A 2020 meta-analysis of non-psychological PTSD treatments listed Somatic Experiencing only as having emerging evidence.",
+  "sources": [
+   {
+    "pmid": "28585761",
+    "doi": "10.1002/jts.22189",
+    "title": "Somatic Experiencing for Posttraumatic Stress Disorder: A Randomized Controlled Outcome Study.",
+    "journal": "J Trauma Stress",
+    "year": "2017"
+   },
+   {
+    "pmid": "33029330",
+    "doi": "10.1080/20008198.2020.1795361",
+    "title": "Non-pharmacological and non-psychological approaches to the treatment of PTSD: results of a systematic review and meta-analyses.",
+    "journal": "Eur J Psychotraumatol",
+    "year": "2020"
+   }
+  ]
+ },
+ {
+  "modality": "stoicism",
+  "condition": "existential",
+  "grade": "untested",
+  "confidence": "high",
+  "reason": "No studies were found for Stoic practice and existential distress.",
+  "sources": []
+ },
+ {
+  "modality": "stoicism",
+  "condition": "gad",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "No studies test Stoic practice for generalized anxiety disorder. The single candidate review is about cancer patients' care needs and is off-topic.",
+  "sources": []
+ },
+ {
+  "modality": "stoicism",
+  "condition": "grief",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "No studies test Stoic practice for grief. The single candidate review describes fathers' grief and tests no intervention.",
+  "sources": []
+ },
+ {
+  "modality": "stoicism",
+  "condition": "stress",
+  "grade": "untested",
+  "confidence": "high",
+  "reason": "No studies were found for Stoic practice and stress.",
+  "sources": []
+ },
+ {
+  "modality": "tf-cbt",
+  "condition": "complex-trauma",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "Trauma-focused CBT variants such as cognitive processing therapy and prolonged exposure produce large improvements in adults with childhood-abuse PTSD and complex presentations (CPT d=0.98 within-group), though a phase-based DBT approach did slightly better. A 2025 guideline review rated certainty for complex presentations as low overall.",
+  "sources": [
+   {
+    "pmid": "40234083",
+    "doi": "10.1136/bmjment-2024-301158",
+    "title": "Psychotherapies for adults with complex presentations of PTSD: a clinical guideline and five systematic reviews with meta-analyses.",
+    "journal": "BMJ Ment Health",
+    "year": "2025"
+   },
+   {
+    "pmid": "32697288",
+    "doi": "10.1001/jamapsychiatry.2020.2148",
+    "title": "Dialectical Behavior Therapy for Posttraumatic Stress Disorder (DBT-PTSD) Compared With Cognitive Processing Therapy (CPT) in Complex Presentations of PTSD in Women Survivors of Childhood Abuse: A Randomized Clinical Trial.",
+    "journal": "JAMA Psychiatry",
+    "year": "2020"
+   }
+  ]
+ },
+ {
+  "modality": "tf-cbt",
+  "condition": "ptsd",
+  "grade": "supported",
+  "confidence": "high",
+  "reason": "Many meta-analyses agree. A network meta-analysis of 90 trials found trauma-focused CBT among the most effective PTSD treatments versus waitlist (SMD -1.46) with lasting gains, and a meta-analysis of 28 RCTs in children found TF-CBT beats control conditions (g=0.52).",
+  "sources": [
+   {
+    "pmid": "32063234",
+    "doi": "10.1017/S0033291720000070",
+    "title": "Psychological treatments for post-traumatic stress disorder in adults: a network meta-analysis.",
+    "journal": "Psychol Med",
+    "year": "2020"
+   },
+   {
+    "pmid": "36155943",
+    "doi": "10.1016/j.chiabu.2022.105899",
+    "title": "A systematic review and meta-analysis of trauma-focused cognitive behavioral therapy for children and adolescents.",
+    "journal": "Child Abuse Negl",
+    "year": "2022"
+   },
+   {
+    "pmid": "34954460",
+    "doi": "10.1016/j.cpr.2021.102115",
+    "title": "Exposure therapy for PTSD: A meta-analysis.",
+    "journal": "Clin Psychol Rev",
+    "year": "2022"
+   }
+  ]
+ },
+ {
+  "modality": "theistic",
+  "condition": "addiction",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "A meta-analysis of 20 RCTs found spiritual/religious interventions had a small advantage over other treatments (d=0.18), but that comparison came only from 12-step programmes. The effect versus no treatment was not significant. Reviews of other faith-based programmes found too few and too varied studies.",
+  "sources": [
+   {
+    "pmid": "31349206",
+    "doi": "10.1016/j.drugalcdep.2019.04.045",
+    "title": "The efficacy of spiritual/religious interventions for substance use problems: A systematic review and meta-analysis of randomized controlled trials.",
+    "journal": "Drug Alcohol Depend",
+    "year": "2019"
+   },
+   {
+    "pmid": "37369880",
+    "doi": "10.1007/s10943-023-01830-7",
+    "title": "A Systematic Review of Interventions Based on Judeo-Christian Principles for Patients with Substance Dependence.",
+    "journal": "J Relig Health",
+    "year": "2023"
+   }
+  ]
+ },
+ {
+  "modality": "theistic",
+  "condition": "anxious-attachment",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "No outcome studies. The only review compares brain activity during Christian prayer and attachment and does not test whether faith practice reduces attachment anxiety.",
+  "sources": []
+ },
+ {
+  "modality": "theistic",
+  "condition": "depression",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "Meta-analyses of spiritual and religious interventions report moderate drops in depression (d about -0.65), mostly in medical patients such as cancer patients. The studies are heterogeneous and mostly low quality, and trials of religiously integrated therapy for clinical depression are small.",
+  "sources": [
+   {
+    "pmid": "23364038",
+    "doi": "10.4040/jkan.2012.42.6.833",
+    "title": "[Meta-analysis of spiritual intervention studies on biological, psychological, and spiritual outcomes].",
+    "journal": "J Korean Acad Nurs",
+    "year": "2012"
+   },
+   {
+    "pmid": "42151454",
+    "doi": "10.1007/s11912-026-01790-7",
+    "title": "Mind-Body Therapies for Depression and Anxiety Symptoms in People with Cancer: A Systematic Review with Network Meta-Analysis.",
+    "journal": "Curr Oncol Rep",
+    "year": "2026"
+   },
+   {
+    "pmid": "34981449",
+    "doi": "10.1007/s10943-021-01484-3",
+    "title": "The Effect of an Islamic-Based Intervention on Depression and Anxiety in Malaysia.",
+    "journal": "J Relig Health",
+    "year": "2022"
+   }
+  ]
+ },
+ {
+  "modality": "theistic",
+  "condition": "existential",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "In cancer and palliative care, spiritual interventions modestly improve meaning in life (g=0.26) and hope (g=0.61), but not hopelessness. Evidence quality was rated low and most interventions are broadly spiritual rather than specifically theistic.",
+  "sources": [
+   {
+    "pmid": "38943773",
+    "doi": "10.1016/j.ejon.2024.102646",
+    "title": "Impact of spiritual interventions in individuals with cancer: A systematic review and meta-analysis.",
+    "journal": "Eur J Oncol Nurs",
+    "year": "2024"
+   },
+   {
+    "pmid": "33784903",
+    "doi": "10.1177/0269216321994728",
+    "title": "The effectiveness of hope-fostering interventions in palliative care: A systematic review and meta-analysis.",
+    "journal": "Palliat Med",
+    "year": "2021"
+   }
+  ]
+ },
+ {
+  "modality": "theistic",
+  "condition": "grief",
+  "grade": "untested",
+  "confidence": "medium",
+  "reason": "No candidate study tests a faith-based intervention for grief. The hits are a bibliometric analysis and feasibility or protocol papers for palliative care programmes.",
+  "sources": []
+ },
+ {
+  "modality": "theistic",
+  "condition": "loneliness",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "One small non-randomized study of 88 older adults reported less loneliness after 12 religious sessions. No review or rigorous trial exists.",
+  "sources": [
+   {
+    "pmid": "30291532",
+    "doi": "10.1007/s10943-018-0708-x",
+    "title": "Investigating the Effect of Religious Intervention on Mental Vitality and Sense of Loneliness Among the Elderly Referring to Community Healthcare Centers.",
+    "journal": "J Relig Health",
+    "year": "2020"
+   }
+  ]
+ },
+ {
+  "modality": "twelve-step",
+  "condition": "addiction",
+  "grade": "supported",
+  "confidence": "high",
+  "reason": "A 2020 Cochrane review (27 studies, 10,565 people) found manualized AA/Twelve-Step Facilitation improves continuous abstinence at 12 months compared with treatments like CBT (RR 1.21, high certainty), with the effect holding to 36 months.",
+  "sources": [
+   {
+    "pmid": "32159228",
+    "doi": "10.1002/14651858.CD012880.pub2",
+    "title": "Alcoholics Anonymous and other 12-step programs for alcohol use disorder.",
+    "journal": "Cochrane Database Syst Rev",
+    "year": "2020"
+   }
+  ]
+ },
+ {
+  "modality": "yoga",
+  "condition": "complex-trauma",
+  "grade": "preliminary",
+  "confidence": "medium",
+  "reason": "Only small trials. In a pilot (n=32) of women with childhood-abuse PTSD, yoga before EMDR did not reduce PTSD more than waiting but improved anxiety and emotion regulation. An earlier trial (n=64) in women with chronic, treatment-resistant PTSD found more lost the diagnosis after yoga (52% vs 21%).",
+  "sources": [
+   {
+    "pmid": "40833192",
+    "doi": "10.1080/20008066.2025.2530917",
+    "title": "Yoga as a pre-treatment of EMDR to treat childhood abuse-related PTSD: feasibility and pilot study.",
+    "journal": "Eur J Psychotraumatol",
+    "year": "2025"
+   },
+   {
+    "pmid": "25004196",
+    "doi": "10.4088/JCP.13m08561",
+    "title": "Yoga as an adjunctive treatment for posttraumatic stress disorder: a randomized controlled trial.",
+    "journal": "J Clin Psychiatry",
+    "year": "2014"
+   }
+  ]
+ },
+ {
+  "modality": "yoga",
+  "condition": "depression",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "A large exercise network meta-analysis found yoga moderately reduced depression versus active controls (g=-0.55) but rated confidence low. A review limited to diagnosed depressive disorders found benefit over passive controls (SMD -0.43) but not over active controls.",
+  "sources": [
+   {
+    "pmid": "38355154",
+    "doi": "10.1136/bmj-2023-075847",
+    "title": "Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials.",
+    "journal": "BMJ",
+    "year": "2024"
+   },
+   {
+    "pmid": "40226719",
+    "doi": "10.1155/da/6071055",
+    "title": "Yoga for Depressive Disorder: A Systematic Review and Meta-Analysis.",
+    "journal": "Depress Anxiety",
+    "year": "2024"
+   }
+  ]
+ },
+ {
+  "modality": "yoga",
+  "condition": "gad",
+  "grade": "mixed",
+  "confidence": "low",
+  "reason": "Yoga reduces anxiety in people with elevated symptoms, but a meta-analysis found no effect in formally diagnosed anxiety disorders. A later review rated the evidence very low certainty. A large GAD trial found Kundalini yoga helped, but it was less effective than CBT. (The CBT comparison comes from recall of the parent trial, Simon et al. 2021 JAMA Psychiatry, not from these abstracts.)",
+  "sources": [
+   {
+    "pmid": "29697885",
+    "doi": "10.1002/da.22762",
+    "title": "Yoga for anxiety: A systematic review and meta-analysis of randomized controlled trials.",
+    "journal": "Depress Anxiety",
+    "year": "2018"
+   },
+   {
+    "pmid": "37369553",
+    "doi": "10.1136/bjsports-2022-106497",
+    "title": "Yoga-based interventions may reduce anxiety symptoms in anxiety disorders and depression symptoms in depressive disorders: a systematic review with meta-analysis and meta-regression.",
+    "journal": "Br J Sports Med",
+    "year": "2023"
+   },
+   {
+    "pmid": "37577773",
+    "doi": "10.1111/jsr.13992",
+    "title": "Effect of cognitive behavioural therapy and yoga for generalised anxiety disorder on sleep quality in a randomised controlled trial: the role of worry, mindfulness, and perceived stress as mediators.",
+    "journal": "J Sleep Res",
+    "year": "2024"
+   }
+  ]
+ },
+ {
+  "modality": "yoga",
+  "condition": "ptsd",
+  "grade": "mixed",
+  "confidence": "medium",
+  "reason": "A 2024 meta-analysis of 20 RCTs found yoga reduced self-reported PTSD symptoms (SMD -0.51) but not clinician-rated symptoms, and most trials had high risk of bias.",
+  "sources": [
+   {
+    "pmid": "39191128",
+    "doi": "10.1016/j.psychres.2024.116098",
+    "title": "Efficacy of yoga for posttraumatic stress disorder: A systematic review and meta-analysis of randomized controlled trials.",
+    "journal": "Psychiatry Res",
+    "year": "2024"
+   },
+   {
+    "pmid": "25004196",
+    "doi": "10.4088/JCP.13m08561",
+    "title": "Yoga as an adjunctive treatment for posttraumatic stress disorder: a randomized controlled trial.",
+    "journal": "J Clin Psychiatry",
+    "year": "2014"
+   }
+  ]
+ },
+ {
+  "modality": "yoga",
+  "condition": "stress",
+  "grade": "supported",
+  "confidence": "medium",
+  "reason": "In stressed healthcare workers, a network meta-analysis of 15 trials found yoga the most effective physical relaxation method for occupational stress (SMD -0.71). In pregnancy, yoga reduced perceived stress (SMD -1.03), though that evidence was rated low quality.",
+  "sources": [
+   {
+    "pmid": "34235817",
+    "doi": "10.1002/1348-9585.12243",
+    "title": "Physical relaxation for occupational stress in healthcare workers: A systematic review and network meta-analysis of randomized controlled trials.",
+    "journal": "J Occup Health",
+    "year": "2021"
+   },
+   {
+    "pmid": "35337282",
+    "doi": "10.1186/s12884-022-04474-9",
+    "title": "The characteristics and effectiveness of pregnancy yoga interventions: a systematic review and meta-analysis.",
+    "journal": "BMC Pregnancy Childbirth",
+    "year": "2022"
+   }
+  ]
+ }
+]

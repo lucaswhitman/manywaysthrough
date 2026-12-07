@@ -1,6 +1,6 @@
 // Turns intake answers into ranked paths. Pure: used by path.html and test_recommend.mjs.
 // answers: { c: [conditionIds], crisis: bool, sev: 0-3, flags: ['psychosis'|'recent'|'substance'],
-//            how: ['self'|'pro'|'group'], style: ['talk'|'body'|'stillness'|'action'], sp: 'yes'|'no'|'any', cost: 0-2 }
+//            how: ['self'|'pro'|'group'], sp: 'yes'|'no'|'any', cost: 0-2 }
 
 const WEIGHT = { supported: 4, mixed: 2.5, preliminary: 1.5, untested: 0.5 };
 
@@ -25,14 +25,12 @@ export function recommend(data, a, limit = 6) {
     if (block) { avoided.push({ m, reason: block.text }); continue; }
 
     const how = m.fit.how.filter(h => a.how.includes(h));
-    const style = m.fit.style.filter(s => a.style.includes(s));
     let score = ev.reduce((s, e) => s + WEIGHT[e.evidence], 0);
     if (how.length) score += 1.5;
-    if (style.length) score += 1;
     if (m.fit.spiritual) score += a.sp === 'yes' ? 1 : a.sp === 'no' ? -4 : 0;
     if (m.fit.cost > a.cost) score -= 2;
     if (a.sev >= 2 && m.fit.how.includes('pro')) score += 1;
-    recs.push({ m, ev, how, style, cautions: hits.filter(c => c.level === 'care'), score });
+    recs.push({ m, ev, how, cautions: hits.filter(c => c.level === 'care'), score });
   }
   recs.sort((x, y) => y.score - x.score);
   return { recs: recs.slice(0, limit), avoided, flags };

@@ -111,12 +111,18 @@ const TRADITION = {
   community: '#6fd3c1', 'body-based': '#8fd07a', experimental: '#c3cdd8', emerging: '#e6e36a', indigenous: '#d9a06b',
 };
 const HOW = { self: 'on your own', pro: 'with a therapist or guide', group: 'in a group' };
-const STYLE = { talk: 'talking or writing', body: 'through the body', stillness: 'quiet practice', action: 'doing things differently' };
 const LIT = { supported: 4, mixed: 3, preliminary: 2, untested: 1, contradicted: 4 };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const meter = g => `<span class="meter ${g}">${[1, 2, 3, 4].map(i => `<i class="${i <= LIT[g] ? 'lit' : ''}"></i>`).join('')}<span>${g}</span></span>`;
 const list = xs => xs.length < 2 ? xs.join('') : xs.slice(0, -1).join(', ') + ' and ' + xs.at(-1);
 const app = document.getElementById('app'), bar = document.getElementById('bar');
+// Last path lives only in this browser. Storage can be blocked (private mode), so every access is guarded.
+const SAVED = 'beinghuman:lastPath';
+const store = {
+  get: () => { try { return localStorage.getItem(SAVED); } catch { return null; } },
+  set: v => { try { localStorage.setItem(SAVED, v); } catch {} },
+  clear: () => { try { localStorage.removeItem(SAVED); } catch {} },
+};
 
 const CRISIS = `<div class="crisis" role="alert">
   <h2>You don't have to hold this alone.</h2>
@@ -144,9 +150,6 @@ const STEPS = [
               ['substance', 'My drinking or drug use feels out of my control']] },
   { key: 'how', type: 'many', optional: true, q: 'How would you like to work on this?', sub: 'Choose any that appeal.',
     options: [['self', 'On my own'], ['pro', 'With a therapist or guide'], ['group', 'With others, in a group']] },
-  { key: 'style', type: 'many', optional: true, q: 'What kind of approach suits you?', sub: 'Choose any that appeal.',
-    options: [['talk', 'Talking or writing it through'], ['body', 'Working through the body'],
-              ['stillness', 'Quiet practice, like meditation or prayer'], ['action', 'Doing things differently, building new habits']] },
   { key: 'sp', type: 'one', q: 'Are spiritual or religious approaches welcome?',
     options: [['yes', 'Yes, they speak to me'], ['any', "I'm open either way"], ['no', "I'd rather keep it secular"]] },
   { key: 'cost', type: 'one', q: 'What can you put toward this?',
@@ -154,7 +157,7 @@ const STEPS = [
 ];
 
 // ---------- intake
-const ans = { c: [], flags: [], how: [], style: [] };
+const ans = { c: [], flags: [], how: [] };
 let step = -1;
 
 function renderIntro() {
@@ -162,8 +165,11 @@ function renderIntro() {
   bar.style.width = '0';
   app.innerHTML = `<div class="step">
     <h1>Find a path through what you're carrying.</h1>
-    <p class="sub">Eight short questions about what hurts and how you like to work. You'll get a few things to try today and the approaches with the best evidence for you. Your answers stay in your browser.</p>
-    <div class="actions"><button class="btn" id="go">Begin</button><a class="quiet" href="index.html">Or explore the map</a></div>
+    <p class="sub">Seven short questions about what hurts and how you like to work. You'll get a few things to try today and the approaches with the best evidence for you. Your answers stay in your browser.</p>
+    <div class="actions">
+      ${store.get() ? `<a class="btn" href="path.html?${esc(store.get())}">Return to your path</a><button class="quiet" id="go">Start fresh</button>`
+                    : `<button class="btn" id="go">Begin</button><a class="quiet" href="index.html">Or explore the map</a>`}
+    </div>
     <p class="fine">This is a guide, not a diagnosis or a substitute for care. The evidence grades are an early draft.</p></div>`;
   document.getElementById('go').onclick = () => { step = 0; renderStep(); };
 }
@@ -203,7 +209,7 @@ function renderStep() {
   document.getElementById('back').onclick = () => { step -= 1; step < 0 ? renderIntro() : renderStep(); };
   document.getElementById('next').onclick = () => {
     if (step < STEPS.length - 1) { step += 1; renderStep(); window.scrollTo(0, 0); return; }
-    const q = new URLSearchParams({ c: ans.c, crisis: ans.crisis, sev: ans.sev, flags: ans.flags, how: ans.how, style: ans.style, sp: ans.sp, cost: ans.cost });
+    const q = new URLSearchParams({ c: ans.c, crisis: ans.crisis, sev: ans.sev, flags: ans.flags, how: ans.how, sp: ans.sp, cost: ans.cost });
     location.search = q.toString();
   };
 }
@@ -212,7 +218,7 @@ function renderStep() {
 function parse(q) {
   const arr = k => (q.get(k) || '').split(',').filter(Boolean);
   return { c: arr('c').filter(id => byId[id]), crisis: q.get('crisis') !== '0', sev: +q.get('sev') || 0,
-           flags: arr('flags'), how: arr('how'), style: arr('style'), sp: q.get('sp') || 'any', cost: +(q.get('cost') ?? 2) };
+           flags: arr('flags'), how: arr('how'), sp: q.get('sp') || 'any', cost: +(q.get('cost') ?? 2) };
 }
 
 function diagram(conds, mechs, recs) {
@@ -258,8 +264,8 @@ function renderResults(a) {
     <div class="why">${mech.try.minutes} minutes. Works on ${esc(mech.name.toLowerCase())}${shared > 1 ? `, which shows up in ${shared} of the things you named` : ''}.</div>
     <ol>${mech.try.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol></div>`).join('');
 
-  const recHtml = recs.map(({ m, ev, how, style, cautions }) => {
-    const fits = [...how.map(h => HOW[h]), ...style.map(s => STYLE[s])];
+  const recHtml = recs.map(({ m, ev, how, cautions }) => {
+    const fits = how.map(h => HOW[h]);
     return `<article class="rec">
       <div>
         <h3><span class="trad" style="background:${TRADITION[m.tradition]}"></span> ${esc(m.name)}</h3>
@@ -272,7 +278,7 @@ function renderResults(a) {
         </div>
       </div>
       <div>${ev.sort((x, y) => LIT[y.evidence] - LIT[x.evidence]).map(e => `<div class="ev"><span>For ${esc(byId[e.condition].name.toLowerCase())}</span>${meter(e.evidence)}</div>
-        ${e.note ? `<div class="note" style="margin:4px 0 8px">${esc(e.note)}</div>` : ''}`).join('')}</div>
+        ${e.note ? `<div class="note" style="margin:4px 0 8px">${esc(e.note)}${e.confidence === 'low' ? ' <b>Low confidence, awaiting human review.</b>' : ''}</div>` : ''}`).join('')}</div>
     </article>`;
   }).join('');
 
@@ -296,13 +302,14 @@ function renderResults(a) {
       <p class="sub">Left off your list because of something you told us, or because the evidence points against them.</p>
       ${avoided.map(x => `<div class="avoid"><b>${esc(x.m.name)}</b><div class="note">${esc(x.reason)}</div></div>`).join('')}</section>` : ''}
 
-    <div class="actions" style="margin-top:56px"><a class="btn" href="path.html">Start over</a><a class="quiet" href="index.html">Explore the full map</a></div>
-    <p class="fine">${esc(data.meta.status)} This is a guide, not a diagnosis or a substitute for care.</p>
+    <div class="actions" style="margin-top:56px"><a class="btn" href="path.html">Start over</a><a class="quiet" href="index.html">Explore the full map</a><button class="quiet" id="forget">Forget this path on this device</button></div>
+    <p class="fine">Your path is saved only in this browser, so you can come back to it. ${esc(data.meta.status)} This is a guide, not a diagnosis or a substitute for care.</p>
   </div>`;
+  document.getElementById('forget').onclick = () => { store.clear(); location.href = 'path.html'; };
 }
 
 const q = new URLSearchParams(location.search);
-q.get('c') ? renderResults(parse(q)) : renderIntro();
+if (q.get('c')) { store.set(q.toString()); renderResults(parse(q)); } else renderIntro();
 </script>
 </body>
 </html>

@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { recommend, levers } from './recommend.js';
 
 const data = JSON.parse(readFileSync(new URL('./data/map.json', import.meta.url)));
-const base = { c: [], crisis: false, sev: 1, flags: [], how: [], style: [], sp: 'any', cost: 2 };
+const base = { c: [], crisis: false, sev: 1, flags: [], how: [], sp: 'any', cost: 2 };
 const ids = r => r.recs.map(x => x.m.id);
 
 // Contradicted practices never get recommended.

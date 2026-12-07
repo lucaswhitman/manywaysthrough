@@ -218,7 +218,7 @@ function renderIntro() {
                     : `<button class="btn" id="go">Begin</button><a class="quiet" href="index.html">Or explore the map</a>`}
     </div>
     <p class="fine">This is a guide, not a diagnosis or a substitute for care. Evidence grades were assigned by an AI model from published research and haven’t been reviewed by a clinician. <a href="about.html">About and limits</a></p></div>`;
-  document.getElementById('go').onclick = () => { step = 0; renderStep(); };
+  document.getElementById('go').onclick = () => { Object.assign(ans, { c: [], flags: [], how: [], crisis: undefined, sev: undefined, sp: undefined, cost: undefined }); step = 0; renderStep(); };
 }
 
 function answered(s) {
@@ -230,35 +230,45 @@ function renderStep() {
   const s = STEPS[step];
   app.className = 'intake';
   bar.style.width = `${(step / STEPS.length) * 100}%`;
-  const val = ans[s.key];
-  const on = id => s.type === 'many' ? val.includes(id) : val === id;
-  const full = s.type === 'many' && s.max && val.length >= s.max;
+  // Built once per question; clicks below only update state in place, so nothing re-animates or flashes.
   app.innerHTML = `<div class="step">
     <h1>${esc(s.q)}</h1>${s.sub ? `<p class="sub">${esc(s.sub)}</p>` : ''}
     <div class="opts" role="${s.type === 'one' ? 'radiogroup' : 'group'}" aria-label="${esc(s.q)}">
-      ${s.options.map(([id, label]) => `<button class="opt" data-id="${id}" role="${s.type === 'one' ? 'radio' : 'checkbox'}"
-        aria-checked="${on(id)}" ${full && !on(id) ? 'aria-disabled="true"' : ''}><span class="light"></span>${esc(label)}</button>`).join('')}
+      ${s.options.map(([id, label]) => `<button class="opt" data-id="${id}" role="${s.type === 'one' ? 'radio' : 'checkbox'}"><span class="light"></span>${esc(label)}</button>`).join('')}
     </div>
-    ${s.key === 'crisis' && (val === '1' || val === '2') ? CRISIS : ''}
+    <div id="crisis-slot"></div>
     <div class="actions">
-      <button class="btn" id="next" ${answered(s) ? '' : 'disabled'}>${step === STEPS.length - 1 ? 'Show my path' : 'Continue'}</button>
+      <button class="btn" id="next">${step === STEPS.length - 1 ? 'Show my path' : 'Continue'}</button>
       <button class="quiet" id="back">Back</button>
     </div></div>`;
+  const opts = [...app.querySelectorAll('.opt')], next = document.getElementById('next'), slot = document.getElementById('crisis-slot');
 
-  app.querySelectorAll('.opt').forEach(b => b.onclick = () => {
-    const id = b.dataset.id;
+  function sync() {
+    const val = ans[s.key];
+    const on = id => s.type === 'many' ? val.includes(id) : val === id;
+    const full = s.type === 'many' && s.max && val.length >= s.max;
+    for (const b of opts) {
+      b.setAttribute('aria-checked', on(b.dataset.id));
+      full && !on(b.dataset.id) ? b.setAttribute('aria-disabled', 'true') : b.removeAttribute('aria-disabled');
+    }
+    next.disabled = !answered(s);
+    const showCrisis = s.key === 'crisis' && (val === '1' || val === '2');
+    if (showCrisis !== !!slot.firstChild) slot.innerHTML = showCrisis ? CRISIS : '';
+  }
+
+  for (const b of opts) b.onclick = () => {
+    const id = b.dataset.id, val = ans[s.key];
     if (s.type === 'one') ans[s.key] = id;
     else if (val.includes(id)) ans[s.key] = val.filter(x => x !== id);
-    else if (!full) ans[s.key] = [...val, id];
-    renderStep();
-    app.querySelector(`[data-id="${id}"]`).focus();
-  });
-  document.getElementById('back').onclick = () => { step -= 1; step < 0 ? renderIntro() : renderStep(); };
-  document.getElementById('next').onclick = () => {
-    if (step < STEPS.length - 1) { step += 1; renderStep(); window.scrollTo(0, 0); return; }
-    const q = new URLSearchParams({ c: ans.c, crisis: ans.crisis, sev: ans.sev, flags: ans.flags, how: ans.how, sp: ans.sp, cost: ans.cost });
-    location.search = q.toString();
+    else if (!(s.max && val.length >= s.max)) ans[s.key] = [...val, id];
+    sync();
   };
+  document.getElementById('back').onclick = () => { step -= 1; step < 0 ? renderIntro() : renderStep(); };
+  next.onclick = () => {
+    if (step < STEPS.length - 1) { step += 1; renderStep(); window.scrollTo(0, 0); return; }
+    show(new URLSearchParams({ c: ans.c, crisis: ans.crisis, sev: ans.sev, flags: ans.flags, how: ans.how, sp: ans.sp, cost: ans.cost }), true);
+  };
+  sync();
 }
 
 // ---------- results
@@ -368,7 +378,7 @@ function renderResults(a) {
     <div class="actions" style="margin-top:56px"><a class="btn" href="path.html">Start over</a><a class="quiet" href="index.html">Explore the full map</a><button class="quiet" id="forget">Forget my path and practice log on this device</button></div>
     <p class="fine">Your path and practice log are saved only in this browser, so you can come back to them. ${esc(data.meta.status)} This is a guide, not a diagnosis or a substitute for care. <a href="about.html">About and limits</a></p>
   </div>`;
-  document.getElementById('forget').onclick = () => { store.clear(); logStore.clear(); location.href = 'path.html'; };
+  document.getElementById('forget').onclick = () => { store.clear(); logStore.clear(); show(new URLSearchParams(), true); };
 }
 
 // ---------- guided player
@@ -473,8 +483,23 @@ function openPlayer(p) {
 }
 app.addEventListener('click', e => { const b = e.target.closest('[data-practice]'); if (b) openPlayer(practiceById[b.dataset.practice]); });
 
-const q = new URLSearchParams(location.search);
-if (q.get('c')) { store.set(q.toString()); renderResults(parse(q)); } else renderIntro();
+// Results swap in without a page load; the address still updates so results can be bookmarked and Back works.
+let q = new URLSearchParams(location.search);
+function show(params, push) {
+  q = params;
+  if (push) history.pushState(null, '', '?' + q.toString());
+  if (q.get('c')) { store.set(q.toString()); renderResults(parse(q)); } else { step = -1; renderIntro(); }
+  window.scrollTo(0, 0);
+}
+addEventListener('popstate', () => show(new URLSearchParams(location.search), false));
+// Links within this page (site name, Start over, Return to your path) switch views in place too.
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href^="path.html"]');
+  if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+  e.preventDefault();
+  show(new URLSearchParams(a.getAttribute('href').split('?')[1] || ''), true);
+});
+show(q, false);
 if (practiceById[q.get('practice')]) openPlayer(practiceById[q.get('practice')]);
 </script>
 </body>

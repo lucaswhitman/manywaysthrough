@@ -4,9 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Find Your Path</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="theme.css">
 <style>
   body { min-height: 100vh; }
@@ -14,6 +13,9 @@
   nav .mark { font: 400 24px var(--serif); text-decoration: none; }
   nav .map { font: 500 14px var(--sans); color: var(--ink-soft); text-decoration: none; }
   nav .map:hover { color: var(--ink); }
+  nav .links { display: flex; gap: 22px; flex-wrap: wrap; justify-content: flex-end; }
+  nav .help { color: var(--sun); }
+  .fine a { color: var(--ink-soft); }
   .progress { position: fixed; top: 0; left: 0; right: 0; height: 2px; z-index: 2; }
   .progress span { display: block; height: 100%; background: var(--ink); box-shadow: 0 0 12px var(--ink); transition: width .5s ease; }
 
@@ -143,7 +145,7 @@
 <body>
 <canvas id="sky" aria-hidden="true"></canvas>
 <div class="progress"><span id="bar" style="width:0"></span></div>
-<nav><a class="mark" href="path.html">Many Ways Through</a><a class="map" href="index.html">Open the full map</a></nav>
+<nav><a class="mark" href="path.html">Many Ways Through</a><div class="links"><a class="map" href="index.html">The map</a><a class="map" href="about.html">About and limits</a><a class="map help" href="about.html#crisis">Need help now?</a></div></nav>
 <main id="app" aria-live="polite"></main>
 <dialog class="player" id="player" aria-label="Guided practice"></dialog>
 
@@ -215,7 +217,7 @@ function renderIntro() {
       ${store.get() ? `<a class="btn" href="path.html?${esc(store.get())}">Return to your path</a><button class="quiet" id="go">Start fresh</button>`
                     : `<button class="btn" id="go">Begin</button><a class="quiet" href="index.html">Or explore the map</a>`}
     </div>
-    <p class="fine">This is a guide, not a diagnosis or a substitute for care. The evidence grades are an early draft.</p></div>`;
+    <p class="fine">This is a guide, not a diagnosis or a substitute for care. Evidence grades were assigned by an AI model from published research and haven’t been reviewed by a clinician. <a href="about.html">About and limits</a></p></div>`;
   document.getElementById('go').onclick = () => { step = 0; renderStep(); };
 }
 
@@ -364,7 +366,7 @@ function renderResults(a) {
       ${avoided.map(x => `<div class="avoid"><b>${esc(x.m.name)}</b><div class="note">${esc(x.reason)}</div></div>`).join('')}</section>` : ''}
 
     <div class="actions" style="margin-top:56px"><a class="btn" href="path.html">Start over</a><a class="quiet" href="index.html">Explore the full map</a><button class="quiet" id="forget">Forget my path and practice log on this device</button></div>
-    <p class="fine">Your path and practice log are saved only in this browser, so you can come back to them. ${esc(data.meta.status)} This is a guide, not a diagnosis or a substitute for care.</p>
+    <p class="fine">Your path and practice log are saved only in this browser, so you can come back to them. ${esc(data.meta.status)} This is a guide, not a diagnosis or a substitute for care. <a href="about.html">About and limits</a></p>
   </div>`;
   document.getElementById('forget').onclick = () => { store.clear(); logStore.clear(); location.href = 'path.html'; };
 }

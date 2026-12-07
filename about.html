@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About and Limits</title>
+<meta name="description" content="What Many Ways Through is, what it isn't, how its evidence was graded, and how it handles your privacy.">
+<link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="theme.css">
+<style>
+  body { min-height: 100vh; }
+  nav { position: relative; z-index: 1; display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding: 24px 28px; flex-wrap: wrap; }
+  nav .mark { font: 400 24px var(--serif); text-decoration: none; }
+  nav .links { display: flex; gap: 22px; font: 500 14px var(--sans); }
+  nav .links a { color: var(--ink-soft); text-decoration: none; }
+  nav .links a:hover { color: var(--ink); }
+  main { position: relative; z-index: 1; max-width: 680px; margin: 0 auto; padding: 4vh 24px 96px; }
+  h1 { font: 400 clamp(36px, 5vw, 52px)/1.08 var(--serif); letter-spacing: -.015em; margin: 0 0 18px; }
+  .lede { font: 400 21px/1.5 var(--serif); margin: 0 0 8px; }
+  h2 { font: 400 30px/1.15 var(--serif); margin: 56px 0 10px; letter-spacing: -.01em; scroll-margin-top: 24px; }
+  p, li { font: 400 18px/1.62 var(--serif); }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  a { color: var(--ink); text-decoration-color: var(--ink-faint); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: var(--sun); }
+  .crisis { border: 1px solid var(--sun); border-radius: 14px; padding: 6px 24px 10px; margin-top: 18px; background: color-mix(in srgb, var(--sun) 8%, transparent); }
+  .crisis a { color: var(--sun); font-weight: 600; }
+  .updated { font: 400 13px var(--sans); color: var(--ink-faint); margin-top: 56px; }
+  @media (max-width: 720px) { nav { padding: 18px 16px; } main { padding: 2vh 16px 72px; } }
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<nav>
+  <a class="mark" href="path.html">Many Ways Through</a>
+  <div class="links"><a href="path.html">Find your path</a><a href="index.html">The map</a><a href="#crisis">Need help now?</a></div>
+</nav>
+<main>
+  <h1>About and limits</h1>
+  <p class="lede">Many Ways Through maps the ways people have tried to ease suffering, from clinical therapy to meditation, prayer, philosophy and ceremony. It shows where those traditions agree, and helps you find a path that fits you.</p>
+  <p>It is a guide for exploring. It is not a doctor, a therapist, or a diagnosis. Please read this page before relying on anything here.</p>
+
+  <h2 id="crisis">If you're in crisis</h2>
+  <div class="crisis">
+    <p>If you are thinking about ending your life or hurting yourself, or someone else is in danger, please reach out now. It's free, confidential, and open all hours.</p>
+    <ul>
+      <li>In the US: call or text <a href="tel:988">988</a>, the Suicide & Crisis Lifeline</li>
+      <li>Anywhere else: <a href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com</a> lists free helplines by country</li>
+      <li>If you're in immediate danger, call your local emergency number</li>
+    </ul>
+  </div>
+  <p>This site cannot respond to emergencies, and no one is monitoring what you enter.</p>
+
+  <h2>What this is not</h2>
+  <ul>
+    <li><b>Not medical advice.</b> Nothing here diagnoses, treats, or replaces care from a qualified professional. Using the site doesn't create any relationship with a clinician.</li>
+    <li><b>Not a diagnosis.</b> The path finder matches the words you choose to patterns in the research. It can't know your history, your health, or what's really going on.</li>
+    <li><b>Not a ranking of what will work for you.</b> Evidence describes averages across groups of people. You are not an average.</li>
+    <li><b>Designed for adults.</b> If you're under 18, please explore this with a trusted adult or a professional.</li>
+  </ul>
+  <p>Please talk to a doctor before starting, stopping, or changing any treatment or medication, and before trying anything listed with a medical caution.</p>
+
+  <h2>How the evidence was graded</h2>
+  <p>Every grade answers one of two questions. For a practice and a kind of suffering: <em>does it help?</em> For a practice and a way change happens: <em>does it actually work through that process?</em></p>
+  <ul>
+    <li>For each pair, we searched PubMed for systematic reviews, meta-analyses and randomized trials, and read the abstracts.</li>
+    <li>An AI model (Claude) assigned each grade against a written rubric, citing the studies it relied on. Every citation was checked against the search results, so none is invented.</li>
+    <li><b>No clinician or researcher has reviewed these grades yet.</b> Grades marked "low confidence" rest on thin or partly off-topic evidence and especially need human checking.</li>
+    <li>Grading was based on abstracts, not full papers. Abstracts can overstate findings and omit weaknesses.</li>
+    <li>Four grades were set by hand rather than by the rubric, and are labeled where they appear: psilocybin for depression and MDMA for PTSD were held at "mixed" because of unblinding concerns and the lack of regulatory approval; mindfulness for OCD was held at "mixed" because the trials are small; and emotionally focused therapy for fear of abandonment was set to "preliminary" pending a check of studies the search missed.</li>
+  </ul>
+  <p>Two cautions when reading the grades:</p>
+  <ul>
+    <li><b>"Untested" is not the same as "doesn't work."</b> Many traditional and spiritual practices have simply never been studied the way clinical therapies have. The map shows that gap; it doesn't judge it.</li>
+    <li><b>Many therapies work about equally well.</b> A large body of research suggests that much of what helps is shared: a trusting relationship, hope, and a practice you believe in and keep doing. Fit matters as much as the label.</li>
+  </ul>
+  <p>The grades will change as research changes, and some will be wrong. The full sources for every grade are listed on the map.</p>
+
+  <h2>About the practices</h2>
+  <p>The self-guided practices are drawn from established traditions and written in plain language with the help of an AI model. They're small, gentle starting points, not therapy.</p>
+  <ul>
+    <li>Stop any practice that makes you feel overwhelmed, numb, or unsafe. Each one says when to stop and what to do instead.</li>
+    <li>Practices that work with painful memories are deliberately mild. Deeper work with trauma belongs with a trained therapist, not on your own.</li>
+    <li>Some practices carry physical cautions, such as cold water or intense breathing. Follow them, and check with a doctor if you have a heart or other medical condition, are pregnant, or have a history of seizures.</li>
+  </ul>
+
+  <h2>Your privacy</h2>
+  <ul>
+    <li><b>No accounts, no tracking, no analytics, no ads.</b> The site loads its fonts and code from its own server and makes no requests to third parties.</li>
+    <li><b>Your answers stay with you.</b> The path finder puts your answers in the page's web address, and saves your last path and practice log in this browser's storage. None of it is sent to us or stored anywhere else.</li>
+    <li><b>Your results link reveals your answers.</b> Anyone you share it with, or anyone who uses this browser, can see what you chose. On a shared device, use "Forget my path and practice log" at the bottom of your results, or a private window.</li>
+    <li>The site is hosted on Cloudflare, which, like any web host, briefly processes standard connection information such as IP addresses to deliver pages and stop abuse.</li>
+    <li>Links to other sites, such as helplines and practitioner directories, are governed by those sites' own privacy policies.</li>
+  </ul>
+
+  <h2>Terms, in plain words</h2>
+  <p>This site is offered free and as-is, for information and exploration. We make no promise that it's complete, current, or right for your situation, and we're not responsible for decisions you make using it. You're the one who knows your life. Use what helps, leave what doesn't, and bring in a professional for anything serious.</p>
+
+  <h2>Credits</h2>
+  <p>Research citations come from <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener">PubMed</a>, run by the US National Library of Medicine. Type is set in Newsreader and Instrument Sans, both under the SIL Open Font License. The map is drawn with D3.</p>
+
+  <p class="updated">Last updated December 7, 2026.</p>
+</main>
+<script src="sky.js"></script>
+</body>
+</html>

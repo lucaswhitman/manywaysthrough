@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find Your Path</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="theme.css">
+<style>
+  body { min-height: 100vh; }
+  nav { position: relative; z-index: 1; display: flex; justify-content: space-between; align-items: baseline; padding: 24px 28px; }
+  nav .mark { font: 400 24px var(--serif); text-decoration: none; }
+  nav .map { font: 500 14px var(--sans); color: var(--ink-soft); text-decoration: none; }
+  nav .map:hover { color: var(--ink); }
+  .progress { position: fixed; top: 0; left: 0; right: 0; height: 2px; z-index: 2; }
+  .progress span { display: block; height: 100%; background: var(--ink); box-shadow: 0 0 12px var(--ink); transition: width .5s ease; }
+
+  main { position: relative; z-index: 1; margin: 0 auto; padding: 4vh 24px 80px; }
+  main.intake { max-width: 700px; }
+  main.results { max-width: 1060px; }
+  @media (prefers-reduced-motion: no-preference) { .step { animation: rise .45s ease both; } }
+  @keyframes rise { from { opacity: 0; transform: translateY(8px); } }
+
+  h1 { font: 400 clamp(34px, 5vw, 52px)/1.08 var(--serif); letter-spacing: -.015em; margin: 0 0 16px; }
+  .sub { font: 400 16px/1.55 var(--sans); color: var(--ink-soft); margin: 0 0 28px; max-width: 60ch; }
+
+  .opts { display: grid; gap: 10px; }
+  .opt {
+    all: unset; box-sizing: border-box; cursor: pointer; display: flex; gap: 16px; align-items: center;
+    padding: 16px 20px; border: 1px solid var(--rule); border-radius: 14px; font: 400 19px/1.35 var(--serif);
+    transition: border-color .2s, background .2s;
+  }
+  .opt:hover { border-color: var(--ink-soft); }
+  .opt:focus-visible { outline: 2px solid var(--sun); outline-offset: 2px; }
+  .opt .light { flex: none; width: 12px; height: 12px; border-radius: 50%; border: 1.5px solid var(--ink-soft); transition: all .2s; }
+  .opt[aria-checked="true"] { border-color: var(--ink); background: color-mix(in srgb, var(--ink) 7%, transparent); }
+  .opt[aria-checked="true"] .light { background: var(--sun); border-color: var(--sun); box-shadow: 0 0 10px var(--sun); }
+  .opt[aria-disabled="true"] { opacity: .4; cursor: default; }
+
+  .actions { display: flex; gap: 20px; align-items: center; margin-top: 32px; flex-wrap: wrap; }
+  .btn {
+    all: unset; cursor: pointer; font: 500 15px var(--sans); padding: 12px 26px; border-radius: 999px;
+    background: var(--sun); color: var(--ground-deep);
+  }
+  .btn[disabled] { opacity: .35; cursor: default; }
+  .btn:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+  .quiet { all: unset; cursor: pointer; font: 500 14px var(--sans); color: var(--ink-soft); }
+  .quiet:hover, .quiet:focus-visible { color: var(--ink); }
+  .fine { font: 400 13px/1.5 var(--sans); color: var(--ink-faint); margin-top: 28px; }
+
+  .crisis {
+    border: 1px solid var(--sun); border-radius: 14px; padding: 20px 24px; margin: 22px 0 8px;
+    background: color-mix(in srgb, var(--sun) 8%, transparent);
+  }
+  .crisis h2 { font: 400 24px/1.2 var(--serif); margin: 0 0 8px; }
+  .crisis ul { margin: 8px 0 0; padding-left: 18px; font: 400 15px/1.6 var(--sans); }
+  .crisis a { color: var(--sun); font-weight: 600; }
+
+  /* results */
+  .chosen { margin: 0 0 8px; padding: 0; list-style: none; }
+  .chosen li { font: italic 400 21px/1.4 var(--serif); color: var(--ink-soft); }
+  .lede { font: 400 20px/1.5 var(--serif); max-width: 62ch; margin: 18px 0 0; }
+  .diagram { margin: 28px -8px 8px; }
+  .diagram svg { width: 100%; height: auto; display: block; }
+  .diagram text { font: 500 13px var(--sans); fill: var(--ink); paint-order: stroke; stroke: var(--ground-deep); stroke-width: 4px; stroke-linejoin: round; }
+  .diagram .c text { font: 400 16px var(--serif); text-anchor: end; }
+  .diagram .glow { fill: var(--ink); opacity: .2; filter: url(#blur); }
+  .diagram .col { font: italic 400 17px var(--serif); fill: var(--ink-soft); stroke: none; text-anchor: middle; }
+
+  section { margin-top: 64px; }
+  h2.sec { font: 400 34px/1.1 var(--serif); margin: 0 0 6px; letter-spacing: -.01em; }
+  .banner { border-left: 2px solid var(--sun); padding: 4px 0 4px 18px; margin-top: 28px; font: 400 17px/1.55 var(--serif); max-width: 64ch; }
+  .banner a { color: var(--sun); }
+
+  .tries { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; margin-top: 24px; }
+  .try { border-top: 2px solid var(--ink); padding-top: 16px; }
+  .try h3 { font: 400 26px/1.2 var(--serif); margin: 0; }
+  .try .why { font: 400 13.5px var(--sans); color: var(--ink-soft); margin: 4px 0 12px; }
+  .try ol { margin: 0; padding-left: 22px; font: 400 17px/1.55 var(--serif); }
+  .try li { margin: 6px 0; }
+  .try li::marker { font: 600 13px var(--sans); color: var(--ink-soft); }
+
+  .rec { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 8px 48px; padding: 26px 0; border-top: 1px solid var(--rule); }
+  .rec:first-of-type { border-top: 0; }
+  .rec h3 { font: 400 27px/1.2 var(--serif); margin: 0 0 6px; }
+  .rec p { margin: 0 0 10px; }
+  .ev { display: flex; justify-content: space-between; gap: 16px; padding: 6px 0; border-bottom: 1px solid var(--rule); font: 400 14px var(--sans); }
+  .ev:last-of-type { border-bottom: 0; }
+  .fits { font: 400 14px var(--sans); color: var(--ink-soft); margin-top: 10px; }
+  .caution { font: 400 14px/1.5 var(--sans); color: var(--ink); border-left: 2px solid var(--sun); padding-left: 12px; margin-top: 12px; }
+  .rec-links { display: flex; gap: 22px; flex-wrap: wrap; margin-top: 14px; font: 500 14px var(--sans); }
+  .rec-links a { text-decoration: none; border-bottom: 1px solid var(--rule); }
+  .rec-links a:hover { border-color: var(--sun); }
+  .avoid { padding: 14px 0; border-top: 1px solid var(--rule); }
+  .avoid b { font: 500 16px var(--sans); }
+  @media (max-width: 720px) { .rec { grid-template-columns: 1fr; } nav { padding: 18px 16px; } main { padding: 2vh 16px 64px; } }
+</style>
+</head>
+<body>
+<div class="progress"><span id="bar" style="width:0"></span></div>
+<nav><a class="mark" href="path.html">Being Human</a><a class="map" href="index.html">Open the full map</a></nav>
+<main id="app" aria-live="polite"></main>
+
+<script type="module">
+import { recommend, levers } from './recommend.js';
+
+const TRADITION = {
+  clinical: '#7fb2ff', contemplative: '#f2b46b', philosophical: '#b79cff', religious: '#f08db5',
+  community: '#6fd3c1', 'body-based': '#8fd07a', experimental: '#c3cdd8', emerging: '#e6e36a', indigenous: '#d9a06b',
+};
+const HOW = { self: 'on your own', pro: 'with a therapist or guide', group: 'in a group' };
+const STYLE = { talk: 'talking or writing', body: 'through the body', stillness: 'quiet practice', action: 'doing things differently' };
+const LIT = { supported: 4, mixed: 3, preliminary: 2, untested: 1, contradicted: 4 };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const meter = g => `<span class="meter ${g}">${[1, 2, 3, 4].map(i => `<i class="${i <= LIT[g] ? 'lit' : ''}"></i>`).join('')}<span>${g}</span></span>`;
+const list = xs => xs.length < 2 ? xs.join('') : xs.slice(0, -1).join(', ') + ' and ' + xs.at(-1);
+const app = document.getElementById('app'), bar = document.getElementById('bar');
+
+const CRISIS = `<div class="crisis" role="alert">
+  <h2>You don't have to hold this alone.</h2>
+  <p>If you might act on these thoughts, please reach out now. It's free, confidential, and open all hours.</p>
+  <ul>
+    <li>In the US: call or text <a href="tel:988">988</a>, the Suicide & Crisis Lifeline</li>
+    <li>Anywhere else: <a href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com</a> lists lines by country</li>
+    <li>If you're in immediate danger, call your local emergency number</li>
+  </ul></div>`;
+
+const data = await fetch('data/map.json', { cache: 'no-store' }).then(r => r.json());
+const byId = Object.fromEntries([...data.conditions, ...data.mechanisms, ...data.modalities].map(x => [x.id, x]));
+
+const STEPS = [
+  { key: 'crisis', type: 'one', q: 'First, how are you doing right now?',
+    sub: "In the past two weeks, have you had thoughts that you'd be better off dead, or of hurting yourself?",
+    options: [['0', 'No'], ['1', 'Yes'], ['2', "I'd rather not say"]] },
+  { key: 'c', type: 'many', max: 3, q: "What's weighing on you?", sub: 'Choose up to three. Go with what feels closest, not what sounds right.',
+    options: data.conditions.map(c => [c.id, c.plain]) },
+  { key: 'sev', type: 'one', q: 'How much is it getting in the way?', sub: 'Of work, relationships, or looking after yourself.',
+    options: [['0', 'A little'], ['1', 'Noticeably'], ['2', 'A lot'], ['3', 'I can barely get through the day']] },
+  { key: 'flags', type: 'many', optional: true, q: "A few things that change what's safe to suggest.", sub: 'Choose any that apply, or none.',
+    options: [['psychosis', 'I or a close family member have had psychosis, mania or bipolar disorder'],
+              ['recent', 'Something traumatic happened to me in the last month'],
+              ['substance', 'My drinking or drug use feels out of my control']] },
+  { key: 'how', type: 'many', optional: true, q: 'How would you like to work on this?', sub: 'Choose any that appeal.',
+    options: [['self', 'On my own'], ['pro', 'With a therapist or guide'], ['group', 'With others, in a group']] },
+  { key: 'style', type: 'many', optional: true, q: 'What kind of approach suits you?', sub: 'Choose any that appeal.',
+    options: [['talk', 'Talking or writing it through'], ['body', 'Working through the body'],
+              ['stillness', 'Quiet practice, like meditation or prayer'], ['action', 'Doing things differently, building new habits']] },
+  { key: 'sp', type: 'one', q: 'Are spiritual or religious approaches welcome?',
+    options: [['yes', 'Yes, they speak to me'], ['any', "I'm open either way"], ['no', "I'd rather keep it secular"]] },
+  { key: 'cost', type: 'one', q: 'What can you put toward this?',
+    options: [['0', 'Free options only'], ['1', 'A little, for books, apps or classes'], ['2', 'Therapy is an option']] },
+];
+
+// ---------- intake
+const ans = { c: [], flags: [], how: [], style: [] };
+let step = -1;
+
+function renderIntro() {
+  app.className = 'intake';
+  bar.style.width = '0';
+  app.innerHTML = `<div class="step">
+    <h1>Find a path through what you're carrying.</h1>
+    <p class="sub">Eight short questions about what hurts and how you like to work. You'll get a few things to try today and the approaches with the best evidence for you. Your answers stay in your browser.</p>
+    <div class="actions"><button class="btn" id="go">Begin</button><a class="quiet" href="index.html">Or explore the map</a></div>
+    <p class="fine">This is a guide, not a diagnosis or a substitute for care. The evidence grades are an early draft.</p></div>`;
+  document.getElementById('go').onclick = () => { step = 0; renderStep(); };
+}
+
+function answered(s) {
+  const v = ans[s.key];
+  return s.optional || (Array.isArray(v) ? v.length > 0 : v !== undefined);
+}
+
+function renderStep() {
+  const s = STEPS[step];
+  app.className = 'intake';
+  bar.style.width = `${(step / STEPS.length) * 100}%`;
+  const val = ans[s.key];
+  const on = id => s.type === 'many' ? val.includes(id) : val === id;
+  const full = s.type === 'many' && s.max && val.length >= s.max;
+  app.innerHTML = `<div class="step">
+    <h1>${esc(s.q)}</h1>${s.sub ? `<p class="sub">${esc(s.sub)}</p>` : ''}
+    <div class="opts" role="${s.type === 'one' ? 'radiogroup' : 'group'}" aria-label="${esc(s.q)}">
+      ${s.options.map(([id, label]) => `<button class="opt" data-id="${id}" role="${s.type === 'one' ? 'radio' : 'checkbox'}"
+        aria-checked="${on(id)}" ${full && !on(id) ? 'aria-disabled="true"' : ''}><span class="light"></span>${esc(label)}</button>`).join('')}
+    </div>
+    ${s.key === 'crisis' && (val === '1' || val === '2') ? CRISIS : ''}
+    <div class="actions">
+      <button class="btn" id="next" ${answered(s) ? '' : 'disabled'}>${step === STEPS.length - 1 ? 'Show my path' : 'Continue'}</button>
+      <button class="quiet" id="back">Back</button>
+    </div></div>`;
+
+  app.querySelectorAll('.opt').forEach(b => b.onclick = () => {
+    const id = b.dataset.id;
+    if (s.type === 'one') ans[s.key] = id;
+    else if (val.includes(id)) ans[s.key] = val.filter(x => x !== id);
+    else if (!full) ans[s.key] = [...val, id];
+    renderStep();
+    app.querySelector(`[data-id="${id}"]`).focus();
+  });
+  document.getElementById('back').onclick = () => { step -= 1; step < 0 ? renderIntro() : renderStep(); };
+  document.getElementById('next').onclick = () => {
+    if (step < STEPS.length - 1) { step += 1; renderStep(); window.scrollTo(0, 0); return; }
+    const q = new URLSearchParams({ c: ans.c, crisis: ans.crisis, sev: ans.sev, flags: ans.flags, how: ans.how, style: ans.style, sp: ans.sp, cost: ans.cost });
+    location.search = q.toString();
+  };
+}
+
+// ---------- results
+function parse(q) {
+  const arr = k => (q.get(k) || '').split(',').filter(Boolean);
+  return { c: arr('c').filter(id => byId[id]), crisis: q.get('crisis') !== '0', sev: +q.get('sev') || 0,
+           flags: arr('flags'), how: arr('how'), style: arr('style'), sp: q.get('sp') || 'any', cost: +(q.get('cost') ?? 2) };
+}
+
+function diagram(conds, mechs, recs) {
+  const W = 1040, X = { c: 200, m: 500, r: 760 }, ROW = 58;
+  const H = Math.max(conds.length, mechs.length, recs.length) * ROW + 90;
+  const place = (xs, x) => xs.map((n, i) => ({ ...n, x, y: 70 + (i + .5) * (H - 70) / xs.length }));
+  const C = place(conds.map(c => ({ id: c.id, name: c.name })), X.c);
+  const M = place(mechs.map(l => ({ id: l.mech.id, name: l.mech.name, r: 5 + l.shared * 3 })), X.m);
+  const R = place(recs.map(r => ({ id: r.m.id, name: r.m.name, color: TRADITION[r.m.tradition] })), X.r);
+  const at = Object.fromEntries([...C, ...M, ...R].map(n => [n.id, n]));
+  const curve = (a, b) => { const mx = (a.x + b.x) / 2; return `M${a.x},${a.y} C${mx},${a.y} ${mx},${b.y} ${b.x},${b.y}`; };
+  const edges = [
+    ...data.targets.filter(t => at[t.condition] && at[t.mechanism]).map(t => `<path class="edge target" style="opacity:.5" d="${curve(at[t.condition], at[t.mechanism])}"/>`),
+    ...data.claims.filter(c => at[c.mechanism] && at[c.modality]).map(c => `<path class="edge ${c.evidence}" d="${curve(at[c.mechanism], at[c.modality])}"/>`),
+  ];
+  return `<div class="diagram"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="How what you chose connects to mechanisms of change and to the suggested paths">
+    <defs><filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7"/></filter></defs>
+    <text class="col" x="${X.c - 60}" y="24">What you named</text><text class="col" x="${X.m}" y="24">What keeps it going</text><text class="col" x="${X.r + 90}" y="24">Paths that pull on it</text>
+    ${edges.join('')}
+    ${C.map(n => `<g class="c"><circle cx="${n.x}" cy="${n.y}" r="6.5" fill="var(--ground-deep)" stroke="var(--ink)" stroke-width="1.6"/><text x="${n.x - 14}" y="${n.y + 5}">${esc(n.name)}</text></g>`).join('')}
+    ${M.map(n => `<g><circle class="glow" cx="${n.x}" cy="${n.y}" r="${n.r * 2}"/><circle cx="${n.x}" cy="${n.y}" r="${n.r}" fill="var(--ink)"/><text x="${n.x}" y="${n.y + n.r + 15}" text-anchor="middle">${esc(n.name)}</text></g>`).join('')}
+    ${R.map(n => `<g><circle cx="${n.x}" cy="${n.y}" r="6" fill="${n.color}"/><text x="${n.x + 13}" y="${n.y + 4.5}">${esc(n.name)}</text></g>`).join('')}
+  </svg></div>`;
+}
+
+function renderResults(a) {
+  app.className = 'results';
+  bar.style.width = '100%';
+  const { recs, avoided } = recommend(data, a);
+  const lv = levers(data, a, recs);
+  const conds = a.c.map(id => byId[id]);
+  const top = lv[0];
+  const lede = top && top.shared > 1
+    ? `${esc(top.mech.name)} runs through ${top.shared} of the things you named, so it's a good place to start. ${esc(top.mech.description)}`
+    : `Each of these is kept going by a few underlying processes. The practices below are the ones that work on those processes and fit how you said you like to work.`;
+
+  const severity = a.sev >= 3
+    ? `<p class="banner">If you can barely get through the day, please talk to a doctor or therapist this week. The ideas below can run alongside that, but shouldn't replace it. <a href="https://www.psychologytoday.com/us/therapists" target="_blank" rel="noopener">Find a therapist</a></p>`
+    : a.sev === 2 ? `<p class="banner">This is affecting a lot of your life. The paths below work best with a professional alongside you. If you don't have one, that's a good first step. <a href="https://www.psychologytoday.com/us/therapists" target="_blank" rel="noopener">Find a therapist</a></p>` : '';
+
+  const tries = lv.slice(0, 2).map(({ mech, shared }) => `<div class="try">
+    <h3>${esc(mech.try.title)}</h3>
+    <div class="why">${mech.try.minutes} minutes. Works on ${esc(mech.name.toLowerCase())}${shared > 1 ? `, which shows up in ${shared} of the things you named` : ''}.</div>
+    <ol>${mech.try.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol></div>`).join('');
+
+  const recHtml = recs.map(({ m, ev, how, style, cautions }) => {
+    const fits = [...how.map(h => HOW[h]), ...style.map(s => STYLE[s])];
+    return `<article class="rec">
+      <div>
+        <h3><span class="trad" style="background:${TRADITION[m.tradition]}"></span> ${esc(m.name)}</h3>
+        <p>${esc(m.summary)}</p>
+        ${fits.length ? `<div class="fits">Fits how you want to work: ${esc(list(fits))}.</div>` : ''}
+        ${cautions.map(c => `<div class="caution">${esc(c.text)}</div>`).join('')}
+        <div class="rec-links">
+          ${m.find ? `<a href="${esc(m.find)}" target="_blank" rel="noopener">${m.fit.how.includes('pro') ? 'Find a practitioner' : 'Get started'}</a>` : ''}
+          <a href="index.html#${m.id}">See how it works</a>
+        </div>
+      </div>
+      <div>${ev.sort((x, y) => LIT[y.evidence] - LIT[x.evidence]).map(e => `<div class="ev"><span>For ${esc(byId[e.condition].name.toLowerCase())}</span>${meter(e.evidence)}</div>
+        ${e.note ? `<div class="note" style="margin:4px 0 8px">${esc(e.note)}</div>` : ''}`).join('')}</div>
+    </article>`;
+  }).join('');
+
+  app.innerHTML = `<div class="step">
+    ${a.crisis ? CRISIS : ''}
+    <h1>What seems to be going on</h1>
+    <ul class="chosen">${conds.map(c => `<li>“${esc(c.plain)}”</li>`).join('')}</ul>
+    <p class="lede">${lede}</p>
+    ${severity}
+    ${diagram(conds, lv.slice(0, 8), recs)}
+
+    <section><h2 class="sec">Start today</h2>
+      <p class="sub">Two small practices aimed at what keeps this going. Try one now and notice what shifts.</p>
+      <div class="tries">${tries}</div></section>
+
+    <section><h2 class="sec">Paths worth considering</h2>
+      <p class="sub">Ranked by the strength of evidence for what you named, then by how well they fit you. The bars show evidence strength.</p>
+      ${recHtml || '<p>No matches yet. Try choosing different answers.</p>'}</section>
+
+    ${avoided.length ? `<section><h2 class="sec">Approach with care</h2>
+      <p class="sub">Left off your list because of something you told us, or because the evidence points against them.</p>
+      ${avoided.map(x => `<div class="avoid"><b>${esc(x.m.name)}</b><div class="note">${esc(x.reason)}</div></div>`).join('')}</section>` : ''}
+
+    <div class="actions" style="margin-top:56px"><a class="btn" href="path.html">Start over</a><a class="quiet" href="index.html">Explore the full map</a></div>
+    <p class="fine">${esc(data.meta.status)} This is a guide, not a diagnosis or a substitute for care.</p>
+  </div>`;
+}
+
+const q = new URLSearchParams(location.search);
+q.get('c') ? renderResults(parse(q)) : renderIntro();
+</script>
+</body>
+</html>

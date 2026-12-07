@@ -1,0 +1,49 @@
+/* Cyanotype: Prussian-blue ground, light as ink. Brightness = strength of evidence. Shared by every page. */
+:root {
+  --ground: #163160; --ground-deep: #10264d; --ink: #eef3fa; --ink-soft: #a9bcd9; --ink-faint: #6f88b0;
+  --sun: #f6c760; --against: #ff8e7a; --panel: rgba(16, 38, 77, .86); --rule: rgba(238, 243, 250, .14);
+  --serif: "Newsreader", Georgia, serif; --sans: "Instrument Sans", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --ground: #f2f5f9; --ground-deep: #e3e9f1; --ink: #17305a; --ink-soft: #4a6390; --ink-faint: #8aa0c2;
+    --sun: #b9791a; --against: #c4452f; --panel: rgba(242, 245, 249, .92); --rule: rgba(23, 48, 90, .14);
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: radial-gradient(ellipse at 45% 40%, var(--ground) 0%, var(--ground-deep) 100%) fixed;
+  color: var(--ink); font: 400 16px/1.55 var(--serif);
+}
+body::before { /* paper grain */
+  content: ""; position: fixed; inset: 0; pointer-events: none; opacity: .09; mix-blend-mode: overlay; z-index: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--sun); outline-offset: 3px; }
+
+.note { font: 400 13.5px/1.5 var(--sans); color: var(--ink-soft); }
+.refs { font: 400 12px/1.45 var(--sans); color: var(--ink-faint); margin-top: 4px; }
+.trad { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 3px; vertical-align: 1px; }
+button.link {
+  all: unset; cursor: pointer; font: 500 15px var(--sans); color: var(--ink);
+  border-bottom: 1px solid var(--rule); transition: border-color .2s;
+}
+button.link:hover, button.link:focus-visible { border-color: var(--sun); }
+
+.meter { display: inline-flex; align-items: center; gap: 2px; flex: none; font: 500 11.5px var(--sans); color: var(--ink-soft); }
+.meter i { width: 9px; height: 4px; border-radius: 1px; background: var(--ink); opacity: .16; }
+.meter i.lit { opacity: 1; }
+.meter.untested i.lit { opacity: .5; }
+.meter.contradicted i.lit { background: var(--against); }
+.meter span { margin-left: 7px; }
+.meter.contradicted span { color: var(--against); }
+
+.edge { fill: none; stroke: var(--ink); }
+.edge.target { stroke-width: 1; opacity: .22; }
+.edge.supported { stroke-width: 2.4; opacity: .95; }
+.edge.mixed { stroke-width: 1.7; opacity: .66; }
+.edge.preliminary { stroke-width: 1.2; opacity: .44; }
+.edge.untested { stroke-width: 1; opacity: .3; stroke-dasharray: 2 4; }
+.edge.contradicted { stroke: var(--against); stroke-width: 1.6; opacity: .9; stroke-dasharray: 6 4; }

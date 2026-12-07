@@ -1,0 +1,49 @@
+// Turns intake answers into ranked paths. Pure: used by path.html and test_recommend.mjs.
+// answers: { c: [conditionIds], crisis: bool, sev: 0-3, flags: ['psychosis'|'recent'|'substance'],
+//            how: ['self'|'pro'|'group'], style: ['talk'|'body'|'stillness'|'action'], sp: 'yes'|'no'|'any', cost: 0-2 }
+
+const WEIGHT = { supported: 4, mixed: 2.5, preliminary: 1.5, untested: 0.5 };
+
+export function intakeFlags(a) {
+  const f = new Set(a.flags);
+  if (a.crisis) f.add('crisis');
+  if (f.has('recent') || a.c.some(c => c === 'ptsd' || c === 'complex-trauma')) f.add('trauma');
+  return f;
+}
+
+// ponytail: hand-tuned weights, not learned. Replace with outcome data once tracking exists (v2).
+export function recommend(data, a, limit = 6) {
+  const flags = intakeFlags(a);
+  const recs = [], avoided = [];
+  for (const m of data.modalities) {
+    if (!m.fit) continue;
+    const ev = data.efficacy.filter(e => e.modality === m.id && a.c.includes(e.condition));
+    if (!ev.length) continue;
+    const hits = (m.cautions || []).filter(c => !c.if || flags.has(c.if));
+    const harm = ev.find(e => e.evidence === 'contradicted');
+    const block = hits.find(c => c.level === 'avoid') || (harm && { text: harm.note || 'The evidence suggests it can do harm here.' });
+    if (block) { avoided.push({ m, reason: block.text }); continue; }
+
+    const how = m.fit.how.filter(h => a.how.includes(h));
+    const style = m.fit.style.filter(s => a.style.includes(s));
+    let score = ev.reduce((s, e) => s + WEIGHT[e.evidence], 0);
+    if (how.length) score += 1.5;
+    if (style.length) score += 1;
+    if (m.fit.spiritual) score += a.sp === 'yes' ? 1 : a.sp === 'no' ? -4 : 0;
+    if (m.fit.cost > a.cost) score -= 2;
+    if (a.sev >= 2 && m.fit.how.includes('pro')) score += 1;
+    recs.push({ m, ev, how, style, cautions: hits.filter(c => c.level === 'care'), score });
+  }
+  recs.sort((x, y) => y.score - x.score);
+  return { recs: recs.slice(0, limit), avoided, flags };
+}
+
+// Mechanisms behind the chosen conditions, strongest shared lever first.
+export function levers(data, a, recs) {
+  const count = {};
+  for (const t of data.targets) if (a.c.includes(t.condition)) count[t.mechanism] = (count[t.mechanism] || 0) + 1;
+  const recIds = new Set(recs.map(r => r.m.id));
+  for (const c of data.claims) if (recIds.has(c.modality) && count[c.mechanism]) count[c.mechanism] += 0.25;
+  return Object.entries(count).sort((x, y) => y[1] - x[1])
+    .map(([id, n]) => ({ mech: data.mechanisms.find(m => m.id === id), shared: Math.floor(n) }));
+}

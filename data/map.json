@@ -1,0 +1,3008 @@
+{
+  "meta": {
+    "status": "Draft. Seeded from model knowledge, not from extracted papers. Every grade is unverified until Phase B.",
+    "evidence_scale": {
+      "supported": "Multiple RCTs or meta-analyses agree",
+      "mixed": "Trials exist but disagree, or effects are small",
+      "preliminary": "Small, uncontrolled, correlational or lab-only studies",
+      "untested": "Nobody has looked. This is not the same as disproven",
+      "contradicted": "Tested, and the evidence points against it"
+    },
+    "two_questions": {
+      "efficacy": "Does this practice help this condition? (outcome evidence)",
+      "claims": "Does this practice work through this mechanism? (process / mediation evidence)"
+    }
+  },
+  "conditions": [
+    {
+      "id": "depression",
+      "name": "Depression",
+      "description": "Persistent low mood, loss of pleasure and withdrawal, often held in place by rumination and inactivity.",
+      "plain": "I feel low, flat, or like nothing matters."
+    },
+    {
+      "id": "gad",
+      "name": "Chronic worry",
+      "description": "Generalized anxiety: uncontrollable worry about many things, intolerance of uncertainty, chronic tension.",
+      "plain": "I can't stop worrying, even about small things."
+    },
+    {
+      "id": "social-anxiety",
+      "name": "Social anxiety",
+      "description": "Fear of being judged or humiliated, leading to avoidance and anxious self-monitoring around others.",
+      "plain": "I dread being judged or embarrassed around people."
+    },
+    {
+      "id": "panic",
+      "name": "Panic",
+      "description": "Sudden surges of terror. Body sensations are read as catastrophe, which leads to fear of the fear itself.",
+      "plain": "I get sudden waves of panic: racing heart, sure something terrible is happening."
+    },
+    {
+      "id": "ptsd",
+      "name": "Trauma (PTSD)",
+      "description": "Intrusive memories, avoidance, hypervigilance and altered beliefs after a frightening event.",
+      "plain": "Something terrible happened and it keeps coming back."
+    },
+    {
+      "id": "complex-trauma",
+      "name": "Developmental trauma",
+      "description": "Complex PTSD from prolonged or early harm: disturbed self-image, emotion regulation and relationships, alongside trauma symptoms.",
+      "plain": "My childhood, or a long stretch of my life, wasn't safe, and it still shapes me."
+    },
+    {
+      "id": "anxious-attachment",
+      "name": "Fear of abandonment",
+      "description": "Anxious attachment: a hyperactivated attachment system, with constant monitoring for rejection and protest behavior when connection feels threatened.",
+      "plain": "I'm afraid the people I love will leave."
+    },
+    {
+      "id": "dysregulation",
+      "name": "Emotional dysregulation",
+      "description": "Intense, fast-rising emotions that are hard to come down from. Central to borderline personality presentations.",
+      "plain": "My emotions go from zero to a hundred and are hard to bring down."
+    },
+    {
+      "id": "shame",
+      "name": "Shame and self-criticism",
+      "description": "A felt sense of being fundamentally flawed, policed by a harsh inner critic.",
+      "plain": "I'm hard on myself. Deep down I feel something is wrong with me."
+    },
+    {
+      "id": "grief",
+      "name": "Grief",
+      "description": "The pain of loss. It becomes 'prolonged grief' when yearning and disbelief stay stuck and life does not resume.",
+      "plain": "I've lost someone or something and can't seem to move through it."
+    },
+    {
+      "id": "addiction",
+      "name": "Addiction",
+      "description": "Compulsive use of substances or behaviors despite harm, driven by craving and relief from distress.",
+      "plain": "Something I use or do has a hold on me I can't break."
+    },
+    {
+      "id": "ocd",
+      "name": "Obsessions and compulsions",
+      "description": "OCD: intrusive unwanted thoughts neutralized by rituals that bring brief relief and keep the cycle going.",
+      "plain": "Intrusive thoughts I can't shake, and rituals to make them stop."
+    },
+    {
+      "id": "existential",
+      "name": "Loss of meaning",
+      "description": "Existential distress: emptiness, dread of death, or a sense that life lacks purpose.",
+      "plain": "Life feels empty or pointless, or I'm haunted by death."
+    },
+    {
+      "id": "stress",
+      "name": "Burnout and chronic stress",
+      "description": "Long-term overload leaving exhaustion, cynicism and a nervous system that never fully stands down.",
+      "plain": "I'm exhausted and burned out, running on empty."
+    },
+    {
+      "id": "relationship",
+      "name": "Relationship distress",
+      "description": "Recurring conflict or distance between partners, often a pursue–withdraw cycle.",
+      "plain": "My relationship is stuck in conflict or distance."
+    },
+    {
+      "id": "loneliness",
+      "name": "Loneliness",
+      "description": "The painful gap between the connection you have and the connection you want. Sustained by heightened vigilance to social threat.",
+      "plain": "I feel lonely, even around people."
+    }
+  ],
+  "mechanisms": [
+    {
+      "id": "secure-base",
+      "name": "Corrective attachment",
+      "description": "Repeated experience of a reliable, responsive other (therapist, partner, deity, inner figure) gets internalized as 'earned security'.",
+      "try": {
+        "title": "Be looked after",
+        "minutes": 5,
+        "steps": [
+          "Bring to mind someone who has been reliably kind to you. A person, a pet, a teacher or a figure of faith all count.",
+          "Picture their face as they look at you with warmth.",
+          "Notice what happens in your chest, throat and shoulders.",
+          "Stay for two minutes and let yourself be looked after."
+        ]
+      }
+    },
+    {
+      "id": "reconsolidation",
+      "name": "Memory reconsolidation",
+      "description": "A reactivated emotional memory becomes briefly changeable. A disconfirming experience delivered during that window can rewrite the old learning instead of just suppressing it.",
+      "try": {
+        "title": "Catch the old rule",
+        "minutes": 10,
+        "steps": [
+          "Recall a recent moment when the old feeling fired.",
+          "Ask: what was I sure would happen? Put it in one sentence, the old rule. For example: 'If I need people, they leave.'",
+          "Recall one specific time that rule turned out wrong.",
+          "Hold both side by side for a full minute, feeling each."
+        ]
+      }
+    },
+    {
+      "id": "mentalizing",
+      "name": "Mentalizing",
+      "description": "Reading your own and other people's behavior as driven by mental states, so the mind isn't treated as fact.",
+      "try": {
+        "title": "Three stories",
+        "minutes": 10,
+        "steps": [
+          "Pick a recent moment when someone's behavior stung.",
+          "Write down the story your mind told about why they did it.",
+          "Write two other believable explanations of what was going on inside them.",
+          "Notice how your body responds to each story."
+        ]
+      }
+    },
+    {
+      "id": "emotion-regulation",
+      "name": "Emotion regulation",
+      "description": "Learned, top-down skills for tolerating and lowering intense distress without harmful escape behaviors.",
+      "try": {
+        "title": "Turn the dial down",
+        "minutes": 5,
+        "steps": [
+          "Name the emotion and rate it from 0 to 10.",
+          "Cool your face with cold water, or hold something cold, for 30 seconds.",
+          "Breathe out longer than you breathe in for one minute.",
+          "Rate it again. Even a two-point drop counts."
+        ]
+      }
+    },
+    {
+      "id": "self-compassion",
+      "name": "Self-compassion",
+      "description": "An internal caregiving system: meeting your own pain with warmth rather than attack.",
+      "try": {
+        "title": "Self-compassion break",
+        "minutes": 3,
+        "steps": [
+          "Put a hand on your heart.",
+          "Say: 'This is a moment of suffering.'",
+          "Then: 'Other people feel this too. I'm not alone in it.'",
+          "Then: 'May I be kind to myself right now.'"
+        ]
+      }
+    },
+    {
+      "id": "decentering",
+      "name": "Decentering",
+      "description": "Seeing thoughts and feelings as passing events rather than facts or commands.",
+      "try": {
+        "title": "I'm having the thought…",
+        "minutes": 3,
+        "steps": [
+          "Take your most painful thought, e.g. 'I'm unlovable'.",
+          "Say it slowly: 'I'm having the thought that I'm unlovable.'",
+          "Then: 'I notice I'm having the thought that…'",
+          "Notice the small gap that opens between you and it."
+        ]
+      }
+    },
+    {
+      "id": "exposure",
+      "name": "Exposure",
+      "description": "Approaching what is feared without safety behaviors, until new safety learning competes with the old fear (inhibitory learning).",
+      "try": {
+        "title": "One small step toward",
+        "minutes": 15,
+        "steps": [
+          "Pick one thing you avoid that scares you about 3 or 4 out of 10.",
+          "Do it without your usual safety move (checking, asking for reassurance, leaving early).",
+          "Stay with it for ten minutes or until the fear eases a little.",
+          "Write down what actually happened compared with what you feared."
+        ]
+      }
+    },
+    {
+      "id": "belief-restructuring",
+      "name": "Belief restructuring",
+      "description": "Deliberately examining and revising core beliefs and predictions.",
+      "try": {
+        "title": "Weigh the thought",
+        "minutes": 10,
+        "steps": [
+          "Write the situation and the thought it triggered.",
+          "Rate how much you believe it, from 0 to 100.",
+          "List the evidence for it and against it.",
+          "Write a more balanced version and rate your belief again."
+        ]
+      }
+    },
+    {
+      "id": "interoception",
+      "name": "Body regulation",
+      "description": "Bottom-up regulation through breath, movement and sensation that lowers physiological threat arousal.",
+      "try": {
+        "title": "Slow breathing",
+        "minutes": 5,
+        "steps": [
+          "Sit with both feet on the floor.",
+          "Breathe in for a count of 4 and out for a count of 6.",
+          "Keep going for five minutes, feeling the floor under you.",
+          "Notice your heart rate and jaw at the end."
+        ]
+      }
+    },
+    {
+      "id": "non-clinging",
+      "name": "Loosening craving",
+      "description": "Accepting impermanence and loosening the grasp on any one object of desire or security.",
+      "try": {
+        "title": "Open hands",
+        "minutes": 3,
+        "steps": [
+          "Name what you're gripping: an outcome, or someone's response.",
+          "Rest your hands open on your lap, palms up.",
+          "Say: 'This is not fully mine to control.'",
+          "Notice anything that loosens, even slightly."
+        ]
+      }
+    },
+    {
+      "id": "transcendent-frame",
+      "name": "Transcendent meaning",
+      "description": "Placing yourself within something larger (God, cosmos, nature, ancestors) that relativizes personal loss and fear.",
+      "try": {
+        "title": "Go somewhere big",
+        "minutes": 10,
+        "steps": [
+          "Spend ten minutes under open sky, near trees or water, or in a place of worship.",
+          "Let your attention rest on what is much larger and older than you.",
+          "Hold your worry up against it and notice its size."
+        ]
+      }
+    },
+    {
+      "id": "behavioral-activation",
+      "name": "Re-engaging reward",
+      "description": "Rebuilding contact with rewarding activity to break the withdrawal–low-mood spiral.",
+      "try": {
+        "title": "Schedule one good thing",
+        "minutes": 5,
+        "steps": [
+          "List three small things that used to give you pleasure or a sense of accomplishment.",
+          "Pick one and put it in your calendar for tomorrow, with a time.",
+          "Do it whether or not you feel like it.",
+          "Rate your mood before and after."
+        ]
+      }
+    },
+    {
+      "id": "values-action",
+      "name": "Values-guided action",
+      "description": "Choosing behavior by what matters to you rather than by how you feel right now.",
+      "try": {
+        "title": "One step that matters",
+        "minutes": 5,
+        "steps": [
+          "Ask: if this pain weren't in charge, what would I do this week?",
+          "Name the value underneath it, e.g. being a present friend.",
+          "Choose one action that serves that value and takes less than ten minutes.",
+          "Do it today."
+        ]
+      }
+    },
+    {
+      "id": "motivation",
+      "name": "Resolving ambivalence",
+      "description": "Surfacing your own reasons for change until the balance tips toward acting.",
+      "try": {
+        "title": "The importance ruler",
+        "minutes": 5,
+        "steps": [
+          "On a scale of 0 to 10, how important is changing this to you?",
+          "Ask why you didn't pick a lower number. That answer is your own reason.",
+          "Ask what would move you one point higher.",
+          "Write both answers down."
+        ]
+      }
+    },
+    {
+      "id": "narrative",
+      "name": "Narrative meaning-making",
+      "description": "Turning fragmented experience into a coherent story with agency and a place in the larger life.",
+      "try": {
+        "title": "Write it out",
+        "minutes": 15,
+        "steps": [
+          "Set a timer for 15 minutes.",
+          "Write about something that still hurts: what happened, how it felt, what it means to you now.",
+          "Don't worry about spelling or sense.",
+          "Repeat on three or four days in a row."
+        ]
+      }
+    },
+    {
+      "id": "social-connection",
+      "name": "Belonging",
+      "description": "Real membership in relationships and community: being known, needed and supported.",
+      "try": {
+        "title": "One message",
+        "minutes": 2,
+        "steps": [
+          "Think of someone you've drifted from.",
+          "Send them a short message with no agenda, like 'Saw this and thought of you.'",
+          "That's it."
+        ]
+      }
+    },
+    {
+      "id": "emotional-processing",
+      "name": "Emotional processing",
+      "description": "Fully feeling, naming and expressing previously avoided emotion until it completes and changes.",
+      "try": {
+        "title": "Feel it through",
+        "minutes": 10,
+        "steps": [
+          "Set a timer for ten minutes.",
+          "Find the feeling under the first feeling. Under anger, there may be hurt or fear.",
+          "Let it be in your body without fixing it.",
+          "Name it out loud or write it down."
+        ]
+      }
+    }
+  ],
+  "modalities": [
+    {
+      "id": "cbt",
+      "name": "Cognitive Behavioral Therapy",
+      "tradition": "clinical",
+      "era": "1960s–",
+      "summary": "Tests anxious and depressive beliefs and drops safety behaviors. Includes Exposure and Response Prevention (ERP) for OCD. The most researched psychotherapy.",
+      "fit": {
+        "how": [
+          "self",
+          "pro",
+          "group"
+        ],
+        "style": [
+          "talk",
+          "action"
+        ],
+        "spiritual": false,
+        "cost": 1
+      },
+      "find": "https://www.psychologytoday.com/us/therapists",
+      "cautions": []
+    },
+    {
+      "id": "ba",
+      "name": "Behavioral Activation",
+      "tradition": "clinical",
+      "era": "1970s–",
+      "summary": "A stripped-down behavioral treatment for depression: schedule valued, rewarding activity and track mood against it.",
+      "fit": {
+        "how": [
+          "self",
+          "pro"
+        ],
+        "style": [
+          "action"
+        ],
+        "spiritual": false,
+        "cost": 0
+      },
+      "find": "https://www.psychologytoday.com/us/therapists",
+      "cautions": []
+    },
+    {
+      "id": "tf-cbt",
+      "name": "Trauma-focused CBT (PE, CPT)",
+      "tradition": "clinical",
+      "era": "1980s–",
+      "summary": "Prolonged Exposure revisits the trauma memory until it loses its charge. Cognitive Processing Therapy targets 'stuck points' such as self-blame.",
+      "fit": {
+        "how": [
+          "pro"
+        ],
+        "style": [
+          "talk"
+        ],
+        "spiritual": false,
+        "cost": 2
+      },
+      "find": "https://www.psychologytoday.com/us/therapists",
+      "cautions": [
+        {
+          "if": "crisis",
+          "level": "care",
+          "text": "Trauma processing works best once you're safe and stable."
+        }
+      ]
+    },
+    {
+      "id": "emdr",
+      "name": "EMDR",
+      "tradition": "clinical",
+      "era": "1987–",
+      "summary": "Holds a trauma memory in mind while doing bilateral eye movements or tapping, so the memory can be 'reprocessed'.",
+      "fit": {
+        "how": [
+          "pro"
+        ],
+        "style": [
+          "talk",
+          "body"
+        ],
+        "spiritual": false,
+        "cost": 2
+      },
+      "find": "https://www.emdria.org",
+      "cautions": [
+        {
+          "if": "crisis",
+          "level": "care",
+          "text": "Trauma processing works best once you're safe and stable."
+        }
+      ]
+    },
+    {
+      "id": "act",
+      "name": "Acceptance and Commitment Therapy",
+      "tradition": "clinical",
+      "era": "1980s–",
+      "summary": "Builds psychological flexibility: defuse from thoughts, accept feelings, and act on chosen values.",
+      "fit": {
+        "how": [
+          "self",
+          "pro",
+          "group"
+        ],
+        "style": [
+          "talk",
+          "action",
+          "stillness"
+        ],
+        "spiritual": false,
+        "cost": 1
+      },
+      "find": "https://contextualscience.org",
+      "cautions": []
+    },
+    {
+      "id": "dbt",
+      "name": "Dialectical Behavior Therapy",
+      "tradition": "clinical",
+      "era": "1990s–",
+      "summary": "Skills training in emotion regulation, distress tolerance, mindfulness and interpersonal effectiveness, held in a validating relationship.",
+      "fit": {
+        "how": [
+          "pro",
+          "group"
+        ],
+        "style": [
+          "action",
+          "talk"
+        ],
+        "spiritual": false,
+        "cost": 2
+      },
+      "find": "https://dbt-lbc.org",
+      "cautions": []
+    },
+    {
+      "id": "mbt",
+      "name": "Mentalization-Based Treatment",
+      "tradition": "clinical",
+      "era": "1990s–",
+      "summary": "Psychodynamic therapy that restores mentalizing, which collapses under attachment stress.",
+      "fit": {
+        "how": [
+          "pro",
+          "group"
+        ],
+        "style": [
+          "talk"
+        ],
+        "spiritual": false,
+        "cost": 2
+      },
+      "find": "https://www.psychologytoday.com/us/therapists",
+      "cautions": []
+    },
+    {
+      "id": "schema",
+      "name": "Schema Therapy",
+      "tradition": "clinical",
+      "era": "1990s–",
+      "summary": "Targets early maladaptive schemas such as Abandonment or Defectiveness through limited reparenting and imagery rescripting.",
+      "fit": {
+        "how": [
+          "pro"
+        ],
+        "style": [
+          "talk"
+        ],
+        "spiritual": false,
+        "cost": 2
+      },
+      "find": "https://schematherapysociety.org",
+      "cautions": [
+        {
+          "if": "crisis",
+          "level": "care",
+          "text": "Imagery work is best done once you're safe and stable."
+        }
+      ]
+    },
+    {
+      "id": "psychodynamic",
+      "name": "Psychodynamic therapy",
+      "tradition": "clinical",
+      "era": "1900s–",
+      "summary": "Relational therapy exploring how unconscious patterns from early relationships repeat in the present, including with the therapist.",
+      "fit": {
+        "how": [
+          "pro"
+        ],
+        "style": [
+          "talk"
+        ],
+        "spiritual": false,
+        "cost": 2
+      },
+      "find": "https://www.psychologytoday.com/us/therapists",
+      "cautions": []
+    },
+    {
+      "id": "ipt",
+      "name": "Interpersonal Psychotherapy",
+      "tradition": "clinical",
+      "era": "1970s–",
+      "summary": "Time-limited work on one interpersonal focus: grief, role dispute, role transition or isolation.",
+      "fit": {
+        "how": [
+          "pro"
+        ],
+        "style": [
+          "talk"
+        ],
+        "spiritual": false,
+        "cost": 2
+      },
+      "find": "https://www.psychologytoday.com/us/therapists",
+      "cautions": []
+    },
+    {
+      "id": "eft",
+      "name": "Emotionally Focused Therapy",
+      "tradition": "clinical",
+      "era": "1980s–",
+      "summary": "Attachment-based couples therapy that turns a pursue–withdraw cycle into bonding conversations.",
+      "fit": {
+        "how": [
+          "pro"
+        ],
+        "style": [
+          "talk"
+        ],
+        "spiritual": false,
+        "cost": 2
+      },
+      "find": "https://iceeft.com",
+      "cautions": []
+    },
+    {
+      "id": "mi",
+      "name": "Motivational Interviewing",
+      "tradition": "clinical",
+      "era": "1980s–",
+      "summary": "A collaborative conversation style that draws out the person's own 'change talk'.",
+      "fit": {
+        "how": [
+          "pro"
+        ],
+        "style": [
+          "talk"
+        ],
+        "spiritual": false,
+        "cost": 2
+      },
+      "find": "https://www.psychologytoday.com/us/therapists",
+      "cautions": []
+    },
+    {
+      "id": "cft",
+      "name": "Compassion Focused Therapy",
+      "tradition": "clinical",
+      "era": "2000s–",
+      "summary": "Trains the affiliative soothing system to counter threat-driven shame and self-attack.",
+      "fit": {
+        "how": [
+          "self",
+          "pro",
+          "group"
+        ],
+        "style": [
+          "talk",
+          "stillness"
+        ],
+        "spiritual": false,
+        "cost": 1
+      },
+      "find": "https://www.compassionatemind.co.uk",
+      "cautions": []
+    },
+    {
+      "id": "ifs",
+      "name": "Internal Family Systems",
+      "tradition": "clinical",
+      "era": "1980s–",
+      "summary": "Treats the psyche as 'parts' led by a core Self. Exiled parts carrying pain are witnessed and 'unburdened'.",
+      "fit": {
+        "how": [
+          "self",
+          "pro"
+        ],
+        "style": [
+          "talk",
+          "stillness"
+        ],
+        "spiritual": false,
+        "cost": 1
+      },
+      "find": "https://ifs-institute.com",
+      "cautions": [
+        {
+          "if": "crisis",
+          "level": "care",
+          "text": "Deep memory work is best done once you're safe and stable."
+        }
+      ]
+    },
+    {
+      "id": "coherence",
+      "name": "Coherence Therapy",
+      "tradition": "clinical",
+      "era": "1990s–",
+      "summary": "Finds the emotional learning behind a symptom and sets up a direct mismatch experience to dissolve it.",
+      "fit": {
+        "how": [
+          "pro"
+        ],
+        "style": [
+          "talk"
+        ],
+        "spiritual": false,
+        "cost": 2
+      },
+      "find": "https://www.coherencetherapy.org",
+      "cautions": [
+        {
+          "if": "crisis",
+          "level": "care",
+          "text": "Deep memory work is best done once you're safe and stable."
+        }
+      ]
+    },
+    {
+      "id": "narrative-therapy",
+      "name": "Narrative Therapy",
+      "tradition": "clinical",
+      "era": "1980s–",
+      "summary": "Externalizes the problem ('the depression', not 'I am depressed') and re-authors a preferred life story.",
+      "fit": {
+        "how": [
+          "pro"
+        ],
+        "style": [
+          "talk"
+        ],
+        "spiritual": false,
+        "cost": 2
+      },
+      "find": "https://www.psychologytoday.com/us/therapists",
+      "cautions": []
+    },
+    {
+      "id": "meaning-centered",
+      "name": "Logotherapy and meaning-centered therapy",
+      "tradition": "philosophical",
+      "era": "1940s–",
+      "summary": "Frankl's logotherapy and its modern descendants help people find meaning through creation, love and the attitude they take to suffering.",
+      "fit": {
+        "how": [
+          "pro",
+          "group"
+        ],
+        "style": [
+          "talk"
+        ],
+        "spiritual": false,
+        "cost": 2
+      },
+      "find": "https://www.psychologytoday.com/us/therapists",
+      "cautions": []
+    },
+    {
+      "id": "debriefing",
+      "name": "Psychological debriefing (CISD)",
+      "tradition": "clinical",
+      "era": "1980s–",
+      "summary": "A single structured session soon after a traumatic event, retelling it in detail to prevent PTSD.",
+      "fit": {
+        "how": [
+          "pro"
+        ],
+        "style": [
+          "talk"
+        ],
+        "spiritual": false,
+        "cost": 2
+      },
+      "cautions": []
+    },
+    {
+      "id": "mindfulness",
+      "name": "Mindfulness (MBSR, MBCT, Vipassana)",
+      "tradition": "contemplative",
+      "era": "~500 BCE / 1979–",
+      "summary": "Non-judgmental present-moment attention. Secular programs are adapted from Buddhist insight practice.",
+      "fit": {
+        "how": [
+          "self",
+          "group",
+          "pro"
+        ],
+        "style": [
+          "stillness",
+          "body"
+        ],
+        "spiritual": false,
+        "cost": 0
+      },
+      "find": "https://palousemindfulness.com",
+      "cautions": [
+        {
+          "if": "trauma",
+          "level": "care",
+          "text": "Long or silent meditation can stir up trauma. Start short, keep your eyes open if that helps, and look for trauma-sensitive teachers."
+        }
+      ]
+    },
+    {
+      "id": "metta",
+      "name": "Loving-kindness (Metta)",
+      "tradition": "contemplative",
+      "era": "~500 BCE–",
+      "summary": "Generating goodwill toward yourself and others in widening circles.",
+      "fit": {
+        "how": [
+          "self",
+          "group"
+        ],
+        "style": [
+          "stillness"
+        ],
+        "spiritual": false,
+        "cost": 0
+      },
+      "cautions": []
+    },
+    {
+      "id": "buddhist-dharma",
+      "name": "Buddhist teaching on craving",
+      "tradition": "contemplative",
+      "era": "~500 BCE–",
+      "summary": "Locates suffering in craving (tanha) for permanence in what is impermanent (anicca), and in clinging to a fixed self (anatta).",
+      "fit": {
+        "how": [
+          "self",
+          "group"
+        ],
+        "style": [
+          "stillness",
+          "talk"
+        ],
+        "spiritual": true,
+        "cost": 0
+      },
+      "cautions": [
+        {
+          "if": "trauma",
+          "level": "care",
+          "text": "Intensive retreats can stir up trauma. Build up slowly."
+        }
+      ]
+    },
+    {
+      "id": "yoga",
+      "name": "Yoga",
+      "tradition": "contemplative",
+      "era": "ancient–",
+      "summary": "Postures, breath and attention. Modern trauma-sensitive forms emphasize choice and body awareness.",
+      "fit": {
+        "how": [
+          "self",
+          "group"
+        ],
+        "style": [
+          "body"
+        ],
+        "spiritual": false,
+        "cost": 0
+      },
+      "cautions": []
+    },
+    {
+      "id": "breathwork",
+      "name": "Breathwork and pranayama",
+      "tradition": "contemplative",
+      "era": "ancient–",
+      "summary": "Deliberate breathing patterns, from slow resonance breathing to yogic pranayama, used to shift arousal.",
+      "fit": {
+        "how": [
+          "self"
+        ],
+        "style": [
+          "body"
+        ],
+        "spiritual": false,
+        "cost": 0
+      },
+      "cautions": [
+        {
+          "level": "care",
+          "text": "Slow breathing is low-risk. Avoid intense, fast breathwork if you have panic attacks, heart problems or epilepsy, or are pregnant."
+        }
+      ]
+    },
+    {
+      "id": "stoicism",
+      "name": "Stoicism",
+      "tradition": "philosophical",
+      "era": "~300 BCE–",
+      "summary": "The dichotomy of control, premeditatio malorum, and judging impressions. A direct ancestor of CBT.",
+      "fit": {
+        "how": [
+          "self"
+        ],
+        "style": [
+          "talk",
+          "action"
+        ],
+        "spiritual": false,
+        "cost": 0
+      },
+      "cautions": []
+    },
+    {
+      "id": "theistic",
+      "name": "Prayer and devotion",
+      "tradition": "religious",
+      "era": "ancient–",
+      "summary": "A relationship with a loving God, experienced as an ever-present safe haven, inside a worshipping community.",
+      "fit": {
+        "how": [
+          "self",
+          "group"
+        ],
+        "style": [
+          "stillness",
+          "talk"
+        ],
+        "spiritual": true,
+        "cost": 0
+      },
+      "cautions": [
+        {
+          "level": "care",
+          "text": "If religion has been a source of shame or harm for you, this frame may hurt more than help."
+        }
+      ]
+    },
+    {
+      "id": "confession",
+      "name": "Confession and ritual",
+      "tradition": "religious",
+      "era": "ancient–",
+      "summary": "Spoken disclosure of wrongdoing, received with absolution or forgiveness and often marked by communal ritual.",
+      "fit": {
+        "how": [
+          "group"
+        ],
+        "style": [
+          "talk"
+        ],
+        "spiritual": true,
+        "cost": 0
+      },
+      "cautions": [
+        {
+          "level": "care",
+          "text": "If religion has been a source of shame or harm for you, this frame may hurt more than help."
+        }
+      ]
+    },
+    {
+      "id": "twelve-step",
+      "name": "Twelve-step fellowship",
+      "tradition": "community",
+      "era": "1935–",
+      "summary": "Peer fellowship (AA, NA and others) built on admitting powerlessness, surrendering to a higher power, making amends and sponsorship.",
+      "fit": {
+        "how": [
+          "group"
+        ],
+        "style": [
+          "talk",
+          "action"
+        ],
+        "spiritual": true,
+        "cost": 0
+      },
+      "find": "https://www.aa.org",
+      "cautions": [
+        {
+          "level": "care",
+          "text": "Prefer a secular path? SMART Recovery is the best-known alternative."
+        }
+      ]
+    },
+    {
+      "id": "peer-support",
+      "name": "Groups and peer support",
+      "tradition": "community",
+      "era": "ancient–",
+      "summary": "Support groups, circles and shared-experience communities, led by peers or professionals.",
+      "fit": {
+        "how": [
+          "group"
+        ],
+        "style": [
+          "talk"
+        ],
+        "spiritual": false,
+        "cost": 0
+      },
+      "cautions": []
+    },
+    {
+      "id": "somatic",
+      "name": "Somatic Experiencing",
+      "tradition": "body-based",
+      "era": "1970s–",
+      "summary": "Tracks body sensation and completes thwarted threat responses to restore regulation.",
+      "fit": {
+        "how": [
+          "pro"
+        ],
+        "style": [
+          "body"
+        ],
+        "spiritual": false,
+        "cost": 2
+      },
+      "find": "https://www.psychologytoday.com/us/therapists",
+      "cautions": []
+    },
+    {
+      "id": "exercise",
+      "name": "Exercise",
+      "tradition": "body-based",
+      "era": "always",
+      "summary": "Structured physical activity, from walking to resistance training.",
+      "fit": {
+        "how": [
+          "self",
+          "group"
+        ],
+        "style": [
+          "body",
+          "action"
+        ],
+        "spiritual": false,
+        "cost": 0
+      },
+      "cautions": [
+        {
+          "level": "care",
+          "text": "Check with a doctor first if you have a heart or other medical condition."
+        }
+      ]
+    },
+    {
+      "id": "expressive-writing",
+      "name": "Expressive writing",
+      "tradition": "experimental",
+      "era": "1986–",
+      "summary": "Writing about your deepest thoughts and feelings on an upsetting experience for about 15 minutes over a few days.",
+      "fit": {
+        "how": [
+          "self"
+        ],
+        "style": [
+          "talk"
+        ],
+        "spiritual": false,
+        "cost": 0
+      },
+      "cautions": [
+        {
+          "if": "trauma",
+          "level": "care",
+          "text": "If writing floods you, stop and do something grounding. Not meant for the first weeks after a trauma."
+        }
+      ]
+    },
+    {
+      "id": "security-priming",
+      "name": "Security priming",
+      "tradition": "experimental",
+      "era": "2000s–",
+      "summary": "Not a therapy. A lab method that briefly activates mental images of caring figures, used as mechanism-level evidence.",
+      "cautions": []
+    },
+    {
+      "id": "psychedelic",
+      "name": "Psychedelic-assisted therapy",
+      "tradition": "emerging",
+      "era": "ancient / 2000s–",
+      "summary": "Psilocybin, MDMA or ayahuasca given with preparation and integration therapy. Said to open a window of emotional plasticity.",
+      "fit": {
+        "how": [
+          "pro"
+        ],
+        "style": [
+          "stillness"
+        ],
+        "spiritual": false,
+        "cost": 2
+      },
+      "cautions": [
+        {
+          "if": "psychosis",
+          "level": "avoid",
+          "text": "Not advised with a personal or family history of psychosis or bipolar disorder."
+        },
+        {
+          "if": "crisis",
+          "level": "avoid",
+          "text": "Not a crisis treatment. Get safe and supported first."
+        },
+        {
+          "if": "substance",
+          "level": "care",
+          "text": "Discuss with a clinician who knows your substance use."
+        },
+        {
+          "level": "care",
+          "text": "Legal status varies. Only consider it in a supervised clinical or research setting."
+        }
+      ]
+    },
+    {
+      "id": "shamanic",
+      "name": "Shamanic healing",
+      "tradition": "indigenous",
+      "era": "ancient–",
+      "summary": "Soul retrieval and ceremony. Loss and trauma are understood as part of the soul leaving, restored through ritual held by community.",
+      "fit": {
+        "how": [
+          "group",
+          "pro"
+        ],
+        "style": [
+          "body",
+          "stillness"
+        ],
+        "spiritual": true,
+        "cost": 1
+      },
+      "cautions": [
+        {
+          "if": "psychosis",
+          "level": "avoid",
+          "text": "Ceremonies sometimes involve psychoactive plants. Not advised with a history of psychosis or bipolar disorder."
+        }
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "condition": "depression",
+      "mechanism": "behavioral-activation"
+    },
+    {
+      "condition": "depression",
+      "mechanism": "belief-restructuring"
+    },
+    {
+      "condition": "depression",
+      "mechanism": "decentering"
+    },
+    {
+      "condition": "depression",
+      "mechanism": "self-compassion"
+    },
+    {
+      "condition": "depression",
+      "mechanism": "social-connection"
+    },
+    {
+      "condition": "gad",
+      "mechanism": "decentering"
+    },
+    {
+      "condition": "gad",
+      "mechanism": "exposure"
+    },
+    {
+      "condition": "gad",
+      "mechanism": "emotion-regulation"
+    },
+    {
+      "condition": "gad",
+      "mechanism": "interoception"
+    },
+    {
+      "condition": "social-anxiety",
+      "mechanism": "exposure"
+    },
+    {
+      "condition": "social-anxiety",
+      "mechanism": "belief-restructuring"
+    },
+    {
+      "condition": "social-anxiety",
+      "mechanism": "decentering"
+    },
+    {
+      "condition": "social-anxiety",
+      "mechanism": "social-connection"
+    },
+    {
+      "condition": "panic",
+      "mechanism": "exposure"
+    },
+    {
+      "condition": "panic",
+      "mechanism": "interoception"
+    },
+    {
+      "condition": "panic",
+      "mechanism": "belief-restructuring"
+    },
+    {
+      "condition": "ptsd",
+      "mechanism": "exposure"
+    },
+    {
+      "condition": "ptsd",
+      "mechanism": "reconsolidation"
+    },
+    {
+      "condition": "ptsd",
+      "mechanism": "emotional-processing"
+    },
+    {
+      "condition": "ptsd",
+      "mechanism": "narrative"
+    },
+    {
+      "condition": "ptsd",
+      "mechanism": "interoception"
+    },
+    {
+      "condition": "complex-trauma",
+      "mechanism": "secure-base"
+    },
+    {
+      "condition": "complex-trauma",
+      "mechanism": "emotion-regulation"
+    },
+    {
+      "condition": "complex-trauma",
+      "mechanism": "interoception"
+    },
+    {
+      "condition": "complex-trauma",
+      "mechanism": "self-compassion"
+    },
+    {
+      "condition": "complex-trauma",
+      "mechanism": "reconsolidation"
+    },
+    {
+      "condition": "anxious-attachment",
+      "mechanism": "secure-base"
+    },
+    {
+      "condition": "anxious-attachment",
+      "mechanism": "mentalizing"
+    },
+    {
+      "condition": "anxious-attachment",
+      "mechanism": "reconsolidation"
+    },
+    {
+      "condition": "anxious-attachment",
+      "mechanism": "self-compassion"
+    },
+    {
+      "condition": "anxious-attachment",
+      "mechanism": "emotion-regulation"
+    },
+    {
+      "condition": "dysregulation",
+      "mechanism": "emotion-regulation"
+    },
+    {
+      "condition": "dysregulation",
+      "mechanism": "mentalizing"
+    },
+    {
+      "condition": "dysregulation",
+      "mechanism": "secure-base"
+    },
+    {
+      "condition": "dysregulation",
+      "mechanism": "decentering"
+    },
+    {
+      "condition": "shame",
+      "mechanism": "self-compassion"
+    },
+    {
+      "condition": "shame",
+      "mechanism": "secure-base"
+    },
+    {
+      "condition": "shame",
+      "mechanism": "belief-restructuring"
+    },
+    {
+      "condition": "shame",
+      "mechanism": "social-connection"
+    },
+    {
+      "condition": "grief",
+      "mechanism": "emotional-processing"
+    },
+    {
+      "condition": "grief",
+      "mechanism": "narrative"
+    },
+    {
+      "condition": "grief",
+      "mechanism": "social-connection"
+    },
+    {
+      "condition": "grief",
+      "mechanism": "transcendent-frame"
+    },
+    {
+      "condition": "grief",
+      "mechanism": "values-action"
+    },
+    {
+      "condition": "addiction",
+      "mechanism": "motivation"
+    },
+    {
+      "condition": "addiction",
+      "mechanism": "non-clinging"
+    },
+    {
+      "condition": "addiction",
+      "mechanism": "emotion-regulation"
+    },
+    {
+      "condition": "addiction",
+      "mechanism": "social-connection"
+    },
+    {
+      "condition": "addiction",
+      "mechanism": "values-action"
+    },
+    {
+      "condition": "ocd",
+      "mechanism": "exposure"
+    },
+    {
+      "condition": "ocd",
+      "mechanism": "decentering"
+    },
+    {
+      "condition": "ocd",
+      "mechanism": "belief-restructuring"
+    },
+    {
+      "condition": "existential",
+      "mechanism": "transcendent-frame"
+    },
+    {
+      "condition": "existential",
+      "mechanism": "narrative"
+    },
+    {
+      "condition": "existential",
+      "mechanism": "values-action"
+    },
+    {
+      "condition": "existential",
+      "mechanism": "non-clinging"
+    },
+    {
+      "condition": "existential",
+      "mechanism": "social-connection"
+    },
+    {
+      "condition": "stress",
+      "mechanism": "interoception"
+    },
+    {
+      "condition": "stress",
+      "mechanism": "decentering"
+    },
+    {
+      "condition": "stress",
+      "mechanism": "emotion-regulation"
+    },
+    {
+      "condition": "stress",
+      "mechanism": "values-action"
+    },
+    {
+      "condition": "relationship",
+      "mechanism": "secure-base"
+    },
+    {
+      "condition": "relationship",
+      "mechanism": "emotional-processing"
+    },
+    {
+      "condition": "relationship",
+      "mechanism": "mentalizing"
+    },
+    {
+      "condition": "relationship",
+      "mechanism": "emotion-regulation"
+    },
+    {
+      "condition": "loneliness",
+      "mechanism": "social-connection"
+    },
+    {
+      "condition": "loneliness",
+      "mechanism": "belief-restructuring"
+    },
+    {
+      "condition": "loneliness",
+      "mechanism": "secure-base"
+    }
+  ],
+  "claims": [
+    {
+      "modality": "cbt",
+      "mechanism": "belief-restructuring",
+      "jargon": "cognitive restructuring",
+      "claim": "Testing catastrophic predictions against evidence reduces distress.",
+      "evidence": "mixed",
+      "note": "Long-running debate: symptoms often improve before cognitive change, and cognitive change does not reliably mediate outcomes.",
+      "refs": []
+    },
+    {
+      "modality": "cbt",
+      "mechanism": "exposure",
+      "jargon": "exposure and response prevention",
+      "claim": "Facing triggers without rituals or reassurance extinguishes fear.",
+      "evidence": "preliminary",
+      "note": "Exposure clearly works. Inhibitory learning as the specific mechanism is still being established.",
+      "refs": []
+    },
+    {
+      "modality": "ba",
+      "mechanism": "behavioral-activation",
+      "jargon": "activity scheduling",
+      "claim": "Increasing contact with rewarding activity lifts mood.",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": [
+        "Ekers et al. 2014, PLoS One"
+      ]
+    },
+    {
+      "modality": "tf-cbt",
+      "mechanism": "exposure",
+      "jargon": "imaginal and in-vivo exposure",
+      "claim": "Revisiting the trauma memory in a safe context lets fear habituate and new learning form.",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "tf-cbt",
+      "mechanism": "belief-restructuring",
+      "jargon": "stuck points",
+      "claim": "Correcting trauma-distorted beliefs (self-blame, 'the world is entirely dangerous') resolves PTSD.",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "emdr",
+      "mechanism": "reconsolidation",
+      "jargon": "adaptive information processing",
+      "claim": "Bilateral stimulation while the memory is active lets it be stored in a less distressing form.",
+      "evidence": "mixed",
+      "note": "Whether eye movements add anything beyond exposure is genuinely contested.",
+      "refs": []
+    },
+    {
+      "modality": "emdr",
+      "mechanism": "exposure",
+      "jargon": "holding the target memory",
+      "claim": "Brief, repeated contact with the memory reduces its charge.",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "act",
+      "mechanism": "decentering",
+      "jargon": "cognitive defusion",
+      "claim": "Seeing thoughts as words and pictures loosens their behavioral control.",
+      "evidence": "preliminary",
+      "note": "Psychological flexibility shows up as a mediator in several trials.",
+      "refs": []
+    },
+    {
+      "modality": "act",
+      "mechanism": "values-action",
+      "jargon": "values and committed action",
+      "claim": "Moving toward what matters, with discomfort in tow, rebuilds a livable life.",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "dbt",
+      "mechanism": "emotion-regulation",
+      "jargon": "emotion regulation and distress tolerance skills",
+      "claim": "Skills replace self-harm and frantic escape behaviors.",
+      "evidence": "preliminary",
+      "note": "Skills use partly mediated improvement in at least one trial.",
+      "refs": [
+        "Neacsiu, Rizvi & Linehan 2010, BRAT"
+      ]
+    },
+    {
+      "modality": "dbt",
+      "mechanism": "decentering",
+      "jargon": "wise mind / core mindfulness",
+      "claim": "Observing emotions without acting on them reduces impulsivity.",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "mbt",
+      "mechanism": "mentalizing",
+      "jargon": "restoring mentalizing under arousal",
+      "claim": "Rebuilding reflective capacity lets triggers be interpreted rather than reacted to.",
+      "evidence": "preliminary",
+      "note": "MBT works for BPD, but mentalizing as the mediator has mixed support.",
+      "refs": [
+        "Bateman & Fonagy 2009, Am J Psychiatry"
+      ]
+    },
+    {
+      "modality": "schema",
+      "mechanism": "secure-base",
+      "jargon": "limited reparenting",
+      "claim": "The therapist partly meets unmet childhood needs, which builds a 'healthy adult' mode.",
+      "evidence": "untested",
+      "note": "",
+      "refs": [
+        "Young, Klosko & Weishaar 2003"
+      ]
+    },
+    {
+      "modality": "schema",
+      "mechanism": "reconsolidation",
+      "jargon": "imagery rescripting",
+      "claim": "Re-entering a painful memory in imagery and changing what happens alters its emotional meaning.",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "schema",
+      "mechanism": "belief-restructuring",
+      "jargon": "schema challenging",
+      "claim": "Testing a schema against evidence weakens it.",
+      "evidence": "untested",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "psychodynamic",
+      "mechanism": "secure-base",
+      "jargon": "therapist as secure base",
+      "claim": "A consistent therapeutic relationship gets internalized as earned security.",
+      "evidence": "preliminary",
+      "note": "Attachment security tends to increase during therapy.",
+      "refs": [
+        "Bowlby 1988, A Secure Base",
+        "Taylor et al. 2015, Psychotherapy Research"
+      ]
+    },
+    {
+      "modality": "psychodynamic",
+      "mechanism": "mentalizing",
+      "jargon": "insight / working through",
+      "claim": "Seeing how past relationships shape present expectations loosens their grip.",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "psychodynamic",
+      "mechanism": "emotional-processing",
+      "jargon": "affect experiencing",
+      "claim": "Feeling warded-off emotion in session is curative.",
+      "evidence": "preliminary",
+      "note": "Therapist focus on affect is associated with better outcomes.",
+      "refs": [
+        "Diener, Hilsenroth & Weinberger 2007, Am J Psychiatry"
+      ]
+    },
+    {
+      "modality": "ipt",
+      "mechanism": "social-connection",
+      "jargon": "interpersonal inventory / role transitions",
+      "claim": "Repairing and rebuilding key relationships relieves depression.",
+      "evidence": "untested",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "ipt",
+      "mechanism": "emotional-processing",
+      "jargon": "facilitating mourning",
+      "claim": "Grieving a loss fully frees energy for new attachments.",
+      "evidence": "untested",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "eft",
+      "mechanism": "secure-base",
+      "jargon": "bonding events / softening",
+      "claim": "New accessible, responsive moments between partners revise attachment models.",
+      "evidence": "preliminary",
+      "note": "Softening events predict outcome in process studies.",
+      "refs": [
+        "Johnson 2004, The Practice of EFT",
+        "Wiebe & Johnson 2016, Psychotherapy Research"
+      ]
+    },
+    {
+      "modality": "eft",
+      "mechanism": "emotional-processing",
+      "jargon": "accessing primary emotion",
+      "claim": "Moving beneath anger to fear and longing changes the couple's cycle.",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "mi",
+      "mechanism": "motivation",
+      "jargon": "evoking change talk",
+      "claim": "People who argue for change themselves are more likely to change.",
+      "evidence": "mixed",
+      "note": "Change talk predicts outcome, but the effects are modest.",
+      "refs": [
+        "Magill et al. 2018, J Consult Clin Psychol"
+      ]
+    },
+    {
+      "modality": "cft",
+      "mechanism": "self-compassion",
+      "jargon": "soothing system / compassionate self",
+      "claim": "Training the affiliative system provides internal safety against shame.",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": [
+        "Gilbert 2010, Compassion Focused Therapy"
+      ]
+    },
+    {
+      "modality": "cft",
+      "mechanism": "secure-base",
+      "jargon": "compassionate other imagery",
+      "claim": "Imagining an ideal caring other builds a felt sense of security.",
+      "evidence": "preliminary",
+      "note": "Overlaps with security priming.",
+      "refs": []
+    },
+    {
+      "modality": "ifs",
+      "mechanism": "reconsolidation",
+      "jargon": "witnessing and unburdening an exile",
+      "claim": "A young part re-experiences the original wound with Self present and releases the 'burden'.",
+      "evidence": "untested",
+      "note": "Practitioners propose the reconsolidation mapping; nobody has demonstrated it.",
+      "refs": [
+        "Schwartz & Sweezy 2020, Internal Family Systems Therapy"
+      ]
+    },
+    {
+      "modality": "ifs",
+      "mechanism": "self-compassion",
+      "jargon": "Self-leadership",
+      "claim": "The core Self becomes the reliable caregiver for wounded parts.",
+      "evidence": "untested",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "ifs",
+      "mechanism": "decentering",
+      "jargon": "unblending from a part",
+      "claim": "Noticing 'a part of me feels this' creates space from overwhelming states.",
+      "evidence": "untested",
+      "note": "Structurally very close to defusion and decentering.",
+      "refs": []
+    },
+    {
+      "modality": "coherence",
+      "mechanism": "reconsolidation",
+      "jargon": "juxtaposition experience",
+      "claim": "Holding the old emotional truth and a vividly contradicting experience together erases the old learning.",
+      "evidence": "untested",
+      "note": "Human lab research on reconsolidation is itself mixed.",
+      "refs": [
+        "Ecker, Ticic & Hulley 2012, Unlocking the Emotional Brain"
+      ]
+    },
+    {
+      "modality": "narrative-therapy",
+      "mechanism": "narrative",
+      "jargon": "re-authoring",
+      "claim": "Thickening stories of resistance and competence replaces a problem-saturated identity.",
+      "evidence": "untested",
+      "note": "",
+      "refs": [
+        "White & Epston 1990, Narrative Means to Therapeutic Ends"
+      ]
+    },
+    {
+      "modality": "narrative-therapy",
+      "mechanism": "decentering",
+      "jargon": "externalizing the problem",
+      "claim": "The person is not the problem; the problem is the problem.",
+      "evidence": "untested",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "meaning-centered",
+      "mechanism": "values-action",
+      "jargon": "sources of meaning",
+      "claim": "Meaning found through creation, experience and attitude sustains people through suffering.",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": [
+        "Frankl 1946, Man's Search for Meaning"
+      ]
+    },
+    {
+      "modality": "meaning-centered",
+      "mechanism": "narrative",
+      "jargon": "legacy project",
+      "claim": "Seeing your life as a story that continues beyond you eases despair.",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "meaning-centered",
+      "mechanism": "transcendent-frame",
+      "jargon": "self-transcendence",
+      "claim": "Meaning is found by reaching beyond the self toward someone or something.",
+      "evidence": "untested",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "debriefing",
+      "mechanism": "emotional-processing",
+      "jargon": "ventilation of the incident",
+      "claim": "Retelling the event in detail soon afterward prevents PTSD.",
+      "evidence": "contradicted",
+      "note": "Single-session debriefing does not prevent PTSD and may increase it for some. Timing and readiness matter.",
+      "refs": [
+        "Rose, Bisson, Churchill & Wessely 2002, Cochrane Review"
+      ]
+    },
+    {
+      "modality": "mindfulness",
+      "mechanism": "decentering",
+      "jargon": "bare attention / non-identification",
+      "claim": "Watching thoughts arise and pass weakens their authority.",
+      "evidence": "preliminary",
+      "note": "Mindfulness and self-compassion appear as mediators in MBCT and MBSR studies.",
+      "refs": [
+        "Gu et al. 2015, Clin Psychol Rev"
+      ]
+    },
+    {
+      "modality": "mindfulness",
+      "mechanism": "interoception",
+      "jargon": "body scan",
+      "claim": "Steadier contact with the body lowers threat arousal.",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "mindfulness",
+      "mechanism": "emotion-regulation",
+      "jargon": "non-reactivity",
+      "claim": "Allowing emotions without reacting shortens their course.",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "metta",
+      "mechanism": "self-compassion",
+      "jargon": "metta toward oneself",
+      "claim": "Cultivating goodwill toward yourself builds an internal source of warmth.",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "metta",
+      "mechanism": "social-connection",
+      "jargon": "boundless goodwill",
+      "claim": "Wishing others well increases felt connection.",
+      "evidence": "preliminary",
+      "note": "Even brief loving-kindness practice increased social connectedness in the lab.",
+      "refs": [
+        "Hutcherson, Seppala & Gross 2008, Emotion"
+      ]
+    },
+    {
+      "modality": "metta",
+      "mechanism": "secure-base",
+      "jargon": "visualizing a benefactor",
+      "claim": "Imagining someone who loves you evokes felt security.",
+      "evidence": "preliminary",
+      "note": "Almost identical in structure to lab security priming.",
+      "refs": []
+    },
+    {
+      "modality": "buddhist-dharma",
+      "mechanism": "non-clinging",
+      "jargon": "seeing anicca, releasing tanha",
+      "claim": "Seeing that everything is impermanent ends the suffering caused by clinging.",
+      "evidence": "untested",
+      "note": "Buddhist 'non-attachment' is a different concept from attachment in psychology.",
+      "refs": []
+    },
+    {
+      "modality": "buddhist-dharma",
+      "mechanism": "decentering",
+      "jargon": "anatta (not-self)",
+      "claim": "Seeing that thoughts and feelings are not 'me' frees you from them.",
+      "evidence": "untested",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "yoga",
+      "mechanism": "interoception",
+      "jargon": "asana and breath",
+      "claim": "Moving mindfully through posture and breath restores a felt sense of safety in the body.",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "breathwork",
+      "mechanism": "interoception",
+      "jargon": "pranayama / resonance breathing",
+      "claim": "Slow breathing shifts the autonomic nervous system toward calm.",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "stoicism",
+      "mechanism": "belief-restructuring",
+      "jargon": "judging impressions",
+      "claim": "We are disturbed not by events but by our judgments about them.",
+      "evidence": "untested",
+      "note": "Not tested directly, but it is the ancestor of the cognitive model behind CBT.",
+      "refs": [
+        "Epictetus, Enchiridion 5"
+      ]
+    },
+    {
+      "modality": "stoicism",
+      "mechanism": "non-clinging",
+      "jargon": "dichotomy of control",
+      "claim": "What is not up to us cannot be held. Treat it as on loan.",
+      "evidence": "untested",
+      "note": "",
+      "refs": [
+        "Epictetus, Enchiridion 1 and 11"
+      ]
+    },
+    {
+      "modality": "stoicism",
+      "mechanism": "exposure",
+      "jargon": "premeditatio malorum",
+      "claim": "Rehearsing loss in advance reduces fear of it.",
+      "evidence": "untested",
+      "note": "Resembles imaginal exposure.",
+      "refs": [
+        "Seneca, Letters"
+      ]
+    },
+    {
+      "modality": "stoicism",
+      "mechanism": "values-action",
+      "jargon": "virtue as the only good",
+      "claim": "Acting well is fully within your control and enough for a good life.",
+      "evidence": "untested",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "theistic",
+      "mechanism": "secure-base",
+      "jargon": "God as safe haven",
+      "claim": "A relationship with an always-available loving God works as an attachment figure.",
+      "evidence": "preliminary",
+      "note": "Correlational support that God can function as an attachment figure.",
+      "refs": [
+        "Kirkpatrick 2005, Attachment, Evolution, and the Psychology of Religion"
+      ]
+    },
+    {
+      "modality": "theistic",
+      "mechanism": "transcendent-frame",
+      "jargon": "providence / eternal life",
+      "claim": "Being held within a larger order relativizes loss and fear.",
+      "evidence": "untested",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "theistic",
+      "mechanism": "social-connection",
+      "jargon": "congregation",
+      "claim": "A worshipping community supports its members.",
+      "evidence": "preliminary",
+      "note": "Religious attendance correlates with wellbeing, much of it through social ties.",
+      "refs": []
+    },
+    {
+      "modality": "confession",
+      "mechanism": "emotional-processing",
+      "jargon": "confession",
+      "claim": "Speaking a hidden wrong aloud releases its weight.",
+      "evidence": "untested",
+      "note": "Parallels disclosure research (see expressive writing).",
+      "refs": []
+    },
+    {
+      "modality": "confession",
+      "mechanism": "self-compassion",
+      "jargon": "absolution / forgiveness",
+      "claim": "Being forgiven makes self-forgiveness possible.",
+      "evidence": "untested",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "confession",
+      "mechanism": "social-connection",
+      "jargon": "reconciliation",
+      "claim": "Ritual repair restores your place in the community.",
+      "evidence": "untested",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "twelve-step",
+      "mechanism": "social-connection",
+      "jargon": "fellowship and sponsorship",
+      "claim": "A sober network and a sponsor sustain recovery.",
+      "evidence": "preliminary",
+      "note": "Change in social network is among the most consistent mediators of AA benefit.",
+      "refs": [
+        "Kelly 2017, Addiction"
+      ]
+    },
+    {
+      "modality": "twelve-step",
+      "mechanism": "transcendent-frame",
+      "jargon": "higher power / surrender",
+      "claim": "Surrendering to a higher power relieves the burden of self-will.",
+      "evidence": "mixed",
+      "note": "Spiritual change mediates some benefit, more so in severe cases.",
+      "refs": []
+    },
+    {
+      "modality": "twelve-step",
+      "mechanism": "motivation",
+      "jargon": "hitting bottom / step one",
+      "claim": "Admitting powerlessness is where change begins.",
+      "evidence": "untested",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "peer-support",
+      "mechanism": "social-connection",
+      "jargon": "shared experience",
+      "claim": "Being with people who've been there reduces isolation and stigma.",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "peer-support",
+      "mechanism": "belief-restructuring",
+      "jargon": "'me too'",
+      "claim": "Hearing others voice the same secret pain undercuts 'I'm uniquely broken'.",
+      "evidence": "untested",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "somatic",
+      "mechanism": "interoception",
+      "jargon": "titration / pendulation",
+      "claim": "Gently moving between activation and resource discharges stored threat responses.",
+      "evidence": "preliminary",
+      "note": "The polyvagal theory often used to explain it is scientifically contested.",
+      "refs": [
+        "Levine 1997, Waking the Tiger"
+      ]
+    },
+    {
+      "modality": "exercise",
+      "mechanism": "behavioral-activation",
+      "jargon": "mastery and pleasure",
+      "claim": "Doing something effortful and rewarding breaks inertia.",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "exercise",
+      "mechanism": "interoception",
+      "jargon": "arousal tolerance",
+      "claim": "Experiencing high arousal safely makes it less frightening.",
+      "evidence": "preliminary",
+      "note": "Also relevant to panic: interoceptive exposure.",
+      "refs": []
+    },
+    {
+      "modality": "expressive-writing",
+      "mechanism": "emotional-processing",
+      "jargon": "disclosure",
+      "claim": "Putting inhibited feelings into words reduces their physiological cost.",
+      "evidence": "mixed",
+      "note": "",
+      "refs": [
+        "Pennebaker 1997, Psychological Science"
+      ]
+    },
+    {
+      "modality": "expressive-writing",
+      "mechanism": "narrative",
+      "jargon": "constructing a coherent story",
+      "claim": "Increasing use of causal and insight words predicts benefit.",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "security-priming",
+      "mechanism": "secure-base",
+      "jargon": "security priming",
+      "claim": "Briefly activating images of a caring figure reduces defensiveness and increases compassion.",
+      "evidence": "supported",
+      "note": "A robust but short-lived lab effect.",
+      "refs": [
+        "Mikulincer & Shaver 2016, Attachment in Adulthood"
+      ]
+    },
+    {
+      "modality": "psychedelic",
+      "mechanism": "reconsolidation",
+      "jargon": "reopening a critical period",
+      "claim": "The drug state reopens emotional plasticity so old learning can be revised.",
+      "evidence": "preliminary",
+      "note": "Animal data support plasticity. Human mechanism studies are early.",
+      "refs": []
+    },
+    {
+      "modality": "psychedelic",
+      "mechanism": "decentering",
+      "jargon": "ego dissolution",
+      "claim": "A temporary loosening of the self-model reduces rigid self-focused thinking.",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "psychedelic",
+      "mechanism": "transcendent-frame",
+      "jargon": "mystical experience",
+      "claim": "A sense of unity and sacredness reorients people toward meaning.",
+      "evidence": "preliminary",
+      "note": "Mystical-experience scores correlate with outcomes in several trials.",
+      "refs": []
+    },
+    {
+      "modality": "psychedelic",
+      "mechanism": "emotional-processing",
+      "jargon": "emotional breakthrough",
+      "claim": "Avoided emotions surface and are felt through.",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "shamanic",
+      "mechanism": "transcendent-frame",
+      "jargon": "soul retrieval",
+      "claim": "A lost fragment of self is returned through ritual, restoring wholeness.",
+      "evidence": "untested",
+      "note": "'Soul loss' maps loosely onto dissociation.",
+      "refs": [
+        "Ingerman 1991, Soul Retrieval"
+      ]
+    },
+    {
+      "modality": "shamanic",
+      "mechanism": "social-connection",
+      "jargon": "community ceremony",
+      "claim": "Healing is witnessed and held by the community.",
+      "evidence": "untested",
+      "note": "Ritual, community and expectancy are plausible active ingredients.",
+      "refs": []
+    },
+    {
+      "modality": "shamanic",
+      "mechanism": "reconsolidation",
+      "jargon": "journeying back to the wound",
+      "claim": "Symbolically revisiting the loss in an altered state transforms it.",
+      "evidence": "untested",
+      "note": "A speculative mapping.",
+      "refs": []
+    }
+  ],
+  "efficacy": [
+    {
+      "modality": "cbt",
+      "condition": "depression",
+      "evidence": "supported",
+      "note": "",
+      "refs": [
+        "Cuijpers et al., Metapsy database"
+      ]
+    },
+    {
+      "modality": "ba",
+      "condition": "depression",
+      "evidence": "supported",
+      "note": "About as effective as full CBT.",
+      "refs": [
+        "Ekers et al. 2014, PLoS One"
+      ]
+    },
+    {
+      "modality": "ipt",
+      "condition": "depression",
+      "evidence": "supported",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "psychodynamic",
+      "condition": "depression",
+      "evidence": "supported",
+      "note": "Short-term psychodynamic therapy.",
+      "refs": [
+        "Driessen et al. 2015, Clin Psychol Rev"
+      ]
+    },
+    {
+      "modality": "mindfulness",
+      "condition": "depression",
+      "evidence": "supported",
+      "note": "MBCT, mainly for preventing relapse.",
+      "refs": [
+        "Kuyken et al. 2016, JAMA Psychiatry"
+      ]
+    },
+    {
+      "modality": "exercise",
+      "condition": "depression",
+      "evidence": "supported",
+      "note": "Walking, jogging, yoga and strength training all helped.",
+      "refs": [
+        "Noetel et al. 2024, BMJ"
+      ]
+    },
+    {
+      "modality": "act",
+      "condition": "depression",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "yoga",
+      "condition": "depression",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "psychedelic",
+      "condition": "depression",
+      "evidence": "mixed",
+      "note": "Psilocybin trials are promising but mixed. Blinding is a major problem.",
+      "refs": [
+        "Carhart-Harris et al. 2021, NEJM",
+        "Goodwin et al. 2022, NEJM"
+      ]
+    },
+    {
+      "modality": "cft",
+      "condition": "depression",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "expressive-writing",
+      "condition": "depression",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "metta",
+      "condition": "depression",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "theistic",
+      "condition": "depression",
+      "evidence": "preliminary",
+      "note": "Religiously integrated CBT performs similarly to standard CBT.",
+      "refs": []
+    },
+    {
+      "modality": "peer-support",
+      "condition": "depression",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "cbt",
+      "condition": "gad",
+      "evidence": "supported",
+      "note": "",
+      "refs": [
+        "Hofmann et al. 2012, Cognit Ther Res"
+      ]
+    },
+    {
+      "modality": "mindfulness",
+      "condition": "gad",
+      "evidence": "supported",
+      "note": "MBSR was non-inferior to escitalopram for anxiety disorders.",
+      "refs": [
+        "Hoge et al. 2023, JAMA Psychiatry"
+      ]
+    },
+    {
+      "modality": "act",
+      "condition": "gad",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "psychodynamic",
+      "condition": "gad",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "yoga",
+      "condition": "gad",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "breathwork",
+      "condition": "gad",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "exercise",
+      "condition": "gad",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "stoicism",
+      "condition": "gad",
+      "evidence": "untested",
+      "note": "Only indirectly tested, through CBT.",
+      "refs": []
+    },
+    {
+      "modality": "cbt",
+      "condition": "social-anxiety",
+      "evidence": "supported",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "psychodynamic",
+      "condition": "social-anxiety",
+      "evidence": "mixed",
+      "note": "Effective, but less so than CBT in the largest trial.",
+      "refs": [
+        "Leichsenring et al. 2013, Am J Psychiatry"
+      ]
+    },
+    {
+      "modality": "mindfulness",
+      "condition": "social-anxiety",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "act",
+      "condition": "social-anxiety",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "cbt",
+      "condition": "panic",
+      "evidence": "supported",
+      "note": "Includes interoceptive exposure.",
+      "refs": []
+    },
+    {
+      "modality": "psychodynamic",
+      "condition": "panic",
+      "evidence": "mixed",
+      "note": "Panic-focused psychodynamic psychotherapy.",
+      "refs": [
+        "Milrod et al. 2007, Am J Psychiatry"
+      ]
+    },
+    {
+      "modality": "breathwork",
+      "condition": "panic",
+      "evidence": "preliminary",
+      "note": "Capnometry-assisted breathing training.",
+      "refs": []
+    },
+    {
+      "modality": "exercise",
+      "condition": "panic",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "tf-cbt",
+      "condition": "ptsd",
+      "evidence": "supported",
+      "note": "PE and CPT are first-line in most guidelines.",
+      "refs": [
+        "Cusack et al. 2016, Clin Psychol Rev"
+      ]
+    },
+    {
+      "modality": "emdr",
+      "condition": "ptsd",
+      "evidence": "supported",
+      "note": "",
+      "refs": [
+        "Cusack et al. 2016, Clin Psychol Rev"
+      ]
+    },
+    {
+      "modality": "psychedelic",
+      "condition": "ptsd",
+      "evidence": "mixed",
+      "note": "MDMA phase 3 trials were positive, but the FDA declined approval in 2024 over trial-conduct and blinding concerns.",
+      "refs": [
+        "Mitchell et al. 2021, Nature Medicine"
+      ]
+    },
+    {
+      "modality": "debriefing",
+      "condition": "ptsd",
+      "evidence": "contradicted",
+      "note": "Does not prevent PTSD and may worsen it.",
+      "refs": [
+        "Rose et al. 2002, Cochrane Review"
+      ]
+    },
+    {
+      "modality": "yoga",
+      "condition": "ptsd",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": [
+        "van der Kolk et al. 2014, J Clin Psychiatry"
+      ]
+    },
+    {
+      "modality": "somatic",
+      "condition": "ptsd",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "mindfulness",
+      "condition": "ptsd",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "expressive-writing",
+      "condition": "ptsd",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "ifs",
+      "condition": "ptsd",
+      "evidence": "preliminary",
+      "note": "A single small uncontrolled pilot.",
+      "refs": [
+        "Hodgdon et al. 2021, J Aggression Maltreatment & Trauma"
+      ]
+    },
+    {
+      "modality": "dbt",
+      "condition": "complex-trauma",
+      "evidence": "supported",
+      "note": "DBT-PTSD beat CPT for childhood abuse–related PTSD.",
+      "refs": [
+        "Bohus et al. 2020, JAMA Psychiatry"
+      ]
+    },
+    {
+      "modality": "tf-cbt",
+      "condition": "complex-trauma",
+      "evidence": "mixed",
+      "note": "Debate over whether a skills phase (e.g. STAIR) should come first.",
+      "refs": [
+        "Cloitre et al. 2010, Am J Psychiatry"
+      ]
+    },
+    {
+      "modality": "emdr",
+      "condition": "complex-trauma",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "schema",
+      "condition": "complex-trauma",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "ifs",
+      "condition": "complex-trauma",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "somatic",
+      "condition": "complex-trauma",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "psychodynamic",
+      "condition": "complex-trauma",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "yoga",
+      "condition": "complex-trauma",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "eft",
+      "condition": "anxious-attachment",
+      "evidence": "preliminary",
+      "note": "Attachment anxiety decreases in small studies.",
+      "refs": [
+        "Wiebe & Johnson 2016, Psychotherapy Research"
+      ]
+    },
+    {
+      "modality": "schema",
+      "condition": "anxious-attachment",
+      "evidence": "mixed",
+      "note": "Supported for BPD. Not isolated for the abandonment schema.",
+      "refs": [
+        "Giesen-Bloo et al. 2006, Arch Gen Psychiatry"
+      ]
+    },
+    {
+      "modality": "mbt",
+      "condition": "anxious-attachment",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "psychodynamic",
+      "condition": "anxious-attachment",
+      "evidence": "preliminary",
+      "note": "Security increases over therapy. Attachment anxiety predicts poorer outcomes in general.",
+      "refs": [
+        "Levy et al. 2018, J Clin Psychol"
+      ]
+    },
+    {
+      "modality": "dbt",
+      "condition": "anxious-attachment",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "cft",
+      "condition": "anxious-attachment",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "mindfulness",
+      "condition": "anxious-attachment",
+      "evidence": "preliminary",
+      "note": "Mostly correlational.",
+      "refs": []
+    },
+    {
+      "modality": "metta",
+      "condition": "anxious-attachment",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "security-priming",
+      "condition": "anxious-attachment",
+      "evidence": "preliminary",
+      "note": "Lab effects only. Whether they last is untested.",
+      "refs": []
+    },
+    {
+      "modality": "theistic",
+      "condition": "anxious-attachment",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "psychedelic",
+      "condition": "anxious-attachment",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "ifs",
+      "condition": "anxious-attachment",
+      "evidence": "untested",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "coherence",
+      "condition": "anxious-attachment",
+      "evidence": "untested",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "dbt",
+      "condition": "dysregulation",
+      "evidence": "supported",
+      "note": "",
+      "refs": [
+        "Linehan et al. 2006, Arch Gen Psychiatry"
+      ]
+    },
+    {
+      "modality": "mbt",
+      "condition": "dysregulation",
+      "evidence": "supported",
+      "note": "",
+      "refs": [
+        "Bateman & Fonagy 2009, Am J Psychiatry"
+      ]
+    },
+    {
+      "modality": "schema",
+      "condition": "dysregulation",
+      "evidence": "supported",
+      "note": "",
+      "refs": [
+        "Giesen-Bloo et al. 2006, Arch Gen Psychiatry"
+      ]
+    },
+    {
+      "modality": "psychodynamic",
+      "condition": "dysregulation",
+      "evidence": "mixed",
+      "note": "Transference-focused psychotherapy.",
+      "refs": []
+    },
+    {
+      "modality": "mindfulness",
+      "condition": "dysregulation",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "cft",
+      "condition": "shame",
+      "evidence": "preliminary",
+      "note": "Promising but early.",
+      "refs": [
+        "Leaviss & Uttley 2015, Psychol Med"
+      ]
+    },
+    {
+      "modality": "metta",
+      "condition": "shame",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "act",
+      "condition": "shame",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "schema",
+      "condition": "shame",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "peer-support",
+      "condition": "shame",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "ifs",
+      "condition": "shame",
+      "evidence": "untested",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "confession",
+      "condition": "shame",
+      "evidence": "untested",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "cbt",
+      "condition": "grief",
+      "evidence": "supported",
+      "note": "For prolonged grief. Includes grief-focused exposure.",
+      "refs": [
+        "Boelen et al. 2007, J Consult Clin Psychol"
+      ]
+    },
+    {
+      "modality": "ipt",
+      "condition": "grief",
+      "evidence": "mixed",
+      "note": "Outperformed by complicated grief treatment.",
+      "refs": [
+        "Shear et al. 2005, JAMA"
+      ]
+    },
+    {
+      "modality": "peer-support",
+      "condition": "grief",
+      "evidence": "mixed",
+      "note": "Little benefit for normal grief, which usually resolves by itself.",
+      "refs": []
+    },
+    {
+      "modality": "expressive-writing",
+      "condition": "grief",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "meaning-centered",
+      "condition": "grief",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "theistic",
+      "condition": "grief",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "stoicism",
+      "condition": "grief",
+      "evidence": "untested",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "shamanic",
+      "condition": "grief",
+      "evidence": "untested",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "mi",
+      "condition": "addiction",
+      "evidence": "supported",
+      "note": "",
+      "refs": [
+        "Lundahl et al. 2010, Res Soc Work Pract"
+      ]
+    },
+    {
+      "modality": "cbt",
+      "condition": "addiction",
+      "evidence": "supported",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "twelve-step",
+      "condition": "addiction",
+      "evidence": "supported",
+      "note": "For alcohol, AA and twelve-step facilitation beat other treatments on abstinence.",
+      "refs": [
+        "Kelly, Humphreys & Ferri 2020, Cochrane Review"
+      ]
+    },
+    {
+      "modality": "mindfulness",
+      "condition": "addiction",
+      "evidence": "mixed",
+      "note": "Mindfulness-based relapse prevention (MBRP).",
+      "refs": []
+    },
+    {
+      "modality": "psychedelic",
+      "condition": "addiction",
+      "evidence": "preliminary",
+      "note": "Psilocybin reduced heavy drinking in one RCT.",
+      "refs": [
+        "Bogenschutz et al. 2022, JAMA Psychiatry"
+      ]
+    },
+    {
+      "modality": "exercise",
+      "condition": "addiction",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "act",
+      "condition": "addiction",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "theistic",
+      "condition": "addiction",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "buddhist-dharma",
+      "condition": "addiction",
+      "evidence": "untested",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "shamanic",
+      "condition": "addiction",
+      "evidence": "untested",
+      "note": "Ayahuasca ceremony research is observational.",
+      "refs": []
+    },
+    {
+      "modality": "cbt",
+      "condition": "ocd",
+      "evidence": "supported",
+      "note": "ERP is the first-line treatment.",
+      "refs": []
+    },
+    {
+      "modality": "act",
+      "condition": "ocd",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "mindfulness",
+      "condition": "ocd",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "psychedelic",
+      "condition": "ocd",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "meaning-centered",
+      "condition": "existential",
+      "evidence": "supported",
+      "note": "Several RCTs in advanced cancer.",
+      "refs": [
+        "Breitbart et al. 2015, J Clin Oncol"
+      ]
+    },
+    {
+      "modality": "psychedelic",
+      "condition": "existential",
+      "evidence": "preliminary",
+      "note": "Large single-dose effects on cancer-related distress in two small RCTs.",
+      "refs": [
+        "Griffiths et al. 2016, J Psychopharmacol",
+        "Ross et al. 2016, J Psychopharmacol"
+      ]
+    },
+    {
+      "modality": "mindfulness",
+      "condition": "existential",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "act",
+      "condition": "existential",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "theistic",
+      "condition": "existential",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "stoicism",
+      "condition": "existential",
+      "evidence": "untested",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "buddhist-dharma",
+      "condition": "existential",
+      "evidence": "untested",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "shamanic",
+      "condition": "existential",
+      "evidence": "untested",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "mindfulness",
+      "condition": "stress",
+      "evidence": "supported",
+      "note": "MBSR was designed for this.",
+      "refs": []
+    },
+    {
+      "modality": "yoga",
+      "condition": "stress",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "exercise",
+      "condition": "stress",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "breathwork",
+      "condition": "stress",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "cbt",
+      "condition": "stress",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "act",
+      "condition": "stress",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "stoicism",
+      "condition": "stress",
+      "evidence": "untested",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "eft",
+      "condition": "relationship",
+      "evidence": "supported",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "cbt",
+      "condition": "relationship",
+      "evidence": "supported",
+      "note": "Behavioral and integrative behavioral couple therapy.",
+      "refs": []
+    },
+    {
+      "modality": "psychodynamic",
+      "condition": "relationship",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "mindfulness",
+      "condition": "relationship",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "cbt",
+      "condition": "loneliness",
+      "evidence": "mixed",
+      "note": "Targeting biased social cognition worked best among loneliness interventions.",
+      "refs": [
+        "Masi et al. 2011, Pers Soc Psychol Rev"
+      ]
+    },
+    {
+      "modality": "peer-support",
+      "condition": "loneliness",
+      "evidence": "mixed",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "mindfulness",
+      "condition": "loneliness",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": [
+        "Lindsay et al. 2019, PNAS"
+      ]
+    },
+    {
+      "modality": "metta",
+      "condition": "loneliness",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    },
+    {
+      "modality": "theistic",
+      "condition": "loneliness",
+      "evidence": "preliminary",
+      "note": "",
+      "refs": []
+    }
+  ]
+}

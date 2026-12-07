@@ -5,7 +5,7 @@
   "description": "Many Ways Through: a map of the ways humans relieve suffering, and a guide to finding yours. Static site, no dependencies.",
   "homepage": "https://manywaysthrough.com",
   "scripts": {
-    "build": "rm -rf dist && mkdir -p dist/data && cp index.html path.html about.html icon.svg theme.css sky.js recommend.js dist/ && cp -R fonts vendor dist/ && cp data/map.json dist/data/",
+    "build": "rm -rf dist && mkdir -p dist/data && cp index.html path.html about.html icon.svg favicon.ico apple-touch-icon.png theme.css sky.js recommend.js dist/ && cp -R fonts vendor dist/ && cp data/map.json dist/data/",
     "test": "node test_recommend.mjs && python3 check.py"
   }
 }

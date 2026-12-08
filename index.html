@@ -349,7 +349,7 @@ fetch('data/map.json', { cache: 'no-store' }).then(r => r.json()).then(data => {
       <div class="kicker">${tradLabel(m.tradition)}${cap(m.tradition)}, ${esc(m.era)}</div>
       <p>${esc(m.summary)}</p>
       ${full('therapy', id)}
-      ${m.cautions.map(c => `<div class="caution"><b>${CAUTION_IF[c.if]}:</b> ${esc(c.text)}</div>`).join('')}
+      ${m.cautions.map(c => `<div class="caution">${c.if ? `<b>${CAUTION_IF[c.if]}:</b> ` : ''}${esc(c.text)}</div>`).join('')}
       ${tryIt(data.practices.filter(p => p.from === id), () => '')}
       ${m.find ? `<p><a class="plink" href="${esc(m.find)}" target="_blank" rel="noopener">${m.fit.how.includes('pro') ? 'Find a practitioner' : 'Get started'}</a></p>` : ''}
       <h3>Does it help?</h3>

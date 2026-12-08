@@ -157,7 +157,7 @@ for (const m of modalities) {
     h1: m.name,
     kicker: `${trad(m.tradition)}${cap(m.tradition)}, ${esc(m.era)}`,
     body: `<p class="lede">${esc(m.summary)}</p>
-${m.cautions.map(c => `<p class="caution"><b>${CAUTION_IF[c.if]}:</b> ${esc(c.text)}</p>`).join('')}
+${m.cautions.map(c => `<p class="caution">${c.if ? `<b>${CAUTION_IF[c.if]}:</b> ` : ''}${esc(c.text)}</p>`).join('')}
 <div class="cta">${m.find ? `<a class="btn" href="${esc(m.find)}" rel="noopener">${m.fit.how.includes('pro') ? 'Find a practitioner' : 'Get started'}</a>` : ''}<a href="/#${m.id}">See it on the map</a></div>
 ${ps.length ? `<h2>Try it yourself</h2>${practiceRows(ps)}` : ''}
 <h2>Does it help?</h2>
@@ -184,6 +184,7 @@ for (const p of practices) {
 <ol class="steps">${p.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>
 ${p.tips?.length ? `<h2>Tips</h2><ul>${p.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}
 ${p.stop_if ? `<h2>When to stop</h2><p class="caution">${esc(p.stop_if)}</p>` : ''}
+${p.refs?.length ? `<h2>Research</h2>${p.refs.map(r => `<p class="note">${esc(r)}</p>`).join('')}` : ''}
 <h2>Related</h2>
 <div class="chips">${practices.filter(x => x.id !== p.id && x.mechanism === p.mechanism).map(x => a(x.id)).join('')}</div>`,
   }));

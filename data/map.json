@@ -952,6 +952,26 @@
           "text": "Ceremonies sometimes involve psychoactive plants. Not advised with a history of psychosis or bipolar disorder."
         }
       ]
+    },
+    {
+      "id": "hooponopono",
+      "name": "Hoʻoponopono",
+      "tradition": "indigenous",
+      "era": "traditional / 1976–",
+      "summary": "A Native Hawaiian practice of making things right (pono). Traditionally a family gathering, led by an elder, to resolve conflict through honest talk, apology, forgiveness and release. A modern self-practice, adapted by Morrnah Simeona, repeats four phrases: I'm sorry, please forgive me, thank you, I love you.",
+      "fit": {
+        "how": [
+          "self",
+          "group"
+        ],
+        "style": [
+          "spiritual",
+          "talk"
+        ],
+        "spiritual": true,
+        "cost": 0
+      },
+      "cautions": []
     }
   ],
   "targets": [
@@ -2159,6 +2179,28 @@
       "refs": [],
       "sourced": true,
       "confidence": "high"
+    },
+    {
+      "modality": "hooponopono",
+      "mechanism": "self-compassion",
+      "jargon": "cleaning, with four phrases",
+      "claim": "Repeating apology, forgiveness, gratitude and love toward yourself releases guilt and self-blame.",
+      "evidence": "untested",
+      "note": "Our PubMed search (December 2026) found no studies of hoʻoponopono.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "medium"
+    },
+    {
+      "modality": "hooponopono",
+      "mechanism": "social-connection",
+      "jargon": "pono, right relationship",
+      "claim": "Talking a hurt through to forgiveness, with family, restores belonging.",
+      "evidence": "untested",
+      "note": "Our PubMed search (December 2026) found no studies of hoʻoponopono.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "medium"
     }
   ],
   "efficacy": [
@@ -3527,6 +3569,24 @@
       ],
       "sourced": true,
       "confidence": "medium"
+    },
+    {
+      "modality": "hooponopono",
+      "condition": "shame",
+      "evidence": "untested",
+      "note": "Our PubMed search (December 2026) found no studies of hoʻoponopono.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "medium"
+    },
+    {
+      "modality": "hooponopono",
+      "condition": "relationship",
+      "evidence": "untested",
+      "note": "Our PubMed search (December 2026) found no studies of hoʻoponopono.",
+      "refs": [],
+      "sourced": true,
+      "confidence": "medium"
     }
   ],
   "practices": [
@@ -4569,6 +4629,63 @@
         "Sharing a memory with someone else who knew them can be powerful."
       ],
       "stop_if": "If the loss was sudden, violent or traumatic, or this leaves you feeling hopeless or unsafe, stop and reach out to a grief counselor, a trusted person, or a crisis line rather than continuing alone."
+    },
+    {
+      "id": "cyclic-sighing",
+      "mechanism": "interoception",
+      "from": "breathwork",
+      "title": "Cyclic sighing",
+      "minutes": 5,
+      "why": "A long, slow exhale is the body's fastest built-in brake. Cyclic sighing doubles the inhale to fully open the lungs, then lets it all go in a long sigh. In a 2023 Stanford trial, five minutes a day for a month lifted mood and slowed breathing more than the same time spent in mindfulness meditation, and smaller studies found a single minute eased anxiety in the moment.",
+      "steps": [
+        "Sit or lie down, and let your shoulders drop.",
+        "Breathe in through your nose until your lungs feel nearly full.",
+        "Without breathing out, take one more short sip of air through your nose to top them up.",
+        "Now let it all go through your mouth in a long, slow, unhurried sigh, longer than both breaths in.",
+        "Keep repeating at an easy pace. If you feel lightheaded, slow down or breathe normally for a moment."
+      ],
+      "guide": {
+        "type": "breath",
+        "in": 2,
+        "in2": 1,
+        "hold": 0,
+        "out": 6,
+        "minutes": 5
+      },
+      "tips": [
+        "Even one minute helps when you're caught in a wave of anxiety. Five minutes a day is what was studied for lasting changes in mood.",
+        "The exhale is what matters. Let it be slow and complete, like letting air out of a balloon, not a forced push."
+      ],
+      "stop_if": "If you feel dizzy, tingly or short of breath, stop and breathe normally. Slow breathing is low-risk, but if you have a heart or lung condition, check with your doctor first.",
+      "refs": [
+        "Brief structured respiration practices enhance mood and reduce physiological arousal. Cell Rep Med 2023. doi:10.1016/j.xcrm.2022.100895",
+        "Simply breathing anxiety away? A pilot, just-in-time ecological momentary intervention study of one-minute cyclic sighing versus box breathing as tools for acute anxiety reduction and attention promotion in real life. Anxiety Stress Coping 2026. doi:10.1080/10615806.2026.2659809",
+        "Cyclic sighing in the clinic waiting room may decrease pain: results from a pilot randomized controlled trial. J Behav Med 2025. doi:10.1007/s10865-024-00548-5"
+      ]
+    },
+    {
+      "id": "four-phrases",
+      "mechanism": "self-compassion",
+      "from": "hooponopono",
+      "title": "The four phrases",
+      "minutes": 8,
+      "why": "The modern form of hoʻoponopono asks you to take whatever is weighing on you, a conflict, a regret, a hard feeling, and meet it with four simple phrases. It doesn't require you to figure anything out. Many people find the repetition softens blame, including the blame they carry toward themselves.",
+      "steps": [
+        "Sit comfortably and bring to mind one thing that's weighing on you: a person, a regret, or a feeling you're tired of carrying.",
+        "Let yourself feel it, just a little. You don't need to explain it or fix it.",
+        "Quietly say: I'm sorry. Please forgive me. Thank you. I love you. Say it to the situation, to the other person, to yourself, or to whatever you hold sacred.",
+        "Keep repeating the four phrases slowly, letting each one land before the next.",
+        "Notice what has changed in your body. Then let the phrases go and rest."
+      ],
+      "guide": {
+        "type": "timer",
+        "minutes": 6
+      },
+      "tips": [
+        "You don't have to believe the words for them to work on you. Just say them.",
+        "This is a modern, simplified form. The traditional practice is a family process led by an elder, and it carries more than four phrases can hold."
+      ],
+      "stop_if": "If old hurt grows past what you can sit with, open your eyes, look around the room, and come back to it another day."
     }
   ]
 }

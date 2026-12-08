@@ -122,6 +122,11 @@
   .pl-body p { font: 400 18px/1.55 var(--serif); margin: 0 0 14px; }
   .pl-step { font: 400 clamp(24px, 3.2vw, 31px)/1.4 var(--serif); max-width: 30ch; }
   .pl-foot { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+  .pl-right { display: flex; gap: 16px; align-items: baseline; }
+  .pl-right .quiet { font-size: 13px; }
+  .pl-prog { height: 2px; max-width: 30ch; margin-top: 30px; border-radius: 2px; background: var(--rule); overflow: hidden; }
+  .pl-prog i { display: block; height: 100%; width: 0; background: var(--ink-soft); transition-property: width; transition-timing-function: linear; }
+  .pl-hint { font: 400 14px/1.5 var(--sans) !important; color: var(--ink-soft); margin-top: 18px !important; }
   .pl details { font: 400 14px/1.5 var(--sans); color: var(--ink-soft); margin: 4px 0 14px; }
   .pl summary { cursor: pointer; color: var(--ink); }
   .pl .stop { font: 400 14px/1.5 var(--sans); border-left: 2px solid var(--sun); padding-left: 12px; margin: 6px 0 16px; }
@@ -426,72 +431,116 @@ function scale(id, label, value) {
     <div class="ends"><span>0, calm</span><span>10, overwhelming</span></div></div>`;
 }
 
+// The voice is the browser's built-in speech, so nothing leaves the device. Steps move on by themselves,
+// so once a practice starts the only thing to attend to is the voice.
+const SOUND = 'beinghuman:sound';
+const synth = window.speechSynthesis;
+synth?.getVoices(); // some browsers load voices lazily
+let soundOn = (() => { try { return localStorage.getItem(SOUND) !== 'off'; } catch { return true; } })();
+let audio = null; // created on a click, because browsers block sound that starts on its own
+let utter = null; // keep a reference: Chrome can drop onend for utterances it has garbage-collected
+const readMs = t => t.split(/\s+/).length * 420;
+function bestVoice() {
+  // On-device voices only: some browsers' network voices send the text to a server.
+  const vs = (synth?.getVoices() || []).filter(v => v.lang.startsWith('en') && v.localService);
+  return vs.find(v => /premium|enhanced|natural|neural/i.test(v.name)) || vs.find(v => /samantha|ava|daniel|moira|karen/i.test(v.name)) || vs[0];
+}
+function say(text) {
+  return new Promise(done => {
+    const voice = soundOn && bestVoice();
+    if (!voice) return setTimeout(done, readMs(text)); // no on-device voice: allow time to read instead
+    synth.cancel();
+    utter = new SpeechSynthesisUtterance(text);
+    utter.voice = voice; utter.rate = .9;
+    const fallback = setTimeout(done, readMs(text) * 2 + 2000); // in case onend never fires
+    utter.onend = utter.onerror = () => { clearTimeout(fallback); done(); };
+    synth.speak(utter);
+  });
+}
+function tone(hz, vol = .06) {
+  if (!soundOn || !audio) return;
+  const o = audio.createOscillator(), g = audio.createGain(), t = audio.currentTime;
+  o.frequency.value = hz; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + .08); g.gain.exponentialRampToValueAtTime(.0001, t + 1.6);
+  o.connect(g).connect(audio.destination); o.start(t); o.stop(t + 1.7);
+}
+
 function openPlayer(p) {
   const dlg = document.getElementById('player');
-  const src = byId[p.from];
-  const screens = ['intro', ...p.steps.map((_, k) => k), ...(p.guide.type !== 'steps' ? ['guide'] : []), 'after', 'done'];
-  let s = 0, before = 5, after = 5, cleanup = null;
+  const src = byId[p.from], g = p.guide, n = p.steps.length;
+  const screens = ['intro', ...p.steps.map((_, k) => k), ...(g.type === 'breath' ? ['guide'] : []), 'after', 'done'];
+  // Silence after each spoken step, spread so the whole practice fills its time. Breath steps are only setup.
+  const total = g.type === 'breath' ? 0 : (g.minutes || p.minutes) * 60;
+  const dwell = Math.max(g.type === 'breath' ? 3 : 6, (total - p.steps.reduce((a, t) => a + readMs(t) / 1000, 0)) / n);
+  let s = 0, before = 5, after = 5, cleanup = null, paused = false, breathLeft = null, token = 0;
 
   const frame = (top, body, foot) => `<div class="pl"><div class="pl-top">${top}</div><div class="pl-body">${body}</div><div class="pl-foot">${foot}</div></div>`;
   const back = `<button class="quiet" data-nav="-1">Back</button>`;
   const next = (label = 'Next') => `<button class="btn" data-nav="1" autofocus>${label}</button>`;
   const fromLine = `<span><span class="trad" style="background:${TRADITION[src.tradition]}"></span>${esc(p.title)}, from ${esc(src.name)}</span>`;
+  const soundBtn = () => synth || window.AudioContext ? `<button class="quiet" data-sound aria-pressed="${soundOn}">${soundOn ? 'Voice on' : 'Voice off'}</button>` : '';
+  const top = extra => `${fromLine}<span class="pl-right">${extra}${soundBtn()}</span>`;
+  const controls = () => `${back}<button class="btn" data-pause autofocus>${paused ? 'Resume' : 'Pause'}</button><button class="quiet" data-nav="1">Skip</button>`;
   const close = `<button class="quiet" data-close>Close</button>`;
+  const go = d => { s = Math.max(0, s + d); paused = false; breathLeft = null; render(); };
 
-  function breathing(body) {
-    const g = p.guide, phases = [['Breathe in', g.in, 1], ['Hold', g.hold, 1], ['Breathe out', g.out, .5], ['Hold', g.hold2 || 0, .5]].filter(x => x[1] > 0);
+  function breathing(body, my) {
+    const phases = [['Breathe in', g.in, g.in2 ? .82 : 1, 440], ['And a little more', g.in2 || 0, 1, 494], ['Hold', g.hold || 0, 1, 0],
+                    [g.in2 ? 'Long sigh out' : 'Breathe out', g.out, .5, 330], ['Hold', g.hold2 || 0, .5, 0]].filter(x => x[1] > 0);
     const pacer = body.querySelector('.pacer'), label = body.querySelector('.phase'), rem = body.querySelector('.remaining');
-    let left = g.minutes * 60, i = 0, t1, t2;
+    let i = 0, t1, t2;
+    breathLeft ??= g.minutes * 60;
+    rem.textContent = `${mmss(breathLeft)} left`;
+    if (paused) { label.textContent = 'Paused'; return () => {}; }
     const step = () => {
-      const [name, sec, sc] = phases[i % phases.length];
+      if (my !== token) return;
+      const [name, sec, sc, hz] = phases[i % phases.length];
       label.textContent = name;
       if (!reduceMotion) { pacer.style.transitionDuration = `${sec}s`; pacer.style.transform = `scale(${sc})`; }
+      // Spoken cues for the first two rounds, then soft tones, so the voice doesn't nag for five minutes.
+      if (i < phases.length * 2) { if (soundOn) say(name); } else if (hz) tone(hz, .035);
       i += 1; t1 = setTimeout(step, sec * 1000);
     };
-    const tick = () => { left -= 1; rem.textContent = `${mmss(Math.max(left, 0))} left`; if (left <= 0) { s += 1; render(); } };
-    rem.textContent = `${mmss(left)} left`;
+    const tick = () => { breathLeft -= 1; rem.textContent = `${mmss(Math.max(breathLeft, 0))} left`; if (breathLeft <= 0) go(1); };
     requestAnimationFrame(step); t2 = setInterval(tick, 1000);
     return () => { clearTimeout(t1); clearInterval(t2); };
   }
 
-  function timer(body) {
-    const clock = body.querySelector('.clock'), btn = body.querySelector('[data-pause]');
-    let left = p.guide.minutes * 60, paused = false;
-    const t = setInterval(() => { if (paused) return; left -= 1; clock.textContent = mmss(Math.max(left, 0)); if (left <= 0) { s += 1; render(); } }, 1000);
-    btn.onclick = () => { paused = !paused; btn.textContent = paused ? 'Resume' : 'Pause'; };
-    return () => clearInterval(t);
-  }
-
   function render() {
-    cleanup?.(); cleanup = null;
-    const cur = screens[s];
+    cleanup?.(); cleanup = null; synth?.cancel();
+    const my = ++token, cur = screens[s];
     if (cur === 'intro') {
-      dlg.innerHTML = frame(`<span>${fromLine}</span><span>${p.minutes} min</span>`,
+      dlg.innerHTML = frame(top(`${p.minutes} min`),
         `<h2>${esc(p.title)}</h2><p>${esc(p.why)}</p>
          ${p.stop_if ? `<div class="stop">${esc(p.stop_if)}</div>` : ''}
          ${p.tips?.length ? `<details><summary>Tips for doing it well</summary><ul>${p.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul></details>` : ''}
-         ${scale('before', 'Before you start: how strong is what you are feeling right now?', before)}`,
+         ${scale('before', 'Before you start: how strong is what you are feeling right now?', before)}
+         <p class="pl-hint">Once you begin, ${synth ? 'a voice guides you and ' : ''}each step moves on by itself. You can close your eyes.</p>`,
         close + next('Begin'));
     } else if (typeof cur === 'number') {
-      dlg.innerHTML = frame(`${fromLine}<span>Step ${cur + 1} of ${p.steps.length}</span>`,
-        `<div class="pl-step">${esc(p.steps[cur])}</div>`,
-        back + next(cur === p.steps.length - 1 && p.guide.type === 'steps' ? 'I’m done' : 'Next'));
-    } else if (cur === 'guide' && p.guide.type === 'breath') {
-      dlg.innerHTML = frame(fromLine, `<div class="pacer-wrap"><div class="pacer"></div><div class="phase" aria-live="polite"></div><div class="remaining"></div></div>`,
-        back + next('I’m done'));
-      cleanup = breathing(dlg);
+      dlg.innerHTML = frame(top(`${cur + 1} of ${n}`), `<div class="pl-step">${esc(p.steps[cur])}</div><div class="pl-prog" aria-hidden="true"><i></i></div>`, controls());
+      if (!paused) {
+        let t;
+        say(p.steps[cur]).then(() => {
+          if (my !== token) return;
+          const bar = dlg.querySelector('.pl-prog i');
+          bar.style.transitionDuration = `${dwell}s`; bar.style.width = '100%';
+          t = setTimeout(() => my === token && go(1), dwell * 1000);
+        });
+        cleanup = () => clearTimeout(t);
+      }
     } else if (cur === 'guide') {
-      dlg.innerHTML = frame(fromLine, `<div class="clock" role="timer">${mmss(p.guide.minutes * 60)}</div><p class="remaining">Take your time. It ends on its own.</p>`,
-        `<button class="quiet" data-pause>Pause</button>` + next('I’m done'));
-      cleanup = timer(dlg);
+      dlg.innerHTML = frame(top(''), `<div class="pacer-wrap"><div class="pacer"></div><div class="phase" aria-live="polite"></div><div class="remaining"></div></div>`, controls());
+      cleanup = breathing(dlg, my);
     } else if (cur === 'after') {
-      dlg.innerHTML = frame(fromLine, `<h2>And now?</h2>${scale('after', 'How strong is what you are feeling now?', after)}`, back + next('Save'));
+      tone(523, .05);
+      if (!paused) say('Gently come back. When you are ready, notice how strong the feeling is now.');
+      dlg.innerHTML = frame(top(''), `<h2>And now?</h2>${scale('after', 'How strong is what you are feeling now?', after)}`, back + next('Save'));
     } else {
       writeLog({ id: p.id, ts: Date.now(), before, after });
       const msg = after < before ? `From ${before} to ${after}. Something shifted. Notice what helped, so you can come back to it.`
         : after === before ? `No change this time, and that's useful to know too. Some practices work over days, not minutes. Try it a few more times before judging it.`
         : `It went up, from ${before} to ${after}. That can happen when a practice brings feelings closer. If it feels like too much, try something that calms the body, like slow breathing, or reach out to someone.`;
-      dlg.innerHTML = frame(fromLine, `<h2>Thank you for doing that.</h2><p>${esc(msg)}</p>`, `<span></span><button class="btn" data-close>Done</button>`);
+      dlg.innerHTML = frame(top(''), `<h2>Thank you for doing that.</h2><p>${esc(msg)}</p>`, `<span></span><button class="btn" data-close>Done</button>`);
     }
     dlg.querySelectorAll('input[type=range]').forEach(r => r.oninput = () => {
       dlg.querySelector(`#${r.id}-out`).textContent = r.value;
@@ -501,10 +550,20 @@ function openPlayer(p) {
 
   dlg.onclick = e => {
     const nav = e.target.closest('[data-nav]');
-    if (nav) { s = Math.max(0, s + +nav.dataset.nav); render(); }
+    if (nav) {
+      if (!audio && window.AudioContext) audio = new AudioContext(); // inside a click, so browsers allow it
+      audio?.resume();
+      go(+nav.dataset.nav);
+    }
+    if (e.target.closest('[data-pause]')) { paused = !paused; render(); }
+    if (e.target.closest('[data-sound]')) {
+      soundOn = !soundOn;
+      try { localStorage.setItem(SOUND, soundOn ? 'on' : 'off'); } catch {}
+      render();
+    }
     if (e.target.closest('[data-close]')) dlg.close();
   };
-  dlg.onclose = () => { cleanup?.(); if (screens[s] === 'done' && q.get('c')) renderResults(parse(q)); };
+  dlg.onclose = () => { cleanup?.(); token++; synth?.cancel(); if (screens[s] === 'done' && q.get('c')) renderResults(parse(q)); };
   render();
   dlg.showModal();
 }

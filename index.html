@@ -305,6 +305,13 @@ fetch('data/map.json', { cache: 'no-store' }).then(r => r.json()).then(data => {
         ${e.note ? `<div class="note">${esc(e.note)}${e.confidence === 'low' ? ' <b>Low confidence, awaiting human review.</b>' : ''}</div>` : ''}${refs(e.refs)}</div>`).join('')}`;
   }
 
+  // Cautions apply only to people with these flags, so the map names who each is for.
+  const CAUTION_IF = { crisis: "If you're in crisis", trauma: "If you've lived through trauma", psychosis: 'If you or close family have had psychosis or bipolar disorder', substance: 'If drinking or drug use is a struggle' };
+  // Practice rows link to the guided player in the path finder.
+  const tryIt = (ps, prefix) => ps.length ? `<h3>Try it yourself</h3>` + ps.map(p => `<div class="row">
+        <div class="row-head"><a class="plink" href="path.html?practice=${p.id}">${esc(p.title)}</a><span class="note">${p.minutes} min</span></div>
+        <div class="note">${prefix(p)}${esc(p.why)}</div></div>`).join('') : '';
+
   function showMechanism(id) {
     const m = byId[id];
     const conds = targets.filter(t => t.mechanism === id).map(t => byId[t.condition]);
@@ -312,10 +319,8 @@ fetch('data/map.json', { cache: 'no-store' }).then(r => r.json()).then(data => {
       <h2>${esc(m.name)}</h2>
       <div class="kicker">${m.traditions.map(t => `${tradLabel(t)}`).join('')} Claimed by ${m.claims.length} practices across ${m.traditions.length} traditions</div>
       <p>${esc(m.description)}</p>
-      ${conds.length ? `<h3>Implicated in</h3><div class="chips">${conds.map(c => link(c.id, c.name)).join('')}</div>` : ''}
-      ${(data.practices || []).some(p => p.mechanism === id) ? `<h3>Try it yourself</h3>` + data.practices.filter(p => p.mechanism === id).map(p => `<div class="row">
-        <div class="row-head"><a class="plink" href="path.html?practice=${p.id}">${esc(p.title)}</a><span class="note">${p.minutes} min</span></div>
-        <div class="note">From ${esc(byId[p.from].name)}. ${esc(p.why)}</div></div>`).join('') : ''}
+      ${conds.length ? `<h3>Can help with</h3><div class="chips">${conds.map(c => link(c.id, c.name)).join('')}</div>` : ''}
+      ${tryIt(data.practices.filter(p => p.mechanism === id), p => `From ${esc(byId[p.from].name)}. `)}
       <h3>Called by many names</h3>
       <p class="note">The grade here is for the mechanism: does this practice actually work <em>through</em> this process?</p>
       ${m.claims.slice().sort(byGrade).map(c => `<div class="row"><div class="row-head">${link(c.modality, byId[c.modality].name)}${meter(c.evidence)}</div>
@@ -331,6 +336,9 @@ fetch('data/map.json', { cache: 'no-store' }).then(r => r.json()).then(data => {
       <h2>${esc(m.name)}</h2>
       <div class="kicker">${tradLabel(m.tradition)}${cap(m.tradition)}, ${esc(m.era)}</div>
       <p>${esc(m.summary)}</p>
+      ${m.cautions.map(c => `<div class="caution"><b>${CAUTION_IF[c.if]}:</b> ${esc(c.text)}</div>`).join('')}
+      ${tryIt(data.practices.filter(p => p.from === id), () => '')}
+      ${m.find ? `<p><a class="plink" href="${esc(m.find)}" target="_blank" rel="noopener">${m.fit.how.includes('pro') ? 'Find a practitioner' : 'Get started'}</a></p>` : ''}
       <h3>Does it help?</h3>
       ${es.length ? es.map(e => `<div class="row"><div class="row-head">${link(e.condition, byId[e.condition].name)}${meter(e.evidence)}</div>
         ${e.note ? `<div class="note">${esc(e.note)}${e.confidence === 'low' ? ' <b>Low confidence, awaiting human review.</b>' : ''}</div>` : ''}${refs(e.refs)}</div>`).join('') : '<p class="note">No outcome data recorded yet.</p>'}

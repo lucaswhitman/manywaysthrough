@@ -3,9 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Many Ways Through</title>
+<title>Many Ways Through: a map of what helps with suffering</title>
 <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="description" content="16 kinds of suffering, 34 therapies and traditions, from CBT to meditation, prayer and ceremony, mapped onto the ways change actually happens and graded by the evidence.">
+<link rel="canonical" href="https://manywaysthrough.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Many Ways Through">
+<meta property="og:title" content="Many Ways Through: a map of what helps with suffering">
+<meta property="og:description" content="16 kinds of suffering, 34 therapies and traditions, from CBT to meditation, prayer and ceremony, mapped onto the ways change actually happens and graded by the evidence.">
+<meta property="og:url" content="https://manywaysthrough.com/">
+<meta property="og:image" content="https://manywaysthrough.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#163160" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f2f5f9" media="(prefers-color-scheme: light)">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -117,7 +126,7 @@
     <h1>Many Ways Through</h1>
     <p id="sub"></p>
   </header>
-  <div class="top-actions"><a href="about.html">About and limits</a><a class="help" href="about.html#crisis">Need help now?</a><a class="path-cta" href="path.html">Find your path</a></div>
+  <div class="top-actions"><a href="guide">Browse</a><a href="about.html">About and limits</a><a class="help" href="about.html#crisis">Need help now?</a><a class="path-cta" href="path.html">Find your path</a></div>
   <svg id="map" role="img" aria-label="Map linking kinds of suffering to mechanisms of change to practices"></svg>
 </main>
 <aside id="panel" aria-live="polite"></aside>
@@ -298,6 +307,7 @@ fetch('data/map.json', { cache: 'no-store' }).then(r => r.json()).then(data => {
     const helps = efficacy.filter(e => e.condition === id).sort(byGrade);
     panel.innerHTML = `${back}
       <h2>${esc(c.name)}</h2><p>${esc(c.description)}</p>
+      ${full('help', id)}
       <h3>How it can change</h3>
       <div class="chips">${levers.map(m => link(m.id, m.name)).join('')}</div>
       <h3>What helps, strongest evidence first</h3>
@@ -307,6 +317,7 @@ fetch('data/map.json', { cache: 'no-store' }).then(r => r.json()).then(data => {
 
   // Cautions apply only to people with these flags, so the map names who each is for.
   const CAUTION_IF = { crisis: "If you're in crisis", trauma: "If you've lived through trauma", psychosis: 'If you or close family have had psychosis or bipolar disorder', substance: 'If drinking or drug use is a struggle' };
+  const full = (dir, id) => `<p><a class="plink" href="${dir}/${id}">Open the full page</a></p>`;
   // Practice rows link to the guided player in the path finder.
   const tryIt = (ps, prefix) => ps.length ? `<h3>Try it yourself</h3>` + ps.map(p => `<div class="row">
         <div class="row-head"><a class="plink" href="path.html?practice=${p.id}">${esc(p.title)}</a><span class="note">${p.minutes} min</span></div>
@@ -319,6 +330,7 @@ fetch('data/map.json', { cache: 'no-store' }).then(r => r.json()).then(data => {
       <h2>${esc(m.name)}</h2>
       <div class="kicker">${m.traditions.map(t => `${tradLabel(t)}`).join('')} Claimed by ${m.claims.length} practices across ${m.traditions.length} traditions</div>
       <p>${esc(m.description)}</p>
+      ${full('change', id)}
       ${conds.length ? `<h3>Can help with</h3><div class="chips">${conds.map(c => link(c.id, c.name)).join('')}</div>` : ''}
       ${tryIt(data.practices.filter(p => p.mechanism === id), p => `From ${esc(byId[p.from].name)}. `)}
       <h3>Called by many names</h3>
@@ -336,6 +348,7 @@ fetch('data/map.json', { cache: 'no-store' }).then(r => r.json()).then(data => {
       <h2>${esc(m.name)}</h2>
       <div class="kicker">${tradLabel(m.tradition)}${cap(m.tradition)}, ${esc(m.era)}</div>
       <p>${esc(m.summary)}</p>
+      ${full('therapy', id)}
       ${m.cautions.map(c => `<div class="caution"><b>${CAUTION_IF[c.if]}:</b> ${esc(c.text)}</div>`).join('')}
       ${tryIt(data.practices.filter(p => p.from === id), () => '')}
       ${m.find ? `<p><a class="plink" href="${esc(m.find)}" target="_blank" rel="noopener">${m.fit.how.includes('pro') ? 'Find a practitioner' : 'Get started'}</a></p>` : ''}

@@ -38,7 +38,7 @@ export function recommend(data, a, limit = 6) {
 
 // Practices that stir memories or strong feeling aren't featured for someone flagged for trauma or crisis.
 // They still appear in the full list, each with its stop_if guidance.
-const STIRRING = new Set(['reconsolidation', 'exposure', 'emotional-processing', 'narrative']);
+export const STIRRING = new Set(['reconsolidation', 'exposure', 'emotional-processing', 'narrative']);
 const GROUNDING = ['interoception', 'self-compassion', 'emotion-regulation'];
 
 // Self-guided practices for the top levers. Prefers practices from recommended paths, respects a secular preference.

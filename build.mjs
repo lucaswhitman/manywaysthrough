@@ -13,7 +13,7 @@ const byId = Object.fromEntries([...conditions, ...mechanisms, ...modalities, ..
 rmSync('dist', { recursive: true, force: true });
 mkdirSync('dist/data', { recursive: true });
 for (const f of ['index.html', 'path.html', 'about.html', 'icon.svg', 'favicon.ico', 'apple-touch-icon.png', 'og.png', 'theme.css', 'sky.js', 'recommend.js', 'robots.txt']) cpSync(f, `dist/${f}`);
-for (const d of ['fonts', 'vendor']) cpSync(d, `dist/${d}`, { recursive: true });
+for (const d of ['fonts', 'vendor', 'audio']) cpSync(d, `dist/${d}`, { recursive: true });
 cpSync('data/map.json', 'dist/data/map.json');
 
 // ---------- helpers (kept in step with index.html)
@@ -110,6 +110,7 @@ ${body}
 <footer>
   <p>If you're thinking about ending your life or hurting yourself, call or text <a href="tel:988">988</a> in the US, or find a free line at <a href="https://findahelpline.com" rel="noopener">findahelpline.com</a>.</p>
   <p>This is a guide, not a diagnosis or a substitute for care. Evidence grades were assigned by an AI model from published research abstracts and haven't been reviewed by a clinician. <a href="/about">About and limits</a></p>
+  <p>Free, with no ads. If it helped, you can <a href="https://ko-fi.com/tideglass" target="_blank" rel="noopener">support it on Ko-fi</a>.</p>
 </footer>
 <script src="/sky.js"></script>
 </body>

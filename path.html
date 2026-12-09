@@ -247,7 +247,7 @@ function renderIntro() {
       ${store.get() ? `<a class="btn" href="path.html?${esc(store.get())}">Return to your path</a><button class="quiet" id="go">Start fresh</button>`
                     : `<button class="btn" id="go">Begin</button><a class="quiet" href="index.html">Or explore the map</a>`}
     </div>
-    <p class="fine">This is a guide, not a diagnosis or a substitute for care. Evidence grades were assigned by an AI model from published research and haven’t been reviewed by a clinician. <a href="about.html">About and limits</a></p></div>`;
+    <p class="fine">This is a guide, not a diagnosis or a substitute for care. Evidence grades were assigned by an AI model from published research and haven’t been reviewed by a clinician. <a href="about.html">About and limits</a> · <a href="https://ko-fi.com/tideglass" target="_blank" rel="noopener">Support on Ko-fi</a></p></div>`;
   document.getElementById('go').onclick = () => { Object.assign(ans, { g: [], c: [], flags: [], how: [], crisis: undefined, sev: undefined, sp: undefined, cost: undefined }); step = 0; renderStep(); };
 }
 
@@ -408,7 +408,7 @@ function renderResults(a) {
       ${avoided.map(x => `<div class="avoid"><b>${esc(x.m.name)}</b><div class="note">${esc(x.reason)}</div></div>`).join('')}</section>` : ''}
 
     <div class="actions" style="margin-top:56px"><a class="btn" href="path.html">Start over</a><a class="quiet" href="index.html">Explore the full map</a><button class="quiet" id="forget">Forget my path and practice log on this device</button></div>
-    <p class="fine">Your path and practice log are saved only in this browser, so you can come back to them. ${esc(data.meta.status)} This is a guide, not a diagnosis or a substitute for care. <a href="about.html">About and limits</a></p>
+    <p class="fine">Your path and practice log are saved only in this browser, so you can come back to them. ${esc(data.meta.status)} This is a guide, not a diagnosis or a substitute for care. <a href="about.html">About and limits</a> · <a href="https://ko-fi.com/tideglass" target="_blank" rel="noopener">Support on Ko-fi</a></p>
   </div>`;
   document.getElementById('forget').onclick = () => { store.clear(); logStore.clear(); show(new URLSearchParams(), true); };
 }
@@ -431,32 +431,25 @@ function scale(id, label, value) {
     <div class="ends"><span>0, calm</span><span>10, overwhelming</span></div></div>`;
 }
 
-// The voice is the browser's built-in speech, so nothing leaves the device. Steps move on by themselves,
-// so once a practice starts the only thing to attend to is the voice.
+// Narration is pre-recorded (pipeline/make_audio.py) and served with the site, so nothing leaves the device.
+// Steps move on by themselves, so once a practice starts the only thing to attend to is the voice.
 const SOUND = 'beinghuman:sound';
-const synth = window.speechSynthesis;
-synth?.getVoices(); // some browsers load voices lazily
 let soundOn = (() => { try { return localStorage.getItem(SOUND) !== 'off'; } catch { return true; } })();
-let audio = null; // created on a click, because browsers block sound that starts on its own
-let utter = null; // keep a reference: Chrome can drop onend for utterances it has garbage-collected
+let audio = null; // AudioContext for the soft tones, created on a click because browsers block sound that starts on its own
+const voice = new Audio(); // one element, reused, so a mobile browser that allowed it once keeps allowing it
 const readMs = t => t.split(/\s+/).length * 420;
-function bestVoice() {
-  // On-device voices only: some browsers' network voices send the text to a server.
-  const vs = (synth?.getVoices() || []).filter(v => v.lang.startsWith('en') && v.localService);
-  return vs.find(v => /premium|enhanced|natural|neural/i.test(v.name)) || vs.find(v => /samantha|ava|daniel|moira|karen/i.test(v.name)) || vs[0];
-}
-function say(text) {
+// Plays a clip and resolves when it ends. With the voice off, or if the clip is missing, waits as long as reading takes.
+function say(src, text) {
   return new Promise(done => {
-    const voice = soundOn && bestVoice();
-    if (!voice) return setTimeout(done, readMs(text)); // no on-device voice: allow time to read instead
-    synth.cancel();
-    utter = new SpeechSynthesisUtterance(text);
-    utter.voice = voice; utter.rate = .9;
-    const fallback = setTimeout(done, readMs(text) * 2 + 2000); // in case onend never fires
-    utter.onend = utter.onerror = () => { clearTimeout(fallback); done(); };
-    synth.speak(utter);
+    const quiet = () => setTimeout(done, readMs(text));
+    if (!soundOn) return quiet();
+    voice.onended = done;
+    voice.onerror = quiet;
+    voice.src = src;
+    voice.play().catch(quiet);
   });
 }
+const hush = () => { voice.onended = voice.onerror = null; voice.pause(); };
 function tone(hz, vol = .06) {
   if (!soundOn || !audio) return;
   const o = audio.createOscillator(), g = audio.createGain(), t = audio.currentTime;
@@ -467,46 +460,47 @@ function tone(hz, vol = .06) {
 function openPlayer(p) {
   const dlg = document.getElementById('player');
   const src = byId[p.from], g = p.guide, n = p.steps.length;
-  const screens = ['intro', ...p.steps.map((_, k) => k), ...(g.type === 'breath' ? ['guide'] : []), 'after', 'done'];
-  // Silence after each spoken step, spread so the whole practice fills its time. Breath steps are only setup.
-  const total = g.type === 'breath' ? 0 : (g.minutes || p.minutes) * 60;
-  const dwell = Math.max(g.type === 'breath' ? 3 : 6, (total - p.steps.reduce((a, t) => a + readMs(t) / 1000, 0)) / n);
-  let s = 0, before = 5, after = 5, cleanup = null, paused = false, breathLeft = null, token = 0;
+  const screens = ['intro', ...p.steps.map((_, k) => k), ...(g.type === 'breath' ? ['guide'] : g.type === 'timer' ? ['hold'] : []), 'after', 'done'];
+  // A short pause after each spoken step. Timed practices then hold one quiet stretch for the rest of their time.
+  const dwell = g.type === 'breath' ? 3 : 8;
+  const holdSec = Math.max(60, Math.round((g.minutes || 0) * 60 - p.steps.reduce((a, t) => a + readMs(t) / 800 + dwell, 0)));
+  let s = 0, before = 5, after = 5, cleanup = null, paused = false, left = null, token = 0;
 
   const frame = (top, body, foot) => `<div class="pl"><div class="pl-top">${top}</div><div class="pl-body">${body}</div><div class="pl-foot">${foot}</div></div>`;
   const back = `<button class="quiet" data-nav="-1">Back</button>`;
   const next = (label = 'Next') => `<button class="btn" data-nav="1" autofocus>${label}</button>`;
   const fromLine = `<span><span class="trad" style="background:${TRADITION[src.tradition]}"></span>${esc(p.title)}, from ${esc(src.name)}</span>`;
-  const soundBtn = () => synth || window.AudioContext ? `<button class="quiet" data-sound aria-pressed="${soundOn}">${soundOn ? 'Voice on' : 'Voice off'}</button>` : '';
+  const soundBtn = () => `<button class="quiet" data-sound aria-pressed="${soundOn}">${soundOn ? 'Voice on' : 'Voice off'}</button>`;
   const top = extra => `${fromLine}<span class="pl-right">${extra}${soundBtn()}</span>`;
   const controls = () => `${back}<button class="btn" data-pause autofocus>${paused ? 'Resume' : 'Pause'}</button><button class="quiet" data-nav="1">Skip</button>`;
   const close = `<button class="quiet" data-close>Close</button>`;
-  const go = d => { s = Math.max(0, s + d); paused = false; breathLeft = null; render(); };
+  const go = d => { s = Math.max(0, s + d); paused = false; left = null; render(); };
 
   function breathing(body, my) {
-    const phases = [['Breathe in', g.in, g.in2 ? .82 : 1, 440], ['And a little more', g.in2 || 0, 1, 494], ['Hold', g.hold || 0, 1, 0],
-                    [g.in2 ? 'Long sigh out' : 'Breathe out', g.out, .5, 330], ['Hold', g.hold2 || 0, .5, 0]].filter(x => x[1] > 0);
+    // [label, seconds, pacer scale, tone Hz, recorded cue in audio/cues/]
+    const phases = [['Breathe in', g.in, g.in2 ? .82 : 1, 440, 'in'], ['And a little more', g.in2 || 0, 1, 494, 'more'], ['Hold', g.hold || 0, 1, 0, 'hold'],
+                    [g.in2 ? 'Long sigh out' : 'Breathe out', g.out, .5, 330, g.in2 ? 'sigh' : 'out'], ['Hold', g.hold2 || 0, .5, 0, 'hold']].filter(x => x[1] > 0);
     const pacer = body.querySelector('.pacer'), label = body.querySelector('.phase'), rem = body.querySelector('.remaining');
     let i = 0, t1, t2;
-    breathLeft ??= g.minutes * 60;
-    rem.textContent = `${mmss(breathLeft)} left`;
+    left ??= g.minutes * 60;
+    rem.textContent = `${mmss(left)} left`;
     if (paused) { label.textContent = 'Paused'; return () => {}; }
     const step = () => {
       if (my !== token) return;
-      const [name, sec, sc, hz] = phases[i % phases.length];
+      const [name, sec, sc, hz, cue] = phases[i % phases.length];
       label.textContent = name;
       if (!reduceMotion) { pacer.style.transitionDuration = `${sec}s`; pacer.style.transform = `scale(${sc})`; }
       // Spoken cues for the first two rounds, then soft tones, so the voice doesn't nag for five minutes.
-      if (i < phases.length * 2) { if (soundOn) say(name); } else if (hz) tone(hz, .035);
+      if (i < phases.length * 2) say(`audio/cues/${cue}.mp3`, name); else if (hz) tone(hz, .035);
       i += 1; t1 = setTimeout(step, sec * 1000);
     };
-    const tick = () => { breathLeft -= 1; rem.textContent = `${mmss(Math.max(breathLeft, 0))} left`; if (breathLeft <= 0) go(1); };
+    const tick = () => { left -= 1; rem.textContent = `${mmss(Math.max(left, 0))} left`; if (left <= 0) go(1); };
     requestAnimationFrame(step); t2 = setInterval(tick, 1000);
     return () => { clearTimeout(t1); clearInterval(t2); };
   }
 
   function render() {
-    cleanup?.(); cleanup = null; synth?.cancel();
+    cleanup?.(); cleanup = null; hush();
     const my = ++token, cur = screens[s];
     if (cur === 'intro') {
       dlg.innerHTML = frame(top(`${p.minutes} min`),
@@ -514,13 +508,13 @@ function openPlayer(p) {
          ${p.stop_if ? `<div class="stop">${esc(p.stop_if)}</div>` : ''}
          ${p.tips?.length ? `<details><summary>Tips for doing it well</summary><ul>${p.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul></details>` : ''}
          ${scale('before', 'Before you start: how strong is what you are feeling right now?', before)}
-         <p class="pl-hint">Once you begin, ${synth ? 'a voice guides you and ' : ''}each step moves on by itself. You can close your eyes.</p>`,
+         <p class="pl-hint">Once you begin, a voice guides you and each step moves on by itself. You can close your eyes.</p>`,
         close + next('Begin'));
     } else if (typeof cur === 'number') {
       dlg.innerHTML = frame(top(`${cur + 1} of ${n}`), `<div class="pl-step">${esc(p.steps[cur])}</div><div class="pl-prog" aria-hidden="true"><i></i></div>`, controls());
       if (!paused) {
         let t;
-        say(p.steps[cur]).then(() => {
+        say(`audio/${p.id}/${cur}.mp3`, p.steps[cur]).then(() => {
           if (my !== token) return;
           const bar = dlg.querySelector('.pl-prog i');
           bar.style.transitionDuration = `${dwell}s`; bar.style.width = '100%';
@@ -531,9 +525,17 @@ function openPlayer(p) {
     } else if (cur === 'guide') {
       dlg.innerHTML = frame(top(''), `<div class="pacer-wrap"><div class="pacer"></div><div class="phase" aria-live="polite"></div><div class="remaining"></div></div>`, controls());
       cleanup = breathing(dlg, my);
+    } else if (cur === 'hold') {
+      left ??= holdSec;
+      dlg.innerHTML = frame(top(''), `<div class="clock" role="timer">${mmss(left)}</div><p class="remaining">Stay with it. A chime will bring you back.</p>`, controls());
+      if (!paused) {
+        const clock = dlg.querySelector('.clock');
+        const t = setInterval(() => { left -= 1; clock.textContent = mmss(Math.max(left, 0)); if (left <= 0) go(1); }, 1000);
+        cleanup = () => clearInterval(t);
+      }
     } else if (cur === 'after') {
       tone(523, .05);
-      if (!paused) say('Gently come back. When you are ready, notice how strong the feeling is now.');
+      if (!paused) say('audio/cues/return.mp3', 'Gently come back.');
       dlg.innerHTML = frame(top(''), `<h2>And now?</h2>${scale('after', 'How strong is what you are feeling now?', after)}`, back + next('Save'));
     } else {
       writeLog({ id: p.id, ts: Date.now(), before, after });
@@ -563,7 +565,7 @@ function openPlayer(p) {
     }
     if (e.target.closest('[data-close]')) dlg.close();
   };
-  dlg.onclose = () => { cleanup?.(); token++; synth?.cancel(); if (screens[s] === 'done' && q.get('c')) renderResults(parse(q)); };
+  dlg.onclose = () => { cleanup?.(); token++; hush(); if (screens[s] === 'done' && q.get('c')) renderResults(parse(q)); };
   render();
   dlg.showModal();
 }

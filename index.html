@@ -298,7 +298,7 @@ fetch('data/map.json', { cache: 'no-store' }).then(r => r.json()).then(data => {
       <h3>Mechanisms, by how many traditions claim them</h3>
       ${ranked.map(m => `<div class="row"><div class="row-head">${link(m.id, m.name)}<span>${m.traditions.map(tradLabel).join('')}</span></div>
         <div class="note">${m.traditions.length} traditions, ${m.claims.length} practices</div></div>`).join('')}
-      <p class="note" style="margin-top:28px">${esc(data.meta.status)} <a href="about.html">About and limits</a></p>`;
+      <p class="note" style="margin-top:28px">${esc(data.meta.status)} <a href="about.html">About and limits</a> · <a href="https://ko-fi.com/tideglass" target="_blank" rel="noopener">Support on Ko-fi</a></p>`;
   }
 
   function showCondition(id) {
